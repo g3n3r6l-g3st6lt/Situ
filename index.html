@@ -104,24 +104,24 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Explore</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./workshop.html"> 
+<span class="menu-text">Learn</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./systems.html"> 
 <span class="menu-text">Systems</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./workshop.html"> 
-<span class="menu-text">Workshop</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./game.html"> 
-<span class="menu-text">Game</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
-<span class="menu-text">Research</span></a>
+<span class="menu-text">Method</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./resources.html"> 
 <span class="menu-text">Data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./game.html"> 
+<span class="menu-text">Game</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -144,12 +144,12 @@ ul.task-list li input[type="checkbox"] {
 
   <section class="situ-hero" aria-label="Situ">
     <figure class="cell cell-lines figure">
-      <img class="nolightbox art-2d figure-img" src="assets/home-explore-plan.svg" alt="Griffintown streets and building footprints; Peel and William highlighted.">
-      <figcaption class="cap-2d"><b>Map</b>Griffintown street fabric; Peel and William highlighted for orientation.</figcaption>
+      <img class="nolightbox art-2d figure-img" src="outputs/site/gen_method_moire.webp" alt="S1 today in white and the 1912 network in pink, each street drawn as a bundle of close parallels. Where the eras share a street, the bundles interfere.">
+      <figcaption class="cap-2d"><b>Two eras</b>S1 today in white and the 1912 network in pink, each street drawn as a bundle of close parallels. Where the eras share a street, the bundles interfere.</figcaption>
     </figure>
     <figure class="cell cell-dots figure">
-      <img class="nolightbox art-3d figure-img" src="outputs/site/home_explore_3d.svg" alt="Network steps from J080 represented as rising street lines.">
-      <figcaption class="cap-3d"><b>Spatial study</b>Junction steps from J080, raised for comparison; elevation here represents network steps.</figcaption>
+      <img class="nolightbox art-3d figure-img" src="outputs/site/gen_explore_choice.webp" alt="S2 walking choice at 800 m. Short strokes follow the direction of the nearest streets, brighter and thicker where choice is higher.">
+      <figcaption class="cap-3d"><b>Currents</b>S2 walking choice at 800 m. Short strokes follow the direction of the nearest streets, brighter and thicker where choice is higher.</figcaption>
     </figure>
   </section>
 
@@ -159,8 +159,7 @@ ul.task-list li input[type="checkbox"] {
       <button aria-expanded="false" aria-controls="explore-panel"><span class="num">01</span><span class="label">Explore</span></button>
       <div class="panel" id="explore-panel" role="region">
         <h2>Explore</h2>
-        <p class="lead">Explore the present-day system outputs on a shared map, with dedicated historical comparisons where available. Try each one and see the places I still need to check. Select mapped features to inspect their details.</p>
-        <p>The Lab replays what each system wrote down. Replay tests check selected outputs against the recorded results; they do not establish that the source observations are correct.</p>
+        <p class="lead">Every system on one map, today and in 1912. Click a street, a junction, a sign or a building to see what each system knows about it, and where I still need to check.</p>
         <ul class="links">
           <li><a href="lab.html">Open the Lab</a></li>
           <li><a href="lab-notes.html">How the Lab works</a></li>
@@ -168,8 +167,21 @@ ul.task-list li input[type="checkbox"] {
       </div>
     </section>
 
+    <section class="situ-strip" id="learn">
+      <button aria-expanded="false" aria-controls="learn-panel"><span class="num">02</span><span class="label">Learn</span></button>
+      <div class="panel" id="learn-panel" role="region">
+        <h2>Learn</h2>
+        <p class="lead">Change a few lines of code. See a network connect, a route change, or building data become a small world.</p>
+        <p>Three visual experiments on small invented datasets, with hints and checkpoints. They teach processes you can take to your own archive; they are not measurements of Griffintown.</p>
+        <ul class="links">
+          <li><a href="workshop.html">Enter the Workshop</a></li>
+          <li><a href="recreate.html">Make it for another city</a></li>
+        </ul>
+      </div>
+    </section>
+
     <section class="situ-strip" id="systems">
-      <button aria-expanded="false" aria-controls="systems-panel"><span class="num">02</span><span class="label">Systems</span></button>
+      <button aria-expanded="false" aria-controls="systems-panel"><span class="num">03</span><span class="label">Systems</span></button>
       <div class="panel" id="systems-panel" role="region">
         <h2>Systems</h2>
         <ol class="systems">
@@ -191,31 +203,19 @@ ul.task-list li input[type="checkbox"] {
       </div>
     </section>
 
-    <section class="situ-strip" id="game">
-      <button aria-expanded="false" aria-controls="game-panel"><span class="num">03</span><span class="label">Game</span></button>
-      <div class="panel" id="game-panel" role="region">
-        <h2>Game</h2>
-        <p class="lead">The systems describe Griffintown. A game needs them for four jobs: a world to stand in, people moving at the right hours, places where something can happen, and a check on the result.</p>
-        <p>G1 World puts the streets, 296 building masses and 2,783 props in one frame, and leaves empty what no source knows. The game itself is built in stages, starting with the data and one building. Stage 1 has started.</p>
-        <ul class="links">
-          <li><a href="game.html">The game, stage by stage</a></li>
-          <li><a href="play.html">From systems to a game</a></li>
-          <li><a href="g7-engine.html">The engine</a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="situ-strip" id="research">
-      <button aria-expanded="false" aria-controls="research-panel"><span class="num">04</span><span class="label">Research</span></button>
-      <div class="panel" id="research-panel" role="region">
-        <h2>Research</h2>
+    <section class="situ-strip" id="method">
+      <button aria-expanded="false" aria-controls="method-panel"><span class="num">04</span><span class="label">Method</span></button>
+      <div class="panel" id="method-panel" role="region">
+        <h2>Method</h2>
         <p class="lead">Situ is the worked prototype of my PhD research-creation project: a transferable methodology for experiential, exploratory archives of spatial culture and urban rhythms across eras. Griffintown, Montréal, is the case through which I develop it.</p>
-        <p>Space syntax measures how a street network is laid out. It is one of my measuring sticks, next to the city's own counts. In the proposed game, these scores will evaluate movement rather than direct NPC navigation.</p>
+        <p>Space syntax measures how a street network is laid out. It is one of my measuring sticks, next to the city's own counts. In the game they will check the movement of the NPCs, who never read them.</p>
         <p>Integration measures how easy a street is to reach. Choice measures how often it lies on the way between other places.</p>
         <ul class="links">
-          <li><a href="about.html#research-creation">Research-creation: systems made for a game</a></li>
           <li><a href="about.html">About Situ</a></li>
+          <li><a href="about.html#research-creation">Research-creation: systems made for a game</a></li>
           <li><a href="space-syntax.html">What space syntax is</a></li>
+          <li><a href="vision.html">How images are read</a></li>
+          <li><a href="readings-check.html">Reading closely</a></li>
           <li><a href="limits.html">Limits of the desk</a></li>
           <li><a href="glossary.html">Glossary</a></li>
         </ul>
@@ -231,24 +231,27 @@ ul.task-list li input[type="checkbox"] {
         <p>I took out highways and streets that exist only on plans. I added 161 km of the city's own off-street paths.</p>
         <p class="figure-note">A line is one piece of a street or a path in the network file, as analysed on 10 October 2026. The number says how the island is drawn. It says nothing about how much anyone walks.</p>
         <ul class="links">
-          <li><a href="resources.html">Sources and readings</a></li>
+          <li><a href="resources.html">Present sources</a></li>
+          <li><a href="past-sources.html">Past sources</a></li>
+          <li><a href="materials.html">Materials</a></li>
           <li><a href="network.html">The walking network</a></li>
           <li><a href="provenance.html">Tracing a result</a></li>
-          <li><a href="recreate.html">Make it for another city</a></li>
+          <li><a href="revisions.html">Revision log</a></li>
         </ul>
       </div>
     </section>
 
-    <section class="situ-strip" id="workshop">
-      <button aria-expanded="false" aria-controls="workshop-panel"><span class="num">06</span><span class="label">Workshop</span></button>
-      <div class="panel" id="workshop-panel" role="region">
-        <h2>Workshop</h2>
-        <p class="lead">Change a few lines of code. See a network connect, a route change, or building data become a small world.</p>
-        <p>Three visual experiments introduce road networks, route analysis and data-to-scene translation. Run a starter, inspect the result, use hints and explain your decisions to complete each checkpoint.</p>
-        <p>The exercises use small invented datasets. They teach processes you can adapt to your own archive; they are not measurements of Griffintown.</p>
+    <section class="situ-strip" id="game">
+      <button aria-expanded="false" aria-controls="game-panel"><span class="num">06</span><span class="label">Game</span></button>
+      <div class="panel" id="game-panel" role="region">
+        <h2>Game</h2>
+        <p class="lead">The systems describe Griffintown. A game needs them for four jobs: a world to stand in, people moving at the right hours, places where something can happen, and a check on the result.</p>
+        <p>G1 World puts the streets, 296 building masses and 2,783 props in one frame, and leaves empty what no source knows. The game itself is built in stages, starting with the data and one building. Stage 1 has started.</p>
         <ul class="links">
-          <li><a href="workshop.html">Enter the Workshop</a></li>
-          <li><a href="recreate.html">Apply the process to another city</a></li>
+          <li><a href="game.html">The game, stage by stage</a></li>
+          <li><a href="play.html">From systems to a game</a></li>
+          <li><a href="g7-engine.html">The engine</a></li>
+          <li><a href="formats.html">File formats</a></li>
         </ul>
       </div>
     </section>
@@ -258,17 +261,17 @@ ul.task-list li input[type="checkbox"] {
 
 <script>
 (function () {
-  // Actual SITU geometry; captions identify dates, encodings and limits.
+  // Each piece is drawn by tools/draw_home_generative.py from one system's files; its caption names the data and the rule.
   const ART = {
-    explore: ["assets/home-explore-plan.svg", "Map", "Griffintown street fabric; Peel and William highlighted for orientation.", "outputs/site/home_explore_3d.svg", "Spatial study", "Junction steps from J080, raised for comparison; elevation here represents network steps."],
-    systems: ["assets/home-systems-plan.svg", "Map", "S1 streets and S6 recorded trees: infrastructure and the living streetscape.", "outputs/site/home_systems_3d.svg", "Spatial study", "S7 commuter estimates as columns on homes; column height represents counts, not building height."],
-    research: ["assets/home-research-plan.svg", "Map", "Present streets in grey; the 1912 core network in dashed pink. Source dates remain distinct.", "outputs/site/home_research_3d.svg", "Spatial study", "Walking choice within 800 m, raised as walls. Height represents a network score."],
-    game: ["assets/home-game-plan.svg", "Map", "S4 footprints; pink-grey fill marks buildings with recorded dwellings.", "outputs/site/home_game_3d.svg", "Spatial study", "G1 building masses at recorded heights. Pink dashed footprints have no known height."],
-    data: ["assets/home-data-plan.svg", "Map", "Two recorded geometries: S1 junction points and S4 building polygons.", "outputs/site/home_data_3d.png", "Spatial study", "The 2023 lidar point cloud: recorded ground and building elevations."],
-    workshop: ["assets/home-workshop-plan.svg", "Map", "S1 network with non-geobase additions in pink. Workshop practice datasets are separate.", "outputs/site/home_explore_2d.svg", "Spatial study", "A real S1 route and its 10% distance corridor. The Workshop teaches these processes with small invented datasets."],
+    "": ["outputs/site/gen_method_moire.webp", "Two eras", "S1 today in white and the 1912 network in pink, each street drawn as a bundle of close parallels. Where the eras share a street, the bundles interfere.", "outputs/site/gen_explore_choice.webp", "Currents", "S2 walking choice at 800 m. Short strokes follow the direction of the nearest streets, brighter and thicker where choice is higher."],
+    "explore": ["outputs/site/gen_explore_choice.webp", "Currents", "S2 walking choice at 800 m. Short strokes follow the direction of the nearest streets, brighter and thicker where choice is higher.", "outputs/site/gen_explore_threads.webp", "Threads", "S9's imagined commuters on foot, 6 to 10 h, by the shortest route. Each street becomes loose threads, more where more pass, pinker where more pass at 8 h. An imagined flow, never a count."],
+    "learn": ["outputs/site/gen_learn_bloom.webp", "Bloom", "S8: the view from the middle of each of the 231 walkable streets, all set on one centre, north up. The spikes are street corridors; the circle is the 300 m reach.", "outputs/site/gen_learn_rose.webp", "Rose", "S1: every piece of street moved to one centre, keeping its direction and length. The grid shows as a few strong directions; pink pieces are walk-only."],
+    "systems": ["outputs/site/gen_systems_rings.webp", "Rings", "S5: a counted weekday, hour by hour, for people on foot (pink), bicycles (teal) and vehicles (grey). Midnight at the top, clockwise; each ring swells with the hour and echoes inward.", "outputs/site/gen_systems_constellation.webp", "Constellation", "S6: trees (teal), street lights (amber), hydrants (pink) and benches (white), each joined to its two nearest of the same kind within 60 m."],
+    "method": ["outputs/site/gen_method_moire.webp", "Two eras", "S1 today in white and the 1912 network in pink, each street drawn as a bundle of close parallels. Where the eras share a street, the bundles interfere.", "outputs/site/gen_method_ridges.webp", "Ridges", "G1 building heights, sampled every 5 m along east-west lines 15 m apart and lifted by their height, pinker toward 80 m."],
+    "data": ["outputs/site/gen_data_weave.webp", "Weave", "S2: each segment inside the area as a thread across four radii (200, 400 and 800 m, and the whole island), at its rank in walking choice. Crossings are streets that change place with scale.", "outputs/site/gen_data_halftone.webp", "Halftone", "G1 heights on a 9 m screen: each dot grows with the building height at its place, pink above 52 m (15 storeys)."],
+    "game": ["outputs/site/gen_game_slices.webp", "Stacks", "G1 masses: each building outline repeated at every storey of 3.5 m and lifted, as a pile of contours. The five buildings with no known height are absent.", "outputs/site/gen_game_hatch1912.webp", "Hatch", "H-S4: the outlines traced from the 1912 Goad atlas, brick or stone hatched one way in pink, frame the other way in amber. Traced shapes, not counted buildings."]
   };
-  ART[""] = ART.explore;
-  const OLD = { situ: "research", method: "research", lab: "explore", resources: "data" };   // links made before the four sections
+  const OLD = { situ: "method", research: "method", lab: "explore", resources: "data", workshop: "learn" };   // links made before these sections
   const dir = "";
   const img2 = document.querySelector(".art-2d"), img3 = document.querySelector(".art-3d");
   const cap2 = document.querySelector(".cap-2d"), cap3 = document.querySelector(".cap-3d");
