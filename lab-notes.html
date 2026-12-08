@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Mohamed Gharbia">
-<meta name="dcterms.date" content="2026-11-29">
+<meta name="dcterms.date" content="2026-12-08">
 
 <title>Lab notes – Situ</title>
 <style>
@@ -588,7 +588,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Last revised</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 29, 2026</p>
+      <p class="date">December 8, 2026</p>
     </div>
   </div>
   
@@ -603,12 +603,12 @@ ul.task-list li input[type="checkbox"] {
 <section id="what-the-lab-is" class="level2">
 <h2 class="anchored" data-anchor-id="what-the-lab-is">What the Lab is</h2>
 <p>The <a href="./lab.html">Lab</a> is one map with a tab for each system. There I try a system and see the places it still leaves open. On a system’s tab, clicking a street, a junction or a building shows what that system knows about it. The Overview tab collects what every system knows about it in one panel.</p>
-<p>The Lab replays results. It never recomputes them. Every street colour and slider position shows something a system already wrote down: the reach slider, for instance, steps through how far S1 found you can get from a junction. So each rule lives in one place, and the Lab cannot quietly disagree with it.</p>
-<p>Routes are the one small exception. Storing every route between every pair of junctions would take many megabytes. So I store only the shortest distances and the last step of each shortest route. The browser follows each route back and tests each street against the detour allowed. Those two rules exist twice, beside the systems and in the browser, and a test runs both on 45,600 cases to check they give the same streets.</p>
+<p>The Lab reads each system’s saved results. For example, its reach slider steps through the streets S1 found reachable from the selected junction.</p>
+<p>For routes, S1 saves the shortest distances and the last step of each shortest route. The browser follows each route back and tests each street against the detour allowed. Those two rules exist twice, beside the systems and in the browser, and a test runs both on 45,600 cases to check they give the same streets.</p>
 </section>
 <section id="what-it-shows" class="level2">
 <h2 class="anchored" data-anchor-id="what-it-shows">What it shows</h2>
-<p>One system shows at a time, because two colourings on one street cannot be read. Each tab has few controls. It lists its checkpoints by kind, with why each kind matters and the result of its last tests.</p>
+<p>Each system tab lists its checkpoints and the results of its last tests.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">

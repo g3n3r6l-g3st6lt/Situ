@@ -582,10 +582,10 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Every result in Situ should lead back to the files and settings that made it, and to the checks it passed. This page follows that path for one value. It then sets out which kinds of checking Situ has done so far and what has been revised, and ends with what can be shared.</p>
+<p>The evidence register links each recorded result to its source, settings and checks. The worked example follows one walking score on Rue Wellington.</p>
 <section id="kinds" class="level2">
 <h2 class="anchored" data-anchor-id="kinds">Four kinds of statement</h2>
-<p>A sentence on these pages is one of four kinds. The kind says where a statement comes from. The <a href="./about.html#status">status words</a> (verified, partial, planned, assumption, assumption reviewed) say how far it is supported.</p>
+<p>The kind of statement identifies its source. The <a href="./about.html#status">status words</a> (verified, partial, planned, assumption, assumption reviewed) say how far it is supported.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -675,6 +675,92 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+<section id="evidence-register" class="level3">
+<h3 class="anchored" data-anchor-id="evidence-register">Evidence register</h3>
+<p>Open a record to inspect its source, the checks performed and the limits recorded for that step.</p>
+<!-- situ-evidence -->
+<details id="evidence-T1"><summary>T1 · source observation · verified</summary>
+<dl>
+<dt>Statement</dt><dd>The city's street centrelines, with class and direction, for the island</dd>
+<dt>Source</dt><dd>Ville de Montréal, Géobase, réseau routier</dd>
+<dt>Source reference</dt><dd>https://donneesquebec.ca/recherche/dataset/vmtl-geobase ; QGIS/Sample4-200926/MTL_opendata_geobase.zip</dd>
+<dt>Snapshot</dt><dd>saved 2026-09-20 (file date)</dd>
+<dt>Version</dt><dd>files inside the archive dated 2026-09-17</dd>
+<dt>Licence</dt><dd>CC BY 4.0</dd>
+<dt>Made by</dt><dd>downloaded by Mo</dd>
+<dt>Checks</dt><dd>S1 checks against photos for Griffintown (C01 to C19)</dd>
+<dt>Kind of check</dt><dd>correspondence</dd>
+<dt>Limits</dt><dd>a road map: most paths away from streets are missing</dd>
+<dt>Reproduce</dt><dd>download the Géobase from Données Québec</dd>
+<dt>Page</dt><dd><a href="network.html">network.qmd</a></dd>
+</dl></details>
+
+<details id="evidence-T2"><summary>T2 · researcher decision · verified</summary>
+<dl>
+<dt>Statement</dt><dd>The walking network: Géobase streets without highways and planned streets, plus the city's separated bike and multi-use paths, joined by connectors, with the S1 decisions C04 and C06</dd>
+<dt>Source</dt><dd>Situ</dd>
+<dt>Source reference</dt><dd>tools/make_merged_network.py ; data/merge_corrections.csv</dd>
+<dt>Snapshot</dt><dd>2026-10-10</dd>
+<dt>Licence</dt><dd>derived from CC BY 4.0 and ODbL sources</dd>
+<dt>Made by</dt><dd>tools/make_merged_network.py</dd>
+<dt>Parameters</dt><dd>connector limits 15 m (island), 25 m (Griffintown and checked places), 60 m (photo decision)</dd>
+<dt>Output</dt><dd>the merged walking network, 47,197 lines</dd>
+<dt>Output reference</dt><dd>QGIS/Sample4-200926/Layers/ped_network_merged.gpkg ; outputs/network_merge/merge_report.txt</dd>
+<dt>Checks</dt><dd>merge report C1 to C6: every walkable street kept at the same length, connector lengths within limits, Griffintown matches S1</dd>
+<dt>Kind of check</dt><dd>implementation</dd>
+<dt>Limits</dt><dd>bike paths stand in for footpaths; 73 path crossings left unjoined on purpose; only Griffintown checked on photos</dd>
+<dt>Reproduce</dt><dd>python tools/make_merged_network.py</dd>
+<dt>Page</dt><dd><a href="network.html">network.qmd</a></dd>
+</dl></details>
+
+<details id="evidence-T3"><summary>T3 · computed result · partial</summary>
+<dl>
+<dt>Statement</dt><dd>Angular segment analysis of the walking network: integration and choice at radii 200, 400, 800 m and n</dd>
+<dt>Source</dt><dd>Situ, with PlanX in QGIS</dd>
+<dt>Source reference</dt><dd>QGIS/Sample4-200926/Layers/ped_network_seg_an.gpkg</dd>
+<dt>Snapshot</dt><dd>2026-10-10 (evening rerun; the first run that day used the faulty C06 link)</dd>
+<dt>Version</dt><dd>PlanX 4.19.0</dd>
+<dt>Licence</dt><dd>derived from CC BY 4.0 and ODbL sources</dd>
+<dt>Made by</dt><dd>PlanX, run by hand in QGIS</dd>
+<dt>Parameters</dt><dd>Sample 4 pedestrian settings: angular, radii 200, 400, 800 m and n</dd>
+<dt>Output</dt><dd>one row of values per line</dd>
+<dt>Output reference</dt><dd>SHA-256 cd09717faecc0cb75723904fb9acec61271f88f8d0d4762fd93049168d6c54db (outputs/s2/run.json)</dd>
+<dt>Checks</dt><dd>line count and shapes match the network; PlanX's NAIN formula recomputed exactly (outputs/sources/planx_formulas.txt); radius measured along the streets (outputs/sources/planx_radius.txt)</dd>
+<dt>Kind of check</dt><dd>implementation</dd>
+<dt>Limits</dt><dd>settings beyond the radii are not recorded in a file; values far from Griffintown rest on unchecked paths</dd>
+<dt>Reproduce</dt><dd>open the merged network in QGIS and run PlanX with the settings above</dd>
+<dt>Page</dt><dd><a href="network.html#the-analysis">network.qmd#the-analysis</a></dd>
+</dl></details>
+
+<details id="evidence-T4"><summary>T4 · computed result · verified</summary>
+<dl>
+<dt>Statement</dt><dd>Segment S101 (Rue Wellington, 76.4 m) takes line 9140's values: walking choice at 400 m (NACH_400) = 1.0532094099017493</dd>
+<dt>Source</dt><dd>Situ</dd>
+<dt>Source reference</dt><dd>s2_scores/build.py</dd>
+<dt>Version</dt><dd>code and input hashes in outputs/s2/run.json</dd>
+<dt>Made by</dt><dd>python s2_scores/build.py</dd>
+<dt>Parameters</dt><dd>MATCH_TOL_M 1.0, MATCH_STEP_M 1.0, MIN_COVER 0.5, FULL_COVER 0.95</dd>
+<dt>Output</dt><dd>S101's row in scores.csv and its trace row (line 9140, 76.41 m shared, cover 1.0)</dd>
+<dt>Output reference</dt><dd>outputs/s2/scores.csv ; outputs/s2/trace.csv ; outputs/s2/run.json</dd>
+<dt>Checks</dt><dd>S2 tests T1 to T7; Lab check L2 (every value shown equals scores.csv, missing stays missing)</dd>
+<dt>Kind of check</dt><dd>implementation</dd>
+<dt>Limits</dt><dd>a value is attached, never invented: 7 segments stay without a walking value</dd>
+<dt>Reproduce</dt><dd>python s2_scores/build.py ; python s2_scores/test.py ; python tools/make_manifest.py s2</dd>
+<dt>Page</dt><dd><a href="s2-scores.html">s2-scores.qmd</a></dd>
+</dl></details>
+
+<details id="evidence-T5"><summary>T5 · assumption · assumption</summary>
+<dl>
+<dt>Statement</dt><dd>Walking choice describes how often a street lies on the way between other places, and so may relate to how many people walk it</dd>
+<dt>Source</dt><dd>Hillier et al. 1993; Turner 2007; Hillier, Yang &amp; Turner 2012</dd>
+<dt>Source reference</dt><dd>resources.qmd (readings)</dd>
+<dt>Checks</dt><dd>S9: the imagined morning flows agree with walking choice only weakly (rank correlation 0.24 to 0.29)</dd>
+<dt>Kind of check</dt><dd>correspondence; interpretation planned</dd>
+<dt>Limits</dt><dd>no test yet against observed walking in Griffintown beyond the city's counts at seven junctions</dd>
+<dt>Page</dt><dd><a href="space-syntax.html">space-syntax.qmd</a> · <a href="s9-observer.html">s9-observer.qmd</a></dd>
+</dl></details>
+<!-- /situ-evidence -->
+</section>
 <section id="run-records" class="level3">
 <h3 class="anchored" data-anchor-id="run-records">Which file, which version</h3>
 <p>The data I download is not kept in a public archive, so a file name alone cannot prove which copy a system read. Each system therefore has a run record next to its results: <a href="outputs/s1/run.json">S1</a>, <a href="outputs/s2/run.json">S2</a>, <a href="outputs/s3/run.json">S3</a>, <a href="outputs/s4/run.json">S4</a>, <a href="outputs/s5/run.json">S5</a>, <a href="outputs/s6/run.json">S6</a>, <a href="outputs/s7/run.json">S7</a>, <a href="outputs/s8/run.json">S8</a> and <a href="outputs/s9/run.json">S9</a>. The record fingerprints the configured input files, the settings referenced in local code, the system’s Python files and their local imported modules, upstream run records, outputs and test reports. S5 includes the selected historical-count downloads and the saved monthly weather CSVs. Two copies with the same SHA-256 fingerprint are the same file.</p>

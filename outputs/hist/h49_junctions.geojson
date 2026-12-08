@@ -1,0 +1,610 @@
+{
+ "type": "FeatureCollection",
+ "name": "h49_junctions",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:32188"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-W-SHAN",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "William × Shannon",
+    "col_px": 8314.0,
+    "row_px": 2159.0,
+    "control": 1,
+    "present_junction": "J087",
+    "dist_present_m": 0.49,
+    "loo_m": 0.68,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 861.9,
+    "y_frame": 1376.83
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300041.90452141734,
+     5039496.82859815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-W-ANN",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "William × Ann",
+    "col_px": 9674.5,
+    "row_px": 2226.8,
+    "control": 1,
+    "present_junction": "J008",
+    "dist_present_m": 1.11,
+    "loo_m": 1.79,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 905.08,
+    "y_frame": 1433.23
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300085.0822492841,
+     5039553.228661009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-W-YOUN",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "William × Young",
+    "col_px": 5645.0,
+    "row_px": 2523.5,
+    "control": 1,
+    "present_junction": "J093",
+    "dist_present_m": 1.19,
+    "loo_m": 1.5,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 798.87,
+    "y_frame": 1252.5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299978.86981558386,
+     5039372.502240996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-W-MURR",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "William × Murray",
+    "col_px": 4275.0,
+    "row_px": 2694.8,
+    "control": 1,
+    "present_junction": "J058",
+    "dist_present_m": 0.4,
+    "loo_m": 0.54,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 765.82,
+    "y_frame": 1189.12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299945.8235974478,
+     5039309.121338742
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-W-ELEA",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "William × Eleanor",
+    "col_px": 2900.0,
+    "row_px": 2866.2,
+    "control": 1,
+    "present_junction": "J035",
+    "dist_present_m": 2.11,
+    "loo_m": 3.34,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 732.64,
+    "y_frame": 1125.52
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299912.6404352322,
+     5039245.519434181
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-O-SHAN",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "Ottawa × Shannon",
+    "col_px": 8556.2,
+    "row_px": 5484.5,
+    "control": 1,
+    "present_junction": "J073",
+    "dist_present_m": 0.25,
+    "loo_m": 0.35,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 1013.95,
+    "y_frame": 1295.73
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300193.94761398394,
+     5039415.730861932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-O-ANN",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "Ottawa × Ann",
+    "col_px": 9886.0,
+    "row_px": 5307.5,
+    "control": 1,
+    "present_junction": "J007",
+    "dist_present_m": 1.7,
+    "loo_m": 2.79,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 1045.55,
+    "y_frame": 1357.55
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300225.55324719194,
+     5039477.546213098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-O-YOUN",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "Ottawa × Young",
+    "col_px": 5871.0,
+    "row_px": 5793.5,
+    "control": 1,
+    "present_junction": "J075",
+    "dist_present_m": 0.88,
+    "loo_m": 1.11,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 948.01,
+    "y_frame": 1172.24
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300128.0145004004,
+     5039292.235194571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-O-MURR",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "Ottawa × Murray",
+    "col_px": 4518.0,
+    "row_px": 5938.5,
+    "control": 1,
+    "present_junction": "J057",
+    "dist_present_m": 1.83,
+    "loo_m": 2.47,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 914.33,
+    "y_frame": 1110.3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300094.3273026011,
+     5039230.304359628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-O-ELEA",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "Ottawa × Eleanor",
+    "col_px": 3133.5,
+    "row_px": 6070.0,
+    "control": 1,
+    "present_junction": "J034",
+    "dist_present_m": 1.53,
+    "loo_m": 2.42,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 879.12,
+    "y_frame": 1047.4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300059.12059185666,
+     5039167.395867294
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-W-PEEL",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "William × Colborne",
+    "col_px": 6919.8,
+    "row_px": 2330.5,
+    "control": 0,
+    "present_junction": "J081",
+    "dist_present_m": 3.88,
+    "loo_m": null,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "independent check (not in the fit)",
+    "x_frame": 828.15,
+    "y_frame": 1312.4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300008.15219172335,
+     5039432.4023095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49-O-PEEL",
+    "item_id": "ITM-AVM-VM165-2-51-70",
+    "name_hist": "Ottawa × Colborne",
+    "col_px": 7169.2,
+    "row_px": 5659.8,
+    "control": 0,
+    "present_junction": "J074",
+    "dist_present_m": 4.46,
+    "loo_m": null,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "independent check (not in the fit)",
+    "x_frame": 980.57,
+    "y_frame": 1231.51
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300160.5730205065,
+     5039351.511907057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-W-DALH",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "William × Dalhousie",
+    "col_px": 787.5,
+    "row_px": 2264.2,
+    "control": 1,
+    "present_junction": "J033",
+    "dist_present_m": 2.31,
+    "loo_m": 3.99,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 947.09,
+    "y_frame": 1488.44
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300127.09466009826,
+     5039608.435732116
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-O-DALH",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "Ottawa × Dalhousie",
+    "col_px": 952.2,
+    "row_px": 5165.8,
+    "control": 1,
+    "present_junction": "J032",
+    "dist_present_m": 2.88,
+    "loo_m": 4.88,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 1078.14,
+    "y_frame": 1417.36
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300258.1403367449,
+     5039537.356596236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-W-PRIN",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "William × Prince",
+    "col_px": 4487.5,
+    "row_px": 2436.2,
+    "control": 1,
+    "present_junction": "GJ01174",
+    "dist_present_m": 1.04,
+    "loo_m": 2.75,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 1075.49,
+    "y_frame": 1663.36
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300255.48559757916,
+     5039783.362584765
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-W-QUEE",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "William × Queen",
+    "col_px": 5572.0,
+    "row_px": 2512.8,
+    "control": 0,
+    "present_junction": "GJ01177",
+    "dist_present_m": 7.67,
+    "loo_m": null,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "independent check (not in the fit)",
+    "x_frame": 1114.25,
+    "y_frame": 1713.92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300294.2477500905,
+     5039833.924137765
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-W-SHEN",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "William × St Henry",
+    "col_px": 6779.5,
+    "row_px": 2590.8,
+    "control": 0,
+    "present_junction": "GJ01217",
+    "dist_present_m": 0.21,
+    "loo_m": null,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "independent check (not in the fit)",
+    "x_frame": 1157.1,
+    "y_frame": 1770.42
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300337.0953642516,
+     5039890.415778691
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-O-PRIN",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "Ottawa × Prince",
+    "col_px": 4614.8,
+    "row_px": 4796.8,
+    "control": 1,
+    "present_junction": "GJ01155",
+    "dist_present_m": 1.21,
+    "loo_m": 3.28,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 1181.88,
+    "y_frame": 1605.21
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300361.8754491656,
+     5039725.207325308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-O-QUEE",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "Ottawa × Queen",
+    "col_px": 5687.8,
+    "row_px": 4703.0,
+    "control": 0,
+    "present_junction": "GJ01154",
+    "dist_present_m": 8.9,
+    "loo_m": null,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "independent check (not in the fit)",
+    "x_frame": 1212.89,
+    "y_frame": 1659.85
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300392.8883774167,
+     5039779.850572651
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-L-QUEE",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "Wellington × Queen",
+    "col_px": 5779.2,
+    "row_px": 6333.5,
+    "control": 0,
+    "present_junction": "GJ01176",
+    "dist_present_m": 8.58,
+    "loo_m": null,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "independent check (not in the fit)",
+    "x_frame": 1286.49,
+    "y_frame": 1619.86
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300466.4942420692,
+     5039739.855106388
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-L-KING",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "Wellington × King",
+    "col_px": 6995.0,
+    "row_px": 5690.8,
+    "control": 0,
+    "present_junction": "GJ01099",
+    "dist_present_m": 7.41,
+    "loo_m": null,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "independent check (not in the fit)",
+    "x_frame": 1298.4,
+    "y_frame": 1696.39
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300478.396702825,
+     5039816.39039931
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-TIE-W",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "William south frontage at the seam",
+    "col_px": 325.0,
+    "row_px": 2385.0,
+    "control": 1,
+    "present_junction": null,
+    "dist_present_m": null,
+    "loo_m": 4.05,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "tie to ITM-AVM-VM165-2-51-70 (position from that plate's fit)",
+    "x_frame": 937.21,
+    "y_frame": 1462.69
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300117.20647038094,
+     5039582.693025673
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P49B-TIE-O",
+    "item_id": "ITM-AVM-VM165-2-52-70B",
+    "name_hist": "Ottawa north frontage at the seam",
+    "col_px": 325.0,
+    "row_px": 5100.0,
+    "control": 1,
+    "present_junction": null,
+    "dist_present_m": null,
+    "loo_m": 4.25,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "tie to ITM-AVM-VM165-2-51-70 (position from that plate's fit)",
+    "x_frame": 1054.79,
+    "y_frame": 1388.7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300234.7898751273,
+     5039508.699019511
+    ]
+   }
+  }
+ ]
+}

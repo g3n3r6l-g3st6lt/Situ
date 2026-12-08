@@ -1,0 +1,1048 @@
+{
+ "type": "FeatureCollection",
+ "name": "h18_buildings",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:32188"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-01",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "2",
+    "construction": "brick",
+    "use_raw": "tenements (rear 1-storey frame sheds)",
+    "occupant": null,
+    "addresses_1918": "Shannon 215–219",
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300070.54321680503,
+     5039493.468287058
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-02",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "2",
+    "construction": "brick",
+    "use_raw": "tenements",
+    "occupant": null,
+    "addresses_1918": null,
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300078.5838738012,
+     5039506.509840633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-03",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "court",
+    "storeys_raw": null,
+    "construction": null,
+    "use_raw": "Diamond Court (open court between tenement rows)",
+    "occupant": null,
+    "addresses_1918": null,
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300082.7011227252,
+     5039514.322173875
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-04",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "2–3",
+    "construction": "brick",
+    "use_raw": "tenements 'A' and 'B'",
+    "occupant": null,
+    "addresses_1918": null,
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300087.7320948355,
+     5039521.652957536
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-05",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "3",
+    "construction": "brick",
+    "use_raw": "tenements 'C', 'D', 'E'",
+    "occupant": null,
+    "addresses_1918": "Ann 228–234",
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300096.4703882157,
+     5039534.910597913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-06",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "1–2",
+    "construction": "brick",
+    "use_raw": "No. 15 brass foundry (12-inch walls, 4-inch pilasters)",
+    "occupant": "The James Robertson Co. Limited",
+    "addresses_1918": "Shannon 195",
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300099.372350829,
+     5039489.132616336
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-07",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "2",
+    "construction": "brick",
+    "use_raw": "No. 14 pattern vault (concrete floor 2nd)",
+    "occupant": "The James Robertson Co. Limited",
+    "addresses_1918": null,
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300102.9684691073,
+     5039507.1434220495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-08",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "2",
+    "construction": "brick",
+    "use_raw": "No. 13 garage 1st, chemical laboratory 2nd",
+    "occupant": "The James Robertson Co. Limited",
+    "addresses_1918": "Ann 228",
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300110.21517980314,
+     5039519.786144185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-09",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "2",
+    "construction": "brick",
+    "use_raw": "sand blast (concrete floor 2nd)",
+    "occupant": "The James Robertson Co. Limited",
+    "addresses_1918": null,
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300108.58914124325,
+     5039497.75992081
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-10",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "1–2",
+    "construction": "brick and frame",
+    "use_raw": "smelter refinery, furnace",
+    "occupant": "The James Robertson Co. Limited",
+    "addresses_1918": "Shannon 185",
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300109.7289602308,
+     5039475.443546668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-11",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "1",
+    "construction": "frame",
+    "use_raw": "bullet department, lead melting",
+    "occupant": "The James Robertson Co. Limited",
+    "addresses_1918": null,
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300120.34651799884,
+     5039494.482331107
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-12",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "1–1½",
+    "construction": "brick",
+    "use_raw": "No. 12 smelting plant",
+    "occupant": "The James Robertson Co. Limited",
+    "addresses_1918": "Ann 196",
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300129.9028351585,
+     5039508.184489083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-13",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "2",
+    "construction": "frame",
+    "use_raw": "storage",
+    "occupant": null,
+    "addresses_1918": "Shannon 183",
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300126.0073817083,
+     5039475.095446028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-194-14",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "kind": "building",
+    "storeys_raw": "3",
+    "construction": "brick",
+    "use_raw": "tenements",
+    "occupant": null,
+    "addresses_1918": "Ann 184–194",
+    "position": "label point inside the outline; outline not traced",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at full resolution (Claude); north two thirds of block 194 only",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300149.81146139244,
+     5039504.755692139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-193-01",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "kind": "building",
+    "storeys_raw": "3 and basement",
+    "construction": "brick",
+    "use_raw": "leather warehouse (city connections; floors, columns and roof of slow-burning construction)",
+    "occupant": "Marlatt & Armstrong Ltd",
+    "addresses_1918": "Shannon 216–218",
+    "position": "label point inside the outline",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300053.0807788069,
+     5039475.17648822
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-193-02",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "kind": "building",
+    "storeys_raw": "1–2",
+    "construction": "frame",
+    "use_raw": "scrap metals",
+    "occupant": null,
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300048.5605319195,
+     5039443.117228658
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-193-03",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "kind": "building",
+    "storeys_raw": "1",
+    "construction": "frame",
+    "use_raw": "junk",
+    "occupant": null,
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300062.37803265016,
+     5039450.837632594
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-193-04",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "kind": "building",
+    "storeys_raw": "2",
+    "construction": "brick",
+    "use_raw": "tenements",
+    "occupant": null,
+    "addresses_1918": "Shannon 202–206",
+    "position": "label point inside the outline",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300084.66101110645,
+     5039461.218372996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-193-05",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "kind": "building",
+    "storeys_raw": "2–2½",
+    "construction": "brick",
+    "use_raw": "tenements",
+    "occupant": null,
+    "addresses_1918": "Colborne 145–149",
+    "position": "label point inside the outline",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300063.0376033571,
+     5039416.86576648
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-193-06",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "kind": "building",
+    "storeys_raw": "1",
+    "construction": "frame",
+    "use_raw": "'B.Sm.' (abbreviation as printed)",
+    "occupant": null,
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300088.4940052588,
+     5039411.447192948
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-193-07",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "kind": "building",
+    "storeys_raw": "1–2",
+    "construction": "brick",
+    "use_raw": "club rooms, gymnasium",
+    "occupant": null,
+    "addresses_1918": "Shannon 166–168",
+    "position": "label point inside the outline",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300127.57029693935,
+     5039421.79222943
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-193-08",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "kind": "building",
+    "storeys_raw": "1",
+    "construction": "frame",
+    "use_raw": "'L' storage of carts (roof supported on cast-iron columns)",
+    "occupant": "Montreal Light, Heat & Power Co.",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.18,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300157.0859978935,
+     5039410.673425211
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-01",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "2 and basement",
+    "construction": "brick",
+    "use_raw": "No. 11 warehouse 1st, general offices 2nd",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300104.392052139,
+     5039561.985278048
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-02",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "2",
+    "construction": "brick",
+    "use_raw": "driveway 1st, storage 2nd",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300119.6924398733,
+     5039576.236468071
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-03",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "1–2",
+    "construction": "brick",
+    "use_raw": "No. 1 lead pipe works, wood working 2nd",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300131.82089871174,
+     5039586.906668874
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-04",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": null,
+    "construction": "brick",
+    "use_raw": "No. 10 plumbers' supplies warehouse, shipping office 1st",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300129.0280335609,
+     5039549.079137484
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-05",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "2–3",
+    "construction": "brick",
+    "use_raw": "No. 2 lead pipe works; buffing and nickel plating 2nd, tank finishing",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300151.783922926,
+     5039572.501831353
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-06",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": null,
+    "construction": "brick",
+    "use_raw": "No. 9 galvanized iron warehouse",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300150.6619583593,
+     5039540.3375814445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-07",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "2–3",
+    "construction": "brick",
+    "use_raw": "No. 3 tin storage 1st, brass shop 2nd",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300167.1756336455,
+     5039564.438520269
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-08",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "1 and basement",
+    "construction": "brick",
+    "use_raw": "No. 4 metal storage",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300177.48299547867,
+     5039559.038765399
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-09",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "2",
+    "construction": "stone or concrete",
+    "use_raw": "No. 8 packing 1st, storage 2nd",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": "Ann 177–179",
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300160.7751715659,
+     5039525.90902743
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-10",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "1",
+    "construction": "frame",
+    "use_raw": "pipe shed",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300166.46788976644,
+     5039540.598714495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-11",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "1",
+    "construction": "frame",
+    "use_raw": "'5' iron storage",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300188.68823887984,
+     5039550.517841282
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-12",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "1",
+    "construction": "frame",
+    "use_raw": "'6' storage of plumbers' supplies",
+    "occupant": "Jas. Robertson Co. Ltd",
+    "addresses_1918": null,
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300200.085237346,
+     5039547.19804732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-13",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "2 and basement",
+    "construction": "brick",
+    "use_raw": "Wm. Lunn Protestant School (concrete floors covered with hardwood; enclosed fire escape; terra cotta partitions)",
+    "occupant": null,
+    "addresses_1918": "Ann 169–173",
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300196.76199230715,
+     5039510.944311096
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-14",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "3",
+    "construction": "brick",
+    "use_raw": "tenements",
+    "occupant": null,
+    "addresses_1918": "Dalhousie 206–214",
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300220.24701068975,
+     5039545.766334788
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bldg_id": "B18-200-15",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "kind": "building",
+    "storeys_raw": "3",
+    "construction": "brick",
+    "use_raw": "tenements",
+    "occupant": null,
+    "addresses_1918": "Dalhousie 196–200",
+    "position": "label point inside the outline",
+    "pos_error_m": 3.23,
+    "transform": "helmert",
+    "reading_status": "read at preview resolution (Claude); check at full resolution",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05",
+    "carried_to_c1927": "no (needs a decision)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300234.62185163196,
+     5039538.235734946
+    ]
+   }
+  }
+ ]
+}

@@ -142,7 +142,7 @@
   ];
   const state = {
     era: "now",                      // "now", "1912" or "compare" (1912 above, today below, moving together)
-    hmeasure: "nach", hradius: "800", hbld: "1912",     // the past's buildings: outlines on the 1912 atlas, the May 1918 plan, or carried to c1927
+    hmeasure: "nach", hradius: "800", hbld: "1912", hstreets: "segments", hlabels: "none",
     tab: "s1",
     s1try: "details", s1mode: "walk", reachStart: null, reachStep: 0, routeA: null, routeB: null, routeSlack: 2,
     s2net: "ped", s2measure: "NACH", s2radius: 2, s2view: "one",
@@ -162,7 +162,7 @@
 
   host.innerHTML = `
   <div class="lab-top">
-  <div class="lab-era" role="group" aria-label="Era">${[["now", "Today"], ["1912", "1912"], ["compare", "Compare"]].map(([v, l]) =>
+  <div class="lab-era" role="group" aria-label="Era">${[["now", "Today"], ["1912", "Historical"], ["compare", "Compare"]].map(([v, l]) =>
     `<button type="button" data-era="${v}"${v !== "now" && !H ? ' disabled title="The past era\'s data did not load (outputs/hist/web_data.js)"' : ""} aria-pressed="${v === "now"}">${l}</button>`).join("")}</div>
   <div class="lab-tabs" role="tablist" aria-label="Systems">${TABS.map(t =>
     `<button type="button" role="tab" data-tab="${t.id}"${t.id === "all" ? ' class="lab-all"' : ""}${t.ok ? "" : ` disabled title="This system's data did not load (outputs/${t.id}/web_data.js)"`}><span>${t.tag || t.id.toUpperCase()}</span>${t.name}</button>`).join("")}</div>
@@ -274,6 +274,28 @@
     });
   }
   const hcol = () => state.hmeasure + "_" + state.hradius;
+  const archiveGroups = {}, archiveRecords = new Map();
+  const archiveLabels = {pilot_streets: "1890 streets", pilot_junctions: "1890 junctions", nodes1912: "1912 nodes",
+    junctions1918: "1918 registration", junctions1949: "1949 registration", addresses1918: "Address readings", labels1918: "Building labels"};
+  for (const [key, records] of Object.entries(H?.archive || {})) {
+    const layer = archiveGroups[key] = pmap.layer(key);
+    for (const record of records) {
+      const id = key + "/" + record.id;
+      archiveRecords.set(id, record);
+      const attrs = {"data-archive": id, stroke: "#141414", fill: "#f3bd63"};
+      const marker = record.pts.length === 1 ? pmap.dot(layer, record.pts[0], 4, attrs)
+        : pmap.line(layer, record.pts, {...attrs, stroke: "#f3bd63", fill: "none", "stroke-width": 4});
+      marker.addEventListener("pointermove", ev => pmap.tip(ev, esc(record.fields.name_hist || record.fields.street_hist || record.fields.street || record.id)));
+      marker.addEventListener("pointerleave", () => pmap.untip());
+      marker.addEventListener("click", () => { if (!pmap.wasDrag()) select({kind: "archive", id}); });
+    }
+  }
+  function activeArchive() {
+    if (!H?.archive || !past()) return null;
+    if (state.tab === "s1") return state.hstreets;
+    if (state.tab === "s4" && state.hbld === "1918") return state.hlabels;
+    return null;
+  }
   // in Compare, both eras are shown on the same footprint: the study area. Outside it, each era has its own context
   // (today's edge streets, 1912's halo and ring), drawn faint and left out of the ranking, so like is set beside like.
   const insideB = (p, ring) => { let ins = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
@@ -365,7 +387,11 @@
   function paintPast() {
     const on1 = H && past() && state.tab !== "s2", on2 = H && past() && state.tab === "s2", onb = H && H.buildings && past() && (state.tab === "s4" || state.tab === "all");
 
-    h1Layer.style.display = on1 ? "" : "none";
+    const archive = activeArchive();
+    const otherPeriod = ["pilot_streets", "pilot_junctions", "junctions1918", "junctions1949"].includes(archive);
+    for (const [key, layer] of Object.entries(archiveGroups)) layer.style.display = key === archive ? "" : "none";
+    h1Layer.style.display = on1 && !otherPeriod ? "" : "none";
+    $(".lab-pmap .lab-maptag").textContent = otherPeriod ? archiveLabels[archive] : state.tab === "s4" ? state.hbld : "1912";
     hbLayer.style.display = onb ? "" : "none";
     if (onb) Object.values(hbRec).forEach(b => hbEl[b.id].setAttribute("class", b.year !== state.hbld ? "lab-hbld off" :
       "lab-hbld " + (state.tab === "all" ? "ov" : HB_COL[b.construction] || "unknown") + (b.nested_in ? " nested" : "") + (state.pick && state.pick.kind === "hbld" && state.pick.id === b.id ? " picked" : "")));
@@ -1042,6 +1068,7 @@
     if (p.kind === "home7") return back + home7HTML(h7[p.id]) + PROV;
     if (p.kind === "segment") { const h = segmentHTML(seg[p.id]); return back + h + onlyNote("street") + PROV; }
     if (p.kind === "junction") { const h = junctionHTML(p.id); return back + h + onlyNote("junction") + PROV; }
+    if (p.kind === "archive") return back + archiveHTML(archiveRecords.get(p.id), p.id.split("/")[0]);
     if (p.kind === "hseg") return back + hsegHTML(hseg[p.id]) + PROVH;
     if (p.kind === "hnet") return back + hnetHTML(hnet[p.id]) + PROVH;
     if (p.kind === "hbld") return back + hbldHTML(hbRec[p.id]) + PROVH;
@@ -1049,6 +1076,22 @@
   }
   const PROVH = `<p class="sx-prov">The past era repeats the historical workspace's files exactly (the Lab's tests check it). How the 1912 network was read: <a href="h1-streets.html">S1 · past</a>; its values: <a href="h2-scores.html">S2 · past</a>.</p>`;
   const NAMEW = { documented: "documented: printed on the plate, or listed in a 1912 directory", inferred: "inferred: read as the same street, not printed on this stretch", unknown: "unknown: no name found" };
+  function archiveHTML(record, key) {
+    const fields = record.fields;
+    const labels = {item_id:"Archive item", street:"Street", numbers_raw:"Number on plan", label_1918:"Plan label", reading_status:"Reading",
+      footprint_id:"Outline", construction:"Construction", use_raw:"Use", storeys_raw:"Storeys", occupant:"Occupant",
+      ways:"Connected ways", form:"Junction form", from_junction:"From", to_junction:"To", geometry_note:"Geometry",
+      walk_status:"Walking access", car_status:"Car access", surface_status:"Surface", pos_error_m:"Position error (m)",
+      geometry_status_1890:"1890 geometry", geometry_status_c1927:"c1927 geometry", present_junction:"Present junction",
+      reading:"Registration check", dist_present_m:"Distance to present junction (m)", loo_m:"Leave-one-out error (m)"};
+    const details = Object.entries(labels).filter(([k]) => Object.hasOwn(fields, k)).map(([k,label]) =>
+      `<tr><th>${label}</th><td>${esc(fields[k] ?? "unknown")}</td></tr>`).join("");
+    let html = `<h2 class="lab-pt">${esc(fields.name_hist || fields.street_hist || fields.street || record.id)}</h2><p>${esc(archiveLabels[key])} · ${esc(record.id)}</p><table class="lab-vals">${details}</table>`;
+    if (record.continuity_present) html += record.continuity_present.map(r => `<p>Present junction ${esc(r.present_junction)} · ${esc(r.distance_m)} m apart. ${esc(r.reading)} (comparison only).</p>`).join("");
+    if (record.establishments) html += `<details><summary>1927 directory entries on this street stretch (${record.establishments.length})</summary><ul>${record.establishments.map(r => `<li>${esc(r.name_raw)} · ${esc(r.listing_id)} · ${esc(r.transcription_status)}</li>`).join("")}</ul></details>`;
+    if (record.addr_crosswalk_1918_1927) html += `<h3>1927 directory comparison</h3>` + record.addr_crosswalk_1918_1927.map(r => `<p>${esc(r.number_1918)} · ${esc(r.result)}. ${esc(r.names_1927 || "")} (${esc(r.rule_status)}, ${esc(r.decision)}).</p>`).join("");
+    return html + '<p><a href="past-sources.html">Historical sources</a></p>';
+  }
   function hsegHTML(s) {
     return `<h2 class="lab-pt">${esc(s.name || "A street with no name")}</h2><p class="sub">${s.id} · ${s.len} m · ${esc(HCLS[s.cls] || s.cls)} · ${esc(HZONE[s.zone])} · 1912</p>
       <h3 class="lab-s"><a href="h1-streets.html" title="the S1 past page">S1 · past</a> · the street in 1912</h3>
@@ -1312,7 +1355,7 @@
   const STATUS = { s1: ["tests pass", "readings: reviewed"], s2: ["tests pass"], s3: ["tests pass", "readings: reviewed"], s4: ["tests pass"],
     s5: ["tests pass"], s6: ["tests pass", "detections: Mapillary's"], s7: ["tests pass"], s8: ["tests pass"], s9: ["partial"] };
   function overviewSide() {
-    if (past()) return `<h2 class="lab-t">Overview · ${state.era === "1912" ? "1912" : "1912 and today"}</h2><p>Click a street or a building for everything the past era knows about it. So far the past era has the streets (H-S1), their space syntax values (H-S2) and the building outlines traced on three blocks (H-S4). The others are not started.</p>` + pastSide();
+    if (past()) return `<h2 class="lab-t">Historical overview</h2><p>Select a street or building to see its source and date. Streets includes the registered junctions. Buildings includes address readings from the May 1918 insurance plan.</p>` + pastSide();
     const rows = TABS.filter(t => /^s\d$/.test(t.id)).map(t => { const D = { s1: S1, s2: S2, s3: S3, s4: S4, s5: S5, s6: S6, s7: S7, s8: S8, s9: S9 }[t.id];
       const ts = D && D.tests ? D.tests : [], f = ts.filter(x => x.status === "fail").length;
       return `<li><button type="button" class="sx-link" data-tab="${t.id}"><b>${t.id.toUpperCase()}</b> ${esc(t.name)}</button> ${(STATUS[t.id] || []).map((w, i) =>
@@ -1323,7 +1366,7 @@
   function pastSide() {
     const t = state.tab, M = H.meta;
     let h = state.era === "compare"
-      ? `<p class="sub">1912 above, today below, on the same ground: the two maps move together, so a place sits at the same spot on both. Click either one.</p>`
+      ? `<p class="sub">The historical map is above today's map. Pan or zoom either map to compare the same ground.</p>`
       : "";
     if (t === "s4") {
       const B = M.buildings, b = B[state.hbld];
@@ -1337,7 +1380,13 @@
     } else if (t === "s2") h += seg2("hmeasure", [["nach", "choice"], ["nain", "integration"]]) + seg2("hradius", [["400", "400 m"], ["800", "800 m"]]) +
       `<p class="sub">${M.reported.segments} segments inside the study area and its halo carry values (${M.reported.km} km). The ring beyond the halo is analysed so they have a city around them, and is not reported.${state.era === "compare" ? " To set like beside like, Compare colours only the streets inside the study area, in both eras, each ranked among its own; the rest is drawn faint as context. Each era was analysed with its own city around it, so a rank compares a street's place in its own network." : ""}</p>`;
     else h += `<p class="sub">${M.segmap.segments} segments, ${M.segmap.km} km: ${M.segmap.class.street} streets, ${M.segmap.class.lane} lanes or courts and ${M.segmap.class.open_area} open areas. Names: ${M.segmap.name_status.documented} documented, ${M.segmap.name_status.inferred} inferred, ${M.segmap.name_status.unknown} unknown.</p>`;
-    return h + `<p class="sub">Read from the ${esc(M.atlas)}, registered onto today's ground. The past era's represented period is ${esc(M.represented)}. Status: partial; ${t === "s4" ? "the outlines are traced from the plans" : "the network is read from the plates"}, so readings: assumption.</p>
+    if (H.archive && t === "s1") {
+      const keys = ["pilot_streets", "pilot_junctions", "nodes1912", "junctions1918", "junctions1949"];
+      h = seg2("hstreets", [["segments","1912 streets"], ...keys.map(k => [k,archiveLabels[k]])]) + (state.hstreets === "segments" ? h :
+        `<p>${H.archive[state.hstreets].length} records. Select a mark to inspect its source fields. The 1918 and 1949 junctions locate the plans on today's ground.</p>`);
+    }
+    if (H.archive && t === "s4" && state.hbld === "1918") h += seg2("hlabels", [["none","Outlines only"],["addresses1918","Address readings"],["labels1918","Building labels"]]) + '<p class="sub">Points are machine readings of labels on the May 1918 plan.</p>';
+    return h + `<p class="sub">Represented period: ${esc(M.represented)}. Each layer retains the date of its source.</p>
       <p><a href="h1-streets.html">S1 · past</a> · <a href="h2-scores.html">S2 · past</a> · <a href="h4-buildings.html">S4 · past</a> · <a href="past-sources.html">past sources</a></p>`;
   }
 
@@ -1698,6 +1747,7 @@
     if (pick.kind === "surf6") return mid(s6[pick.id].ring);
     if (pick.kind === "home7") return h7[pick.id].xy;
     if (pick.kind === "odb") return S4.odb_alone.find(o => o.id === pick.id).xy;
+    if (pick.kind === "archive") return archiveRecords.get(pick.id).pts[0];
     if (pick.kind === "hseg") return hseg[pick.id].pts[Math.floor(hseg[pick.id].pts.length / 2)];
     if (pick.kind === "hnet") return hnet[pick.id].pts[Math.floor(hnet[pick.id].pts.length / 2)];
     if (pick.kind === "hbld") { const r = hbRec[pick.id].ring; return [r.reduce((a, p) => a + p[0], 0) / r.length, r.reduce((a, p) => a + p[1], 0) / r.length]; }
@@ -1801,6 +1851,7 @@
     const group = b.closest(".lab-seg");
     if (group) {
       state[group.dataset.key] = b.dataset.v;
+      if (["hstreets","hlabels","hbld"].includes(group.dataset.key)) state.pick = null;
       if (group.dataset.key === "s2net" && state.s2radius > RADII[state.s2net].length - 1) state.s2radius = RADII[state.s2net].length - 1;
       if (group.dataset.key === "s1mode") state.reachStep = 0;
       if (group.dataset.key === "s8tool") stopWalk();

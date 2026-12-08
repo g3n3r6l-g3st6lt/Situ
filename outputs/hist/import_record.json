@@ -1,5 +1,5 @@
 {
- "made": "2026-11-26T21:24:25+00:00",
+ "made": "2026-12-08T16:43:53+00:00",
  "tool": "tools/hist_import.py",
  "read": [
   {
@@ -61,6 +61,56 @@
    "path": "historical_situ/register/assistant_geometry_comparisons_pending.json",
    "sha256": "241e15b0a9614631f5baf5c70bf9a64997d4f340cb0a820384f2b77a73812975",
    "copied_to": "outputs/hist/h4_geometry_comparisons_pending.json"
+  },
+  {
+   "path": "historical_situ/exports/geojson/h_segments.geojson",
+   "sha256": "4146ce94259d9393f4e42a3c206b05667459d7e8a803329131f5983d8f0526c8",
+   "copied_to": "outputs/hist/h_segments.geojson"
+  },
+  {
+   "path": "historical_situ/exports/geojson/h_junctions.geojson",
+   "sha256": "389e6efccd1ed69d9da5688ac57dc142fd5d4c3047d9f7bd7925de20c414edc7",
+   "copied_to": "outputs/hist/h_junctions.geojson"
+  },
+  {
+   "path": "historical_situ/exports/geojson/h12_segmap_nodes.geojson",
+   "sha256": "e807131dfc4518cbe842adb6e45f3559c332ad24fd0cd05ce9b78d62fc9d3e75",
+   "copied_to": "outputs/hist/h12_segmap_nodes.geojson"
+  },
+  {
+   "path": "historical_situ/exports/geojson/h18_junctions.geojson",
+   "sha256": "4742527a49ce76c80b5df115d5d6ea6a54959c737abf59de50a61ef844a5e624",
+   "copied_to": "outputs/hist/h18_junctions.geojson"
+  },
+  {
+   "path": "historical_situ/exports/geojson/h49_junctions.geojson",
+   "sha256": "c435f8e167602106a464a832e14c5df9ae9b1b279ea9b25684215c1def310ba7",
+   "copied_to": "outputs/hist/h49_junctions.geojson"
+  },
+  {
+   "path": "historical_situ/exports/geojson/h18_addresses.geojson",
+   "sha256": "fd00e11f3f7de2a3b656e6033aaf491bf380608e1929807cff5aaf4a4acbf606",
+   "copied_to": "outputs/hist/h18_addresses.geojson"
+  },
+  {
+   "path": "historical_situ/exports/geojson/h18_buildings.geojson",
+   "sha256": "9a3ee5049377a53e11a74326e891cc233fa47ed4b346eff377d3554ccff0c57b",
+   "copied_to": "outputs/hist/h18_buildings.geojson"
+  },
+  {
+   "path": "historical_situ/exports/csv/continuity_present.csv",
+   "sha256": "907b4318a6883587472041459595ac0dd2ec3b17d5ce2e61115d1358bbf85c49",
+   "copied_to": "outputs/hist/continuity_present.csv"
+  },
+  {
+   "path": "historical_situ/exports/csv/establishments.csv",
+   "sha256": "6d985456273f7a93ad57fcc69dba2a6c13ba9068434cd6f8bb07c785abd13625",
+   "copied_to": "outputs/hist/establishments.csv"
+  },
+  {
+   "path": "historical_situ/exports/csv/addr_crosswalk_1918_1927.csv",
+   "sha256": "aa3c3064a17cb7c3721c05a03805bd57c086691a993a15af0f5e3b5cb6e3334e",
+   "copied_to": "outputs/hist/addr_crosswalk_1918_1927.csv"
   },
   {
    "path": "historical_situ/register/sources.csv",

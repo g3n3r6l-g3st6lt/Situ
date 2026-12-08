@@ -1,0 +1,147 @@
+xw_id,addr_id,street,number_1918,rule_id,rule,window_1927,listings_1927,names_1927,result,rule_status,decision
+A18-SHAN-218-218,A18-SHAN-218,Shannon,218,N07,linear,330–338,VL27-SHAN-029,334 Weiman Sam,listed in 1927,inferred,D021
+A18-SHAN-216-216,A18-SHAN-216,Shannon,216,N07,linear,328–336,VL27-SHAN-028;VL27-SHAN-029,328 De Repentigny J B; 334 Weiman Sam,listed in 1927,inferred,D021
+A18-SHAN-206-206,A18-SHAN-206,Shannon,206,N07,linear,318–326,VL27-SHAN-026;VL27-SHAN-027,326 Lord Omer r; 326 Guerin Mrs F r,listed in 1927,inferred,D021
+A18-SHAN-204-204,A18-SHAN-204,Shannon,204,N07,linear,316–324,VL27-SHAN-025,316 Cumming Daniel,listed in 1927,inferred,D021
+A18-SHAN-202-202,A18-SHAN-202,Shannon,202,N07,linear,314–322,VL27-SHAN-024;VL27-SHAN-025,314 Harrington John; 316 Cumming Daniel,listed in 1927,inferred,D021
+A18-SHAN-184-184,A18-SHAN-184,Shannon,184,N07,linear,296–304,VL27-SHAN-019;VL27-SHAN-020;VL27-SHAN-021,296 Lajoie Mrs E wid J; 298 Beauchamp Mrs V; 300 Wilson Miss Marg,listed in 1927,inferred,D021
+A18-SHAN-184-186,A18-SHAN-184,Shannon,186,N07,linear,298–306,VL27-SHAN-020;VL27-SHAN-021,298 Beauchamp Mrs V; 300 Wilson Miss Marg,listed in 1927,inferred,D021
+A18-SHAN-170-170,A18-SHAN-170,Shannon,170,N07,linear,282–290,VL27-SHAN-007;VL27-SHAN-009;VL27-SHAN-011;VL27-SHAN-013,282 Griffintown Boys' Club; 284 Charbonneau A; 286 Norman Albert; 288 Auger Henri,listed in 1927,inferred,D021
+A18-SHAN-170-172,A18-SHAN-170,Shannon,172,N07,linear,284–292,VL27-SHAN-009;VL27-SHAN-011;VL27-SHAN-013;VL27-SHAN-016,284 Charbonneau A; 286 Norman Albert; 288 Auger Henri; 292 Swift Mrs L wid T,listed in 1927,inferred,D021
+A18-SHAN-170-174,A18-SHAN-170,Shannon,174,N07,linear,286–294,VL27-SHAN-011;VL27-SHAN-013;VL27-SHAN-016;VL27-SHAN-018,286 Norman Albert; 288 Auger Henri; 292 Swift Mrs L wid T; 294 Pagan Charles,listed in 1927,inferred,D021
+A18-SHAN-170-176,A18-SHAN-170,Shannon,176,N07,linear,288–296,VL27-SHAN-013;VL27-SHAN-016;VL27-SHAN-018;VL27-SHAN-019,288 Auger Henri; 292 Swift Mrs L wid T; 294 Pagan Charles; 296 Lajoie Mrs E wid J,listed in 1927,inferred,D021
+A18-SHAN-170-178,A18-SHAN-170,Shannon,178,N07,linear,290–298,VL27-SHAN-016;VL27-SHAN-018;VL27-SHAN-019;VL27-SHAN-020,292 Swift Mrs L wid T; 294 Pagan Charles; 296 Lajoie Mrs E wid J; 298 Beauchamp Mrs V,listed in 1927,inferred,D021
+A18-SHAN-170-180,A18-SHAN-170,Shannon,180,N07,linear,292–300,VL27-SHAN-016;VL27-SHAN-018;VL27-SHAN-019;VL27-SHAN-020;VL27-SHAN-021,292 Swift Mrs L wid T; 294 Pagan Charles; 296 Lajoie Mrs E wid J; 298 Beauchamp Mrs V; 300 Wilson Miss Marg,listed in 1927,inferred,D021
+A18-SHAN-168-168,A18-SHAN-168,Shannon,168,N07,linear,280–288,VL27-SHAN-007;VL27-SHAN-009;VL27-SHAN-011;VL27-SHAN-013,282 Griffintown Boys' Club; 284 Charbonneau A; 286 Norman Albert; 288 Auger Henri,listed in 1927,inferred,D021
+A18-SHAN-166-166,A18-SHAN-166,Shannon,166,N07,linear,278–286,VL27-SHAN-007;VL27-SHAN-009;VL27-SHAN-011,282 Griffintown Boys' Club; 284 Charbonneau A; 286 Norman Albert,listed in 1927,inferred,D021
+A18-COLB-161-161,A18-COLB-161,Colborne,161,N03,same,161,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-COLB-157-157,A18-COLB-157,Colborne,157,N03,same,157,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-COLB-155-155,A18-COLB-155,Colborne,155,N03,same,155,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-COLB-145-145,A18-COLB-145,Colborne,145,N03,same,145,VL27-COLB-068,145 Phelan F H,listed in 1927,documented by corner tests,D021
+A18-COLB-145-147,A18-COLB-145,Colborne,147,N03,same,147,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-COLB-145-149,A18-COLB-145,Colborne,149,N03,same,149,VL27-COLB-075,149 Gareau Cesaire,listed in 1927,documented by corner tests,D021
+A18-COLB-141-141,A18-COLB-141,Colborne,141,N03,same,141,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-COLB-141-143,A18-COLB-141,Colborne,143,N03,same,143,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-COLB-137-137,A18-COLB-137,Colborne,137,N03,same,137,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-COLB-137-139,A18-COLB-137,Colborne,139,N03,same,139,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-COLB-135-135,A18-COLB-135,Colborne,135,N03,same,135,VL27-COLB-054,135 Proulx Alexandre,listed in 1927,documented by corner tests,D021
+A18-COLB-133-133,A18-COLB-133,Colborne,133,N03,same,133,VL27-COLB-050,133 Cullen Ed,listed in 1927,documented by corner tests,D021
+A18-COLB-131-131,A18-COLB-131,Colborne,131,N03,same,131,VL27-COLB-044;VL27-COLB-045,131 Martin Ern; 131a Ahearn Mrs wid Patrick,listed in 1927,documented by corner tests,D021
+A18-COLB-131-131½,A18-COLB-131,Colborne,131½,N03,same,131,VL27-COLB-044;VL27-COLB-045,131 Martin Ern; 131a Ahearn Mrs wid Patrick,listed in 1927,documented by corner tests,D021
+A18-COLB-127-127,A18-COLB-127,Colborne,127,N03,same,127,VL27-COLB-036,127 Kelly Wm,listed in 1927,documented by corner tests,D021
+A18-COLB-127-129,A18-COLB-127,Colborne,129,N03,same,129,VL27-COLB-040,129 Stacey Jas,listed in 1927,documented by corner tests,D021
+A18-COLB-123-123,A18-COLB-123,Colborne,123,N03,same,123,VL27-COLB-030,123 Godin Romeo,listed in 1927,documented by corner tests,D021
+A18-COLB-123-125,A18-COLB-123,Colborne,125,N03,same,125,VL27-COLB-032,125 Brackin Ernest,listed in 1927,documented by corner tests,D021
+A18-COLB-119-119,A18-COLB-119,Colborne,119,N03,same,119,VL27-COLB-026,119 Filion Alph,listed in 1927,documented by corner tests,D021
+A18-COLB-119-121,A18-COLB-119,Colborne,121,N03,same,121,VL27-COLB-028,121 Stroller C,listed in 1927,documented by corner tests,D021
+A18-COLB-117-117,A18-COLB-117,Colborne,117,N03,same,117,VL27-COLB-020;VL27-COLB-021;VL27-COLB-022,117 Vandelac Napoleon; 117a Langevin C; 117a Groulx Elz,listed in 1927,documented by corner tests,D021
+A18-COLB-117-117½,A18-COLB-117,Colborne,117½,N03,same,117,VL27-COLB-020;VL27-COLB-021;VL27-COLB-022,117 Vandelac Napoleon; 117a Langevin C; 117a Groulx Elz,listed in 1927,documented by corner tests,D021
+A18-COLB-115-115,A18-COLB-115,Colborne,115,N03,same,115,VL27-COLB-016;VL27-COLB-017;VL27-COLB-018,115 Wagner Benj; 115a Brackin Mrs E wid W H; 115a Douel Alb,listed in 1927,documented by corner tests,D021
+A18-COLB-115-115½,A18-COLB-115,Colborne,115½,N03,same,115,VL27-COLB-016;VL27-COLB-017;VL27-COLB-018,115 Wagner Benj; 115a Brackin Mrs E wid W H; 115a Douel Alb,listed in 1927,documented by corner tests,D021
+A18-COLB-113-113,A18-COLB-113,Colborne,113,N03,same,113,VL27-COLB-012;VL27-COLB-013;VL27-COLB-014,113 Mathieu Gilbert; 113a Brackin Henry; 113a Mathieu Adelard,listed in 1927,documented by corner tests,D021
+A18-COLB-113-113½,A18-COLB-113,Colborne,113½,N03,same,113,VL27-COLB-012;VL27-COLB-013;VL27-COLB-014,113 Mathieu Gilbert; 113a Brackin Henry; 113a Mathieu Adelard,listed in 1927,documented by corner tests,D021
+A18-COLB-111-111,A18-COLB-111,Colborne,111,N03,same,111,VL27-COLB-008;VL27-COLB-009;VL27-COLB-010,111 Croteau Alfred; 111a Adelin Joseph; 111a Guerin Wm,listed in 1927,documented by corner tests,D021
+A18-COLB-111-111½,A18-COLB-111,Colborne,111½,N03,same,111,VL27-COLB-008;VL27-COLB-009;VL27-COLB-010,111 Croteau Alfred; 111a Adelin Joseph; 111a Guerin Wm,listed in 1927,documented by corner tests,D021
+A18-COLB-109-109,A18-COLB-109,Colborne,109,N03,same,109,VL27-COLB-004;VL27-COLB-005;VL27-COLB-006,109 Martin J M; 109a Jolivet Ant; 109a Mullins Andrew,listed in 1927,documented by corner tests,D021
+A18-COLB-109-109A,A18-COLB-109,Colborne,109A,N03,same,109,VL27-COLB-004;VL27-COLB-005;VL27-COLB-006,109 Martin J M; 109a Jolivet Ant; 109a Mullins Andrew,listed in 1927,documented by corner tests,D021
+A18-COLB-107-107,A18-COLB-107,Colborne,107,N03,same,107,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-WILL-170-170,A18-WILL-170,William,170,N04,same,170,VL27-WILL-007,170 Kennedy Mfg Co,listed in 1927,documented by corner tests,D021
+A18-WILL-188-188,A18-WILL-188,William,188,N04,same,188,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-OTTA-143-143,A18-OTTA-143,Ottawa,143,N05,same,143,VL27-OTTA-029;VL27-OTTA-030,143 Renaud H; 143 Minot Adrien,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-141-141,A18-OTTA-141,Ottawa,141,N05,same,141,VL27-OTTA-027;VL27-OTTA-028,141 Ottawa Shoe Hospital; 141a Mascino Pasquale,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-141-141½,A18-OTTA-141,Ottawa,141½,N05,same,141,VL27-OTTA-027;VL27-OTTA-028,141 Ottawa Shoe Hospital; 141a Mascino Pasquale,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-139-139,A18-OTTA-139,Ottawa,139,N05,same,139,VL27-OTTA-025;VL27-OTTA-026,139 Beatty Mrs G wid Geo; 139a Harbour Jos,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-139-139½,A18-OTTA-139,Ottawa,139½,N05,same,139,VL27-OTTA-025;VL27-OTTA-026,139 Beatty Mrs G wid Geo; 139a Harbour Jos,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-137-137½,A18-OTTA-137,Ottawa,137½,N05,same,137,VL27-OTTA-020;VL27-OTTA-021;VL27-OTTA-022,137 Bowes Mrs K wid J; 137a Higgins James; 137a Boyle Miss M,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-137-2-137,A18-OTTA-137-2,Ottawa,137,N05,same,137,VL27-OTTA-020;VL27-OTTA-021;VL27-OTTA-022,137 Bowes Mrs K wid J; 137a Higgins James; 137a Boyle Miss M,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-127-127,A18-OTTA-127,Ottawa,127,N05,same,127,,,"not listed in 1927 (unknown, not absent)",documented by corner tests (Ann corner open),D021
+A18-SHAN-219-219,A18-SHAN-219,Shannon,219,N06,linear,339–347,VL27-SHAN-035;VL27-SHAN-036;VL27-SHAN-037;VL27-SHAN-038;VL27-SHAN-039;VL27-SHAN-040,339a Rodrigue Mrs I; 339b Martin George; 339c Parsons Thos; 339d Mallette J J; 343a Gannon Patrick; 343b Cooper Charles,listed in 1927,inferred,D021
+A18-SHAN-217-217,A18-SHAN-217,Shannon,217,N06,linear,336–345,VL27-SHAN-035;VL27-SHAN-036;VL27-SHAN-037;VL27-SHAN-038;VL27-SHAN-039;VL27-SHAN-040,339a Rodrigue Mrs I; 339b Martin George; 339c Parsons Thos; 339d Mallette J J; 343a Gannon Patrick; 343b Cooper Charles,listed in 1927,inferred,D021
+A18-SHAN-215-215,A18-SHAN-215,Shannon,215,N06,linear,334–343,VL27-SHAN-030;VL27-SHAN-031;VL27-SHAN-032;VL27-SHAN-033;VL27-SHAN-034;VL27-SHAN-035;VL27-SHAN-036;VL27-SHAN-037;VL27-SHAN-038;VL27-SHAN-039;VL27-SHAN-040,335a Borneasy H; 335b Ford E G; 335c Downey Miss; 335d Miller Henry; 335d Murphy Miss M; 339a Rodrigue Mrs I; 339b Martin George; 339c Parsons Thos; 339d Mallette J J; 343a Gannon Patrick; 343b Cooper Charles,listed in 1927,inferred,D021
+A18-SHAN-195-195,A18-SHAN-195,Shannon,195,N06,linear,312–321,,,"not listed in 1927 (unknown, not absent)",inferred,D021
+A18-SHAN-185-185,A18-SHAN-185,Shannon,185,N06,linear,301–310,,,"not listed in 1927 (unknown, not absent)",inferred,D021
+A18-SHAN-183-183,A18-SHAN-183,Shannon,183,N06,linear,299–308,,,"not listed in 1927 (unknown, not absent)",inferred,D021
+A18-SHAN-171-171,A18-SHAN-171,Shannon,171,N06,linear,286–295,VL27-SHAN-012;VL27-SHAN-014;VL27-SHAN-015;VL27-SHAN-017,287 Prentovitch Mrs E; 289 Constans Alb; 291 Slown John; 293 O'Reilly W,listed in 1927,inferred,D021
+A18-SHAN-171-173,A18-SHAN-171,Shannon,173,N06,linear,288–297,VL27-SHAN-014;VL27-SHAN-015;VL27-SHAN-017,289 Constans Alb; 291 Slown John; 293 O'Reilly W,listed in 1927,inferred,D021
+A18-SHAN-167-167,A18-SHAN-167,Shannon,167,N06,linear,282–291,VL27-SHAN-008;VL27-SHAN-010;VL27-SHAN-012;VL27-SHAN-014;VL27-SHAN-015,283 Brown Walter; 285 Sicotte Ernest; 287 Prentovitch Mrs E; 289 Constans Alb; 291 Slown John,listed in 1927,inferred,D021
+A18-SHAN-167-169,A18-SHAN-167,Shannon,169,N06,linear,284–293,VL27-SHAN-010;VL27-SHAN-012;VL27-SHAN-014;VL27-SHAN-015;VL27-SHAN-017,285 Sicotte Ernest; 287 Prentovitch Mrs E; 289 Constans Alb; 291 Slown John; 293 O'Reilly W,listed in 1927,inferred,D021
+A18-SHAN-163-163,A18-SHAN-163,Shannon,163,N06,linear,277–286,VL27-SHAN-003;VL27-SHAN-004;VL27-SHAN-005;VL27-SHAN-006;VL27-SHAN-008;VL27-SHAN-010,277 Arbour Cartage Co; 279 Groulx I; 279 Brown Wm; 281 Maynard Fred; 283 Brown Walter; 285 Sicotte Ernest,listed in 1927,inferred,D021
+A18-SHAN-163-165,A18-SHAN-163,Shannon,165,N06,linear,280–289,VL27-SHAN-006;VL27-SHAN-008;VL27-SHAN-010;VL27-SHAN-012;VL27-SHAN-014,281 Maynard Fred; 283 Brown Walter; 285 Sicotte Ernest; 287 Prentovitch Mrs E; 289 Constans Alb,listed in 1927,inferred,D021
+A18-SHAN-159-159,A18-SHAN-159,Shannon,159,N06,linear,273–282,VL27-SHAN-003;VL27-SHAN-004;VL27-SHAN-005;VL27-SHAN-006,277 Arbour Cartage Co; 279 Groulx I; 279 Brown Wm; 281 Maynard Fred,listed in 1927,inferred,D021
+A18-SHAN-159-161,A18-SHAN-159,Shannon,161,N06,linear,275–284,VL27-SHAN-003;VL27-SHAN-004;VL27-SHAN-005;VL27-SHAN-006;VL27-SHAN-008,277 Arbour Cartage Co; 279 Groulx I; 279 Brown Wm; 281 Maynard Fred; 283 Brown Walter,listed in 1927,inferred,D021
+A18-SHAN-157-157,A18-SHAN-157,Shannon,157,N06,linear,271–280,VL27-SHAN-001;VL27-SHAN-003;VL27-SHAN-004;VL27-SHAN-005,271 Arbour Ls; 277 Arbour Cartage Co; 279 Groulx I; 279 Brown Wm,listed in 1927,inferred,D021
+A18-SHAN-155-155,A18-SHAN-155,Shannon,155,N06,linear,269–278,VL27-SHAN-001;VL27-SHAN-003,271 Arbour Ls; 277 Arbour Cartage Co,listed in 1927,inferred,D021
+A18-SHAN-153-153,A18-SHAN-153,Shannon,153,N06,linear,267–275,VL27-SHAN-001,271 Arbour Ls,listed in 1927,inferred,D021
+A18-ANN-234-234,A18-ANN-234,Ann,234,N01,same,234,VL27-ANN-026,234 Bray Stan,listed in 1927,documented by corner tests,D021
+A18-ANN-232-232,A18-ANN-232,Ann,232,N01,same,232,VL27-ANN-022;VL27-ANN-023;VL27-ANN-024;VL27-ANN-025,232a Windsor James; 232b (no name); 232c Gilbert Sam; 232d Whittingham John,listed in 1927,documented by corner tests,D021
+A18-ANN-230-230,A18-ANN-230,Ann,230,N01,same,230,VL27-ANN-016;VL27-ANN-017;VL27-ANN-018;VL27-ANN-019;VL27-ANN-020;VL27-ANN-021,230a Dunn B; 230b Fawnes Pat; 230c Martin Jas; 230d Miller Georges; 230e Lacey Matthew; 230f Moxham Harry,listed in 1927,documented by corner tests,D021
+A18-ANN-228-228,A18-ANN-228,Ann,228,N01,same,228,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-196-196,A18-ANN-196,Ann,196,N01,same,196,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-192-192,A18-ANN-192,Ann,192,N01,same,192,VL27-ANN-014,192 Watkin H,listed in 1927,documented by corner tests,D021
+A18-ANN-192-194,A18-ANN-192,Ann,194,N01,same,194,VL27-ANN-015,194 Miles James,listed in 1927,documented by corner tests,D021
+A18-ANN-190-190,A18-ANN-190,Ann,190,N01,same,190,VL27-ANN-013,190 Martin M,listed in 1927,documented by corner tests,D021
+A18-ANN-188-188,A18-ANN-188,Ann,188,N01,same,188,VL27-ANN-012,188 McIntyre John,listed in 1927,documented by corner tests,D021
+A18-ANN-184-184,A18-ANN-184,Ann,184,N01,same,184,VL27-ANN-010,184 Lee Wm,listed in 1927,documented by corner tests,D021
+A18-ANN-184-186,A18-ANN-184,Ann,186,N01,same,186,VL27-ANN-011,186 Newman W L,listed in 1927,documented by corner tests,D021
+A18-ANN-180-180,A18-ANN-180,Ann,180,N01,same,180,VL27-ANN-008,180 Greig Peter,listed in 1927,documented by corner tests,D021
+A18-ANN-180-182,A18-ANN-180,Ann,182,N01,same,182,VL27-ANN-009,182 Martin James,listed in 1927,documented by corner tests,D021
+A18-ANN-176-176,A18-ANN-176,Ann,176,N01,same,176,VL27-ANN-006,176 Devine Jas,listed in 1927,documented by corner tests,D021
+A18-ANN-176-178,A18-ANN-176,Ann,178,N01,same,178,VL27-ANN-007,178 Lynch Miss Margaret,listed in 1927,documented by corner tests,D021
+A18-ANN-172-172,A18-ANN-172,Ann,172,N01,same,172,VL27-ANN-004,172 Lee Thomas,listed in 1927,documented by corner tests,D021
+A18-ANN-172-174,A18-ANN-172,Ann,174,N01,same,174,VL27-ANN-005,174 Lee Wm,listed in 1927,documented by corner tests,D021
+A18-ANN-168-168,A18-ANN-168,Ann,168,N01,same,168,VL27-ANN-001,168 Bray Fred,listed in 1927,documented by corner tests,D021
+A18-ANN-168-170,A18-ANN-168,Ann,170,N01,same,170,VL27-ANN-002,170 Cullen James J,listed in 1927,documented by corner tests,D021
+A18-ANN-166-166½,A18-ANN-166,Ann,166½,N01,same,166,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-154-154,A18-ANN-154,Ann,154,N01,same,154,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-152-152,A18-ANN-152,Ann,152,N01,same,152,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-150-150,A18-ANN-150,Ann,150,N01,same,150,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-WILL-150-150,A18-WILL-150,William,150,N04,same,150,VL27-WILL-004,150 Farber M,listed in 1927,documented by corner tests,D021
+A18-WILL-150-152,A18-WILL-150,William,152,N04,same,152,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-OTTA-117-117,A18-OTTA-117,Ottawa,117,N05,same,117,,,"not listed in 1927 (unknown, not absent)",documented by corner tests (Ann corner open),D021
+A18-OTTA-107-107,A18-OTTA-107,Ottawa,107,N05,same,107,,,"not listed in 1927 (unknown, not absent)",documented by corner tests (Ann corner open),D021
+A18-ANN-203-203,A18-ANN-203,Ann,203,N01,same,203,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-197-197,A18-ANN-197,Ann,197,N01,same,197,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-197-199,A18-ANN-197,Ann,199,N01,same,199,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-195-195,A18-ANN-195,Ann,195,N01,same,195,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-193-193,A18-ANN-193,Ann,193,N01,same,193,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-179-179,A18-ANN-179,Ann,179,N01,same,179,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-177-177,A18-ANN-177,Ann,177,N01,same,177,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-185-185,A18-ANN-185,Ann,185,N01,same,185,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-173-173,A18-ANN-173,Ann,173,N01,same,173,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-171-171,A18-ANN-171,Ann,171,N01,same,171,VL27-ANN-003,171 William Lunn School,listed in 1927,documented by corner tests,D021
+A18-ANN-169-169,A18-ANN-169,Ann,169,N01,same,169,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-ANN-161-161,A18-ANN-161,Ann,161,N01,same,161,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-DALH-248-248,A18-DALH-248,Dalhousie,248,N02,same,248,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-DALH-246-246,A18-DALH-246,Dalhousie,246,N02,same,246,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-DALH-244-244,A18-DALH-244,Dalhousie,244,N02,same,244,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-DALH-242-242,A18-DALH-242,Dalhousie,242,N02,same,242,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-DALH-240-240,A18-DALH-240,Dalhousie,240,N02,same,240,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-DALH-236-236,A18-DALH-236,Dalhousie,236,N02,same,236,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-DALH-226-226,A18-DALH-226,Dalhousie,226,N02,same,226,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-DALH-214-214,A18-DALH-214,Dalhousie,214,N02,same,214,VL27-DALH-018,214 Flynn Peter,listed in 1927,documented by corner tests,D021
+A18-DALH-214-216,A18-DALH-214,Dalhousie,216,N02,same,216,VL27-DALH-019,216 Ward Mrs E wid B,listed in 1927,documented by corner tests,D021
+A18-DALH-210-210,A18-DALH-210,Dalhousie,210,N02,same,210,VL27-DALH-015,210 Sibley G,listed in 1927,documented by corner tests,D021
+A18-DALH-210-212,A18-DALH-210,Dalhousie,212,N02,same,212,VL27-DALH-017,212 Doherty John,listed in 1927,documented by corner tests,D021
+A18-DALH-206-206,A18-DALH-206,Dalhousie,206,N02,same,206,VL27-DALH-009,206 Roden Benj,listed in 1927,documented by corner tests,D021
+A18-DALH-206-208,A18-DALH-206,Dalhousie,208,N02,same,208,VL27-DALH-012,208 Irvine Wm,listed in 1927,documented by corner tests,D021
+A18-DALH-202-202,A18-DALH-202,Dalhousie,202,N02,same,202,VL27-DALH-006,202 Conway Mrs M wid P,listed in 1927,documented by corner tests,D021
+A18-DALH-202-204,A18-DALH-202,Dalhousie,204,N02,same,204,VL27-DALH-007,204 McKenna Sydney,listed in 1927,documented by corner tests,D021
+A18-DALH-198-198,A18-DALH-198,Dalhousie,198,N02,same,198,VL27-DALH-004,198 Thompson Mrs E wid Wm,listed in 1927,documented by corner tests,D021
+A18-DALH-198-200,A18-DALH-198,Dalhousie,200,N02,same,200,VL27-DALH-005,200 French Edward,listed in 1927,documented by corner tests,D021
+A18-DALH-194-194,A18-DALH-194,Dalhousie,194,N02,same,194,VL27-DALH-002,194 Kelly Jas,listed in 1927,documented by corner tests,D021
+A18-DALH-194-196,A18-DALH-194,Dalhousie,196,N02,same,196,VL27-DALH-003,196 McMenemy Patrick,listed in 1927,documented by corner tests,D021
+A18-DALH-192-192,A18-DALH-192,Dalhousie,192,N02,same,192,VL27-DALH-001,192 Adams Mrs M wid Jos,listed in 1927,documented by corner tests,D021
+A18-WILL-144-144,A18-WILL-144,William,144,N04,same,144,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-WILL-142-142,A18-WILL-142,William,142,N04,same,142,VL27-WILL-002;VL27-WILL-003,142 Canada Lead Works; 142 Robertson Jas Co Ltd The,listed in 1927,documented by corner tests,D021
+A18-WILL-140-140,A18-WILL-140,William,140,N04,same,140,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-WILL-138-138,A18-WILL-138,William,138,N04,same,138,,,"not listed in 1927 (unknown, not absent)",documented by corner tests,D021
+A18-OTTA-105-105,A18-OTTA-105,Ottawa,105,N05,same,105,,,"not listed in 1927 (unknown, not absent)",documented by corner tests (Ann corner open),D021
+A18-OTTA-105-107,A18-OTTA-105,Ottawa,107,N05,same,107,,,"not listed in 1927 (unknown, not absent)",documented by corner tests (Ann corner open),D021
+A18-OTTA-101-101,A18-OTTA-101,Ottawa,101,N05,same,101,VL27-OTTA-008,101 Sullivan J,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-101-103,A18-OTTA-101,Ottawa,103,N05,same,103,VL27-OTTA-009,103 Fequet Pierre,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-93-93,A18-OTTA-93,Ottawa,93,N05,same,93,VL27-OTTA-002,93 Caulfield James,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-93-95,A18-OTTA-93,Ottawa,95,N05,same,95,VL27-OTTA-003,95 Sauve Hector,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-93-97,A18-OTTA-93,Ottawa,97,N05,same,97,VL27-OTTA-004,97 Smith Peter,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-93-99,A18-OTTA-93,Ottawa,99,N05,same,99,VL27-OTTA-005,99 Workman John,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-91-91,A18-OTTA-91,Ottawa,91,N05,same,91,VL27-OTTA-001,91 Volume David,listed in 1927,documented by corner tests (Ann corner open),D021
+A18-OTTA-89-89,A18-OTTA-89,Ottawa,89,N05,same,89,,,"not listed in 1927 (unknown, not absent)",documented by corner tests (Ann corner open),D021

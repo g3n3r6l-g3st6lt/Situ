@@ -1,0 +1,3463 @@
+{
+ "type": "FeatureCollection",
+ "name": "h12_segmap_nodes",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:32188"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0001",
+    "ways": 2,
+    "from_nodes": "CS-3",
+    "x_frame": 970.25,
+    "y_frame": 2003.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300150.25,
+     5040123.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0002",
+    "ways": 3,
+    "from_nodes": "N12-0003",
+    "x_frame": 957.58,
+    "y_frame": 1991.92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300137.58,
+     5040111.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0003",
+    "ways": 1,
+    "from_nodes": "N12-0004",
+    "x_frame": 968.25,
+    "y_frame": 1981.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300148.25,
+     5040101.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0004",
+    "ways": 3,
+    "from_nodes": "N12-0005",
+    "x_frame": 944.5,
+    "y_frame": 1964.37
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300124.5,
+     5040084.37
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0005",
+    "ways": 3,
+    "from_nodes": "N12-0006",
+    "x_frame": 1059.94,
+    "y_frame": 1962.07
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300239.94,
+     5040082.07
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0006",
+    "ways": 3,
+    "from_nodes": "N12-0007",
+    "x_frame": 1097.92,
+    "y_frame": 1942.92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300277.92,
+     5040062.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0007",
+    "ways": 3,
+    "from_nodes": "N12-0008",
+    "x_frame": 930.76,
+    "y_frame": 1934.39
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300110.76,
+     5040054.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0008",
+    "ways": 1,
+    "from_nodes": "N12-0009",
+    "x_frame": 1086.75,
+    "y_frame": 1931.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300266.75,
+     5040051.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0009",
+    "ways": 1,
+    "from_nodes": "N12-0010",
+    "x_frame": 1169.25,
+    "y_frame": 1922.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300349.25,
+     5040042.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0010",
+    "ways": 4,
+    "from_nodes": "N12-0011",
+    "x_frame": 1030.84,
+    "y_frame": 1913.29
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300210.84,
+     5040033.29
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0011",
+    "ways": 4,
+    "from_nodes": "N12-0012",
+    "x_frame": 1157.18,
+    "y_frame": 1911.55
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300337.18,
+     5040031.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0012",
+    "ways": 4,
+    "from_nodes": "N12-0019",
+    "x_frame": 1008.65,
+    "y_frame": 1879.21
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300188.65,
+     5039999.21
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0013",
+    "ways": 3,
+    "from_nodes": "N12-0020",
+    "x_frame": 1229.19,
+    "y_frame": 1876.53
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300409.19,
+     5039996.53
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0014",
+    "ways": 4,
+    "from_nodes": "N12-0021",
+    "x_frame": 1117.32,
+    "y_frame": 1865.31
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300297.32,
+     5039985.31
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0015",
+    "ways": 3,
+    "from_nodes": "N12-0024",
+    "x_frame": 1103.47,
+    "y_frame": 1844.82
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300283.47,
+     5039964.82
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0016",
+    "ways": 1,
+    "from_nodes": "N12-0025",
+    "x_frame": 1312.08,
+    "y_frame": 1837.58
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300492.08,
+     5039957.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0017",
+    "ways": 3,
+    "from_nodes": "N12-0026",
+    "x_frame": 1200.55,
+    "y_frame": 1836.03
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300380.55,
+     5039956.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0018",
+    "ways": 2,
+    "from_nodes": "N12-0027",
+    "x_frame": 1326.71,
+    "y_frame": 1826.76
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300506.71,
+     5039946.76
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0019",
+    "ways": 4,
+    "from_nodes": "N12-0029",
+    "x_frame": 1084.18,
+    "y_frame": 1824.17
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300264.18,
+     5039944.17
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0020",
+    "ways": 3,
+    "from_nodes": "N12-0028",
+    "x_frame": 1195.73,
+    "y_frame": 1823.6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300375.73,
+     5039943.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0021",
+    "ways": 3,
+    "from_nodes": "N12-0030",
+    "x_frame": 1377.45,
+    "y_frame": 1803.7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300557.45,
+     5039923.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0022",
+    "ways": 3,
+    "from_nodes": "N12-0031",
+    "x_frame": 1176.54,
+    "y_frame": 1792.5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300356.54,
+     5039912.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0023",
+    "ways": 4,
+    "from_nodes": "N12-0032",
+    "x_frame": 1306.68,
+    "y_frame": 1780.4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300486.68,
+     5039900.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0024",
+    "ways": 2,
+    "from_nodes": "N12-0033",
+    "x_frame": 1169.58,
+    "y_frame": 1775.97
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300349.58,
+     5039895.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0025",
+    "ways": 2,
+    "from_nodes": "N12-0034",
+    "x_frame": 1155.42,
+    "y_frame": 1772.08
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300335.42,
+     5039892.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0026",
+    "ways": 3,
+    "from_nodes": "N12-0035",
+    "x_frame": 1352.69,
+    "y_frame": 1757.12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300532.69,
+     5039877.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0027",
+    "ways": 3,
+    "from_nodes": "N12-0036",
+    "x_frame": 849.49,
+    "y_frame": 1754.52
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300029.49,
+     5039874.52
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0028",
+    "ways": 1,
+    "from_nodes": "N12-0039",
+    "x_frame": 1488.75,
+    "y_frame": 1744.12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300668.75,
+     5039864.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0029",
+    "ways": 3,
+    "from_nodes": "N12-0041",
+    "x_frame": 906.0,
+    "y_frame": 1729.36
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300086.0,
+     5039849.36
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0030",
+    "ways": 1,
+    "from_nodes": "N12-0042",
+    "x_frame": 1523.42,
+    "y_frame": 1722.58
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300703.42,
+     5039842.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0031",
+    "ways": 3,
+    "from_nodes": "N12-0043",
+    "x_frame": 898.84,
+    "y_frame": 1718.59
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300078.84,
+     5039838.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0032",
+    "ways": 3,
+    "from_nodes": "N12-0045",
+    "x_frame": 1118.62,
+    "y_frame": 1718.09
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300298.62,
+     5039838.09
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0033",
+    "ways": 1,
+    "from_nodes": "N12-0048",
+    "x_frame": 1485.75,
+    "y_frame": 1710.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300665.75,
+     5039830.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0034",
+    "ways": 1,
+    "from_nodes": "N12-0047",
+    "x_frame": 1505.83,
+    "y_frame": 1710.83
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300685.83,
+     5039830.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0035",
+    "ways": 4,
+    "from_nodes": "N12-0049",
+    "x_frame": 1298.56,
+    "y_frame": 1702.28
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300478.56,
+     5039822.28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0036",
+    "ways": 1,
+    "from_nodes": "N12-0051",
+    "x_frame": 1496.25,
+    "y_frame": 1700.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300676.25,
+     5039820.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0037",
+    "ways": 2,
+    "from_nodes": "N12-0053",
+    "x_frame": 1496.49,
+    "y_frame": 1682.18
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300676.49,
+     5039802.18
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0038",
+    "ways": 3,
+    "from_nodes": "N12-0055",
+    "x_frame": 978.69,
+    "y_frame": 1676.15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300158.69,
+     5039796.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0039",
+    "ways": 3,
+    "from_nodes": "N12-0058",
+    "x_frame": 1215.1,
+    "y_frame": 1665.19
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300395.1,
+     5039785.19
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0040",
+    "ways": 3,
+    "from_nodes": "N12-0059",
+    "x_frame": 1075.87,
+    "y_frame": 1660.63
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300255.87,
+     5039780.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0041",
+    "ways": 3,
+    "from_nodes": "N12-0060",
+    "x_frame": 963.69,
+    "y_frame": 1654.02
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300143.69,
+     5039774.02
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0042",
+    "ways": 4,
+    "from_nodes": "N12-0067",
+    "x_frame": 1286.89,
+    "y_frame": 1627.7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300466.89,
+     5039747.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0043",
+    "ways": 1,
+    "from_nodes": "N12-0068",
+    "x_frame": 1517.75,
+    "y_frame": 1627.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300697.75,
+     5039747.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0044",
+    "ways": 3,
+    "from_nodes": "RN-R27-R02-3",
+    "x_frame": 1154.05,
+    "y_frame": 1619.45
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300334.05,
+     5039739.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0045",
+    "ways": 1,
+    "from_nodes": "N12-0071",
+    "x_frame": 1495.08,
+    "y_frame": 1611.83
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300675.08,
+     5039731.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0046",
+    "ways": 5,
+    "from_nodes": "N12-0073",
+    "x_frame": 1182.06,
+    "y_frame": 1606.31
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300362.06,
+     5039726.31
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0047",
+    "ways": 4,
+    "from_nodes": "N12-0074",
+    "x_frame": 1032.55,
+    "y_frame": 1604.3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300212.55,
+     5039724.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0048",
+    "ways": 3,
+    "from_nodes": "N12-0075",
+    "x_frame": 1486.19,
+    "y_frame": 1603.54
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300666.19,
+     5039723.54
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0049",
+    "ways": 3,
+    "from_nodes": "N12-0078",
+    "x_frame": 1282.85,
+    "y_frame": 1593.84
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300462.85,
+     5039713.84
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0050",
+    "ways": 2,
+    "from_nodes": "CS-5",
+    "x_frame": 1273.31,
+    "y_frame": 1590.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300453.31,
+     5039710.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0051",
+    "ways": 1,
+    "from_nodes": "N12-0087",
+    "x_frame": 1268.92,
+    "y_frame": 1575.83
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300448.92,
+     5039695.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0052",
+    "ways": 3,
+    "from_nodes": "N12-0086",
+    "x_frame": 1242.83,
+    "y_frame": 1574.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300422.83,
+     5039694.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0053",
+    "ways": 2,
+    "from_nodes": "CS-4",
+    "x_frame": 775.17,
+    "y_frame": 1563.34
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299955.17,
+     5039683.34
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0054",
+    "ways": 2,
+    "from_nodes": "CS-1",
+    "x_frame": 795.25,
+    "y_frame": 1560.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299975.25,
+     5039680.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0055",
+    "ways": 4,
+    "from_nodes": "N12-0096",
+    "x_frame": 781.09,
+    "y_frame": 1557.67
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299961.09,
+     5039677.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0056",
+    "ways": 1,
+    "from_nodes": "N12-0097",
+    "x_frame": 1311.75,
+    "y_frame": 1551.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300491.75,
+     5039671.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0057",
+    "ways": 4,
+    "from_nodes": "N12-0098",
+    "x_frame": 1278.06,
+    "y_frame": 1550.99
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300458.06,
+     5039670.99
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0058",
+    "ways": 3,
+    "from_nodes": "N12-0100",
+    "x_frame": 991.37,
+    "y_frame": 1549.19
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300171.37,
+     5039669.19
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0059",
+    "ways": 4,
+    "from_nodes": "N12-0101",
+    "x_frame": 1146.79,
+    "y_frame": 1542.57
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300326.79,
+     5039662.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0060",
+    "ways": 3,
+    "from_nodes": "N12-0102",
+    "x_frame": 1303.97,
+    "y_frame": 1537.57
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300483.97,
+     5039657.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0061",
+    "ways": 2,
+    "from_nodes": "N12-0104",
+    "x_frame": 1219.25,
+    "y_frame": 1535.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300399.25,
+     5039655.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0062",
+    "ways": 3,
+    "from_nodes": "N12-0105",
+    "x_frame": 1481.49,
+    "y_frame": 1525.6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300661.49,
+     5039645.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0063",
+    "ways": 3,
+    "from_nodes": "N12-0107",
+    "x_frame": 1272.32,
+    "y_frame": 1517.49
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300452.32,
+     5039637.49
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0064",
+    "ways": 3,
+    "from_nodes": "N12-0109",
+    "x_frame": 755.42,
+    "y_frame": 1512.92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299935.42,
+     5039632.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0065",
+    "ways": 4,
+    "from_nodes": "N12-0111",
+    "x_frame": 857.48,
+    "y_frame": 1507.15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300037.48,
+     5039627.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0066",
+    "ways": 1,
+    "from_nodes": "N12-0112",
+    "x_frame": 764.25,
+    "y_frame": 1504.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299944.25,
+     5039624.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0067",
+    "ways": 3,
+    "from_nodes": "N12-0113",
+    "x_frame": 747.7,
+    "y_frame": 1499.81
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299927.7,
+     5039619.81
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0068",
+    "ways": 3,
+    "from_nodes": "N12-0116",
+    "x_frame": 947.67,
+    "y_frame": 1490.64
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300127.67,
+     5039610.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0069",
+    "ways": 4,
+    "from_nodes": "N12-0120",
+    "x_frame": 1113.39,
+    "y_frame": 1480.59
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300293.39,
+     5039600.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0070",
+    "ways": 4,
+    "from_nodes": "N12-0119",
+    "x_frame": 1266.68,
+    "y_frame": 1479.28
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300446.68,
+     5039599.28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0071",
+    "ways": 3,
+    "from_nodes": "N12-0124",
+    "x_frame": 924.05,
+    "y_frame": 1459.82
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300104.05,
+     5039579.82
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0072",
+    "ways": 1,
+    "from_nodes": "N12-0125",
+    "x_frame": 1479.25,
+    "y_frame": 1457.38
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300659.25,
+     5039577.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0073",
+    "ways": 3,
+    "from_nodes": "N12-0127",
+    "x_frame": 1470.61,
+    "y_frame": 1456.65
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300650.61,
+     5039576.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0074",
+    "ways": 2,
+    "from_nodes": "N12-0126",
+    "x_frame": 813.75,
+    "y_frame": 1455.12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299993.75,
+     5039575.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0075",
+    "ways": 1,
+    "from_nodes": "N12-0130",
+    "x_frame": 1072.75,
+    "y_frame": 1442.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300252.75,
+     5039562.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0076",
+    "ways": 3,
+    "from_nodes": "N12-0131",
+    "x_frame": 905.84,
+    "y_frame": 1432.57
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300085.84,
+     5039552.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0077",
+    "ways": 3,
+    "from_nodes": "N12-0132",
+    "x_frame": 1058.69,
+    "y_frame": 1430.39
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300238.69,
+     5039550.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0078",
+    "ways": 4,
+    "from_nodes": "N12-0135",
+    "x_frame": 1081.61,
+    "y_frame": 1417.74
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300261.61,
+     5039537.74
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0079",
+    "ways": 3,
+    "from_nodes": "RN-R24-A01-1",
+    "x_frame": 883.1,
+    "y_frame": 1403.24
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300063.1,
+     5039523.24
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0080",
+    "ways": 4,
+    "from_nodes": "N12-0136",
+    "x_frame": 1258.49,
+    "y_frame": 1402.46
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300438.49,
+     5039522.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0081",
+    "ways": 4,
+    "from_nodes": "N12-0138",
+    "x_frame": 1434.13,
+    "y_frame": 1388.9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300614.13,
+     5039508.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0082",
+    "ways": 3,
+    "from_nodes": "N12-0140",
+    "x_frame": 703.58,
+    "y_frame": 1384.46
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299883.58,
+     5039504.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0083",
+    "ways": 1,
+    "from_nodes": "RN-R24-A01-2",
+    "x_frame": 917.55,
+    "y_frame": 1381.58
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300097.55,
+     5039501.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0084",
+    "ways": 3,
+    "from_nodes": "N12-0142",
+    "x_frame": 862.24,
+    "y_frame": 1375.2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300042.24,
+     5039495.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0085",
+    "ways": 3,
+    "from_nodes": "N12-0143",
+    "x_frame": 1498.55,
+    "y_frame": 1356.28
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300678.55,
+     5039476.28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0086",
+    "ways": 4,
+    "from_nodes": "N12-0144",
+    "x_frame": 1046.61,
+    "y_frame": 1355.66
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300226.61,
+     5039475.66
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0087",
+    "ways": 3,
+    "from_nodes": "N12-0145",
+    "x_frame": 1216.63,
+    "y_frame": 1345.23
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300396.63,
+     5039465.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0088",
+    "ways": 4,
+    "from_nodes": "N12-0147",
+    "x_frame": 1379.32,
+    "y_frame": 1339.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300559.32,
+     5039459.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0089",
+    "ways": 4,
+    "from_nodes": "N12-0148",
+    "x_frame": 1248.53,
+    "y_frame": 1326.94
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300428.53,
+     5039446.94
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0090",
+    "ways": 4,
+    "from_nodes": "N12-0151",
+    "x_frame": 827.73,
+    "y_frame": 1314.43
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300007.73,
+     5039434.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0091",
+    "ways": 4,
+    "from_nodes": "N12-0152",
+    "x_frame": 1011.87,
+    "y_frame": 1293.83
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300191.87,
+     5039413.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0092",
+    "ways": 4,
+    "from_nodes": "N12-0154",
+    "x_frame": 1323.43,
+    "y_frame": 1287.46
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300503.43,
+     5039407.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0093",
+    "ways": 3,
+    "from_nodes": "N12-0153",
+    "x_frame": 1483.3,
+    "y_frame": 1284.02
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300663.3,
+     5039404.02
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0094",
+    "ways": 3,
+    "from_nodes": "N12-0156",
+    "x_frame": 1183.68,
+    "y_frame": 1281.65
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300363.68,
+     5039401.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0095",
+    "ways": 3,
+    "from_nodes": "N12-0161",
+    "x_frame": 638.81,
+    "y_frame": 1257.22
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299818.81,
+     5039377.22
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0096",
+    "ways": 4,
+    "from_nodes": "N12-0159",
+    "x_frame": 1237.28,
+    "y_frame": 1253.99
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300417.28,
+     5039373.99
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0097",
+    "ways": 3,
+    "from_nodes": "N12-0162",
+    "x_frame": 797.57,
+    "y_frame": 1253.56
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299977.57,
+     5039373.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0098",
+    "ways": 3,
+    "from_nodes": "N12-0163",
+    "x_frame": 1403.98,
+    "y_frame": 1246.08
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300583.98,
+     5039366.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0099",
+    "ways": 3,
+    "from_nodes": "N12-0164",
+    "x_frame": 1266.77,
+    "y_frame": 1234.54
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300446.77,
+     5039354.54
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0100",
+    "ways": 4,
+    "from_nodes": "N12-0165",
+    "x_frame": 979.37,
+    "y_frame": 1231.8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300159.37,
+     5039351.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0101",
+    "ways": 3,
+    "from_nodes": "N12-0168",
+    "x_frame": 1469.18,
+    "y_frame": 1211.62
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300649.18,
+     5039331.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0102",
+    "ways": 1,
+    "from_nodes": "N12-0171",
+    "x_frame": 653.92,
+    "y_frame": 1198.08
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299833.92,
+     5039318.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0103",
+    "ways": 4,
+    "from_nodes": "N12-0172",
+    "x_frame": 766.25,
+    "y_frame": 1189.14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299946.25,
+     5039309.14
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0104",
+    "ways": 3,
+    "from_nodes": "N12-0173",
+    "x_frame": 600.42,
+    "y_frame": 1185.62
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299780.42,
+     5039305.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0105",
+    "ways": 3,
+    "from_nodes": "RN-R27-R10-9",
+    "x_frame": 1227.8,
+    "y_frame": 1179.96
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300407.8,
+     5039299.96
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0106",
+    "ways": 2,
+    "from_nodes": "CS-2",
+    "x_frame": 1392.75,
+    "y_frame": 1179.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300572.75,
+     5039299.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0107",
+    "ways": 4,
+    "from_nodes": "N12-0174",
+    "x_frame": 947.88,
+    "y_frame": 1171.63
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300127.88,
+     5039291.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0108",
+    "ways": 3,
+    "from_nodes": "N12-0176",
+    "x_frame": 636.63,
+    "y_frame": 1166.74
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299816.63,
+     5039286.74
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0109",
+    "ways": 3,
+    "from_nodes": "N12-0181",
+    "x_frame": 1129.01,
+    "y_frame": 1151.43
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300309.01,
+     5039271.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0110",
+    "ways": 3,
+    "from_nodes": "N12-0180",
+    "x_frame": 663.74,
+    "y_frame": 1148.59
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299843.74,
+     5039268.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0111",
+    "ways": 2,
+    "from_nodes": "N12-0183",
+    "x_frame": 1451.92,
+    "y_frame": 1132.13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300631.92,
+     5039252.13
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0112",
+    "ways": 2,
+    "from_nodes": "N12-0185",
+    "x_frame": 736.58,
+    "y_frame": 1121.92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299916.58,
+     5039241.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0113",
+    "ways": 3,
+    "from_nodes": "N12-0187",
+    "x_frame": 1350.25,
+    "y_frame": 1117.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300530.25,
+     5039237.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0114",
+    "ways": 2,
+    "from_nodes": "N12-0188",
+    "x_frame": 725.87,
+    "y_frame": 1113.09
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299905.87,
+     5039233.09
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0115",
+    "ways": 4,
+    "from_nodes": "N12-0191",
+    "x_frame": 914.33,
+    "y_frame": 1109.54
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300094.33,
+     5039229.54
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0116",
+    "ways": 1,
+    "from_nodes": "N12-0192",
+    "x_frame": 1341.75,
+    "y_frame": 1108.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300521.75,
+     5039228.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0117",
+    "ways": 4,
+    "from_nodes": "N12-0189",
+    "x_frame": 1219.11,
+    "y_frame": 1108.3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300399.11,
+     5039228.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0118",
+    "ways": 3,
+    "from_nodes": "N12-0194",
+    "x_frame": 552.53,
+    "y_frame": 1103.31
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299732.53,
+     5039223.31
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0119",
+    "ways": 4,
+    "from_nodes": "N12-0195",
+    "x_frame": 1095.43,
+    "y_frame": 1090.97
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300275.43,
+     5039210.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0120",
+    "ways": 1,
+    "from_nodes": "N12-0198",
+    "x_frame": 1082.25,
+    "y_frame": 1073.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300262.25,
+     5039193.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0121",
+    "ways": 4,
+    "from_nodes": "N12-0200",
+    "x_frame": 614.58,
+    "y_frame": 1060.59
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299794.58,
+     5039180.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0122",
+    "ways": 3,
+    "from_nodes": "N12-0203",
+    "x_frame": 880.68,
+    "y_frame": 1046.82
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300060.68,
+     5039166.82
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0123",
+    "ways": 4,
+    "from_nodes": "N12-0205",
+    "x_frame": 688.98,
+    "y_frame": 1031.08
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299868.98,
+     5039151.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0124",
+    "ways": 3,
+    "from_nodes": "N12-0207",
+    "x_frame": 1064.22,
+    "y_frame": 1028.69
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300244.22,
+     5039148.69
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0125",
+    "ways": 3,
+    "from_nodes": "N12-0208",
+    "x_frame": 507.52,
+    "y_frame": 1027.66
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299687.52,
+     5039147.66
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0126",
+    "ways": 3,
+    "from_nodes": "N12-0206",
+    "x_frame": 1208.39,
+    "y_frame": 1025.48
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300388.39,
+     5039145.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0127",
+    "ways": 3,
+    "from_nodes": "N12-0210",
+    "x_frame": 736.18,
+    "y_frame": 1025.43
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299916.18,
+     5039145.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0128",
+    "ways": 4,
+    "from_nodes": "N12-0213",
+    "x_frame": 857.18,
+    "y_frame": 1005.26
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300037.18,
+     5039125.26
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0129",
+    "ways": 3,
+    "from_nodes": "N12-0214",
+    "x_frame": 868.82,
+    "y_frame": 1002.08
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300048.82,
+     5039122.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0130",
+    "ways": 3,
+    "from_nodes": "N12-0216",
+    "x_frame": 573.2,
+    "y_frame": 988.03
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299753.2,
+     5039108.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0131",
+    "ways": 3,
+    "from_nodes": "N12-0218",
+    "x_frame": 665.52,
+    "y_frame": 976.95
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299845.52,
+     5039096.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0132",
+    "ways": 3,
+    "from_nodes": "N12-0217",
+    "x_frame": 1049.82,
+    "y_frame": 976.41
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300229.82,
+     5039096.41
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0133",
+    "ways": 4,
+    "from_nodes": "N12-0219",
+    "x_frame": 1062.23,
+    "y_frame": 965.73
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300242.23,
+     5039085.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0134",
+    "ways": 2,
+    "from_nodes": "RN-R26-A01-4",
+    "x_frame": 1064.01,
+    "y_frame": 961.51
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300244.01,
+     5039081.51
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0135",
+    "ways": 5,
+    "from_nodes": "N12-0223",
+    "x_frame": 1178.81,
+    "y_frame": 942.06
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300358.81,
+     5039062.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0136",
+    "ways": 1,
+    "from_nodes": "N12-0222",
+    "x_frame": 1242.25,
+    "y_frame": 941.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300422.25,
+     5039061.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0137",
+    "ways": 3,
+    "from_nodes": "N12-0225",
+    "x_frame": 454.24,
+    "y_frame": 936.03
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299634.24,
+     5039056.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0138",
+    "ways": 3,
+    "from_nodes": "N12-0224",
+    "x_frame": 539.94,
+    "y_frame": 932.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299719.94,
+     5039052.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0139",
+    "ways": 3,
+    "from_nodes": "N12-0226",
+    "x_frame": 815.74,
+    "y_frame": 927.33
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299995.74,
+     5039047.33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0140",
+    "ways": 3,
+    "from_nodes": "N12-0230",
+    "x_frame": 818.01,
+    "y_frame": 918.41
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299998.01,
+     5039038.41
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0141",
+    "ways": 3,
+    "from_nodes": "RN-R26-A05-6",
+    "x_frame": 1084.36,
+    "y_frame": 913.22
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300264.36,
+     5039033.22
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0142",
+    "ways": 1,
+    "from_nodes": "N12-0231",
+    "x_frame": 588.75,
+    "y_frame": 907.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299768.75,
+     5039027.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0143",
+    "ways": 3,
+    "from_nodes": "N12-0234",
+    "x_frame": 517.45,
+    "y_frame": 893.79
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299697.45,
+     5039013.79
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0144",
+    "ways": 3,
+    "from_nodes": "N12-0239",
+    "x_frame": 420.78,
+    "y_frame": 881.3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299600.78,
+     5039001.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0145",
+    "ways": 3,
+    "from_nodes": "N12-0238",
+    "x_frame": 969.24,
+    "y_frame": 879.72
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300149.24,
+     5038999.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0146",
+    "ways": 4,
+    "from_nodes": "N12-0245",
+    "x_frame": 752.25,
+    "y_frame": 875.35
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299932.25,
+     5038995.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0147",
+    "ways": 3,
+    "from_nodes": "N12-0252",
+    "x_frame": 457.13,
+    "y_frame": 855.34
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299637.13,
+     5038975.34
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0148",
+    "ways": 3,
+    "from_nodes": "RN-R26-A06-7",
+    "x_frame": 1117.14,
+    "y_frame": 843.52
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300297.14,
+     5038963.52
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0149",
+    "ways": 2,
+    "from_nodes": "RN-R26-A02-5",
+    "x_frame": 1122.59,
+    "y_frame": 840.15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300302.59,
+     5038960.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0150",
+    "ways": 3,
+    "from_nodes": "N12-0255",
+    "x_frame": 483.35,
+    "y_frame": 839.12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299663.35,
+     5038959.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0151",
+    "ways": 3,
+    "from_nodes": "N12-0258",
+    "x_frame": 477.59,
+    "y_frame": 827.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299657.59,
+     5038947.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0152",
+    "ways": 3,
+    "from_nodes": "RN-R23-A01-10",
+    "x_frame": 906.05,
+    "y_frame": 823.39
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300086.05,
+     5038943.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0153",
+    "ways": 1,
+    "from_nodes": "N12-0259",
+    "x_frame": 437.75,
+    "y_frame": 822.25
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299617.75,
+     5038942.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0154",
+    "ways": 1,
+    "from_nodes": "N12-0263",
+    "x_frame": 463.62,
+    "y_frame": 806.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299643.62,
+     5038926.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0155",
+    "ways": 1,
+    "from_nodes": "N12-0264",
+    "x_frame": 508.42,
+    "y_frame": 805.58
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299688.42,
+     5038925.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0156",
+    "ways": 3,
+    "from_nodes": "N12-0266",
+    "x_frame": 368.44,
+    "y_frame": 791.84
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299548.44,
+     5038911.84
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0157",
+    "ways": 3,
+    "from_nodes": "N12-0267",
+    "x_frame": 938.97,
+    "y_frame": 784.19
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300118.97,
+     5038904.19
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0158",
+    "ways": 2,
+    "from_nodes": "N12-0268",
+    "x_frame": 360.08,
+    "y_frame": 777.92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299540.08,
+     5038897.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0159",
+    "ways": 1,
+    "from_nodes": "N12-0271",
+    "x_frame": 852.42,
+    "y_frame": 754.58
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300032.42,
+     5038874.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0160",
+    "ways": 2,
+    "from_nodes": "RN-R26-A06-8",
+    "x_frame": 969.18,
+    "y_frame": 744.39
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300149.18,
+     5038864.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0161",
+    "ways": 3,
+    "from_nodes": "N12-0277",
+    "x_frame": 535.38,
+    "y_frame": 693.46
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299715.38,
+     5038813.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0162",
+    "ways": 3,
+    "from_nodes": "N12-0281",
+    "x_frame": 312.58,
+    "y_frame": 690.3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299492.58,
+     5038810.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0163",
+    "ways": 2,
+    "from_nodes": "N12-0280",
+    "x_frame": 526.03,
+    "y_frame": 686.06
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299706.03,
+     5038806.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0164",
+    "ways": 3,
+    "from_nodes": "N12-0285",
+    "x_frame": 264.89,
+    "y_frame": 603.23
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299444.89,
+     5038723.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0165",
+    "ways": 3,
+    "from_nodes": "N12-0287",
+    "x_frame": 459.71,
+    "y_frame": 594.12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299639.71,
+     5038714.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0166",
+    "ways": 3,
+    "from_nodes": "N12-0290",
+    "x_frame": 420.56,
+    "y_frame": 538.48
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299600.56,
+     5038658.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0167",
+    "ways": 3,
+    "from_nodes": "N12-0291",
+    "x_frame": 366.43,
+    "y_frame": 530.66
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299546.43,
+     5038650.66
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0168",
+    "ways": 3,
+    "from_nodes": "N12-0292",
+    "x_frame": 228.71,
+    "y_frame": 525.13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299408.71,
+     5038645.13
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0169",
+    "ways": 3,
+    "from_nodes": "N12-0297",
+    "x_frame": 527.5,
+    "y_frame": 510.23
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299707.5,
+     5038630.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0170",
+    "ways": 4,
+    "from_nodes": "N12-0298",
+    "x_frame": 400.36,
+    "y_frame": 508.55
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299580.36,
+     5038628.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0171",
+    "ways": 3,
+    "from_nodes": "N12-0299",
+    "x_frame": 264.24,
+    "y_frame": 500.92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299444.24,
+     5038620.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0172",
+    "ways": 1,
+    "from_nodes": "N12-0300",
+    "x_frame": 594.75,
+    "y_frame": 493.38
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299774.75,
+     5038613.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0173",
+    "ways": 3,
+    "from_nodes": "N12-0302",
+    "x_frame": 291.55,
+    "y_frame": 482.96
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299471.55,
+     5038602.96
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0174",
+    "ways": 3,
+    "from_nodes": "N12-0303",
+    "x_frame": 380.29,
+    "y_frame": 479.31
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299560.29,
+     5038599.31
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0175",
+    "ways": 3,
+    "from_nodes": "N12-0305",
+    "x_frame": 244.3,
+    "y_frame": 471.99
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299424.3,
+     5038591.99
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0176",
+    "ways": 3,
+    "from_nodes": "N12-0304",
+    "x_frame": 480.51,
+    "y_frame": 470.06
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299660.51,
+     5038590.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0177",
+    "ways": 3,
+    "from_nodes": "N12-0306",
+    "x_frame": 564.09,
+    "y_frame": 467.44
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299744.09,
+     5038587.44
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0178",
+    "ways": 3,
+    "from_nodes": "N12-0308",
+    "x_frame": 320.16,
+    "y_frame": 462.94
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299500.16,
+     5038582.94
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0179",
+    "ways": 4,
+    "from_nodes": "N12-0309",
+    "x_frame": 270.82,
+    "y_frame": 453.7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299450.82,
+     5038573.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0180",
+    "ways": 1,
+    "from_nodes": "N12-0310",
+    "x_frame": 578.42,
+    "y_frame": 447.92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299758.42,
+     5038567.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0181",
+    "ways": 4,
+    "from_nodes": "N12-0311",
+    "x_frame": 454.76,
+    "y_frame": 446.9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299634.76,
+     5038566.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0182",
+    "ways": 4,
+    "from_nodes": "N12-0314",
+    "x_frame": 353.29,
+    "y_frame": 440.03
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299533.29,
+     5038560.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0183",
+    "ways": 1,
+    "from_nodes": "N12-0317",
+    "x_frame": 298.25,
+    "y_frame": 435.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299478.25,
+     5038555.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0184",
+    "ways": 3,
+    "from_nodes": "N12-0318",
+    "x_frame": 191.35,
+    "y_frame": 434.64
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299371.35,
+     5038554.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0185",
+    "ways": 1,
+    "from_nodes": "N12-0319",
+    "x_frame": 467.42,
+    "y_frame": 428.42
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299647.42,
+     5038548.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0186",
+    "ways": 3,
+    "from_nodes": "N12-0320",
+    "x_frame": 427.03,
+    "y_frame": 427.97
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299607.03,
+     5038547.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0187",
+    "ways": 3,
+    "from_nodes": "N12-0322",
+    "x_frame": 215.0,
+    "y_frame": 420.06
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299395.0,
+     5038540.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0188",
+    "ways": 3,
+    "from_nodes": "RN-R22-A02-13",
+    "x_frame": 243.25,
+    "y_frame": 417.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299423.25,
+     5038537.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0189",
+    "ways": 3,
+    "from_nodes": "N12-0324",
+    "x_frame": 223.42,
+    "y_frame": 411.42
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299403.42,
+     5038531.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0190",
+    "ways": 4,
+    "from_nodes": "N12-0326",
+    "x_frame": 402.37,
+    "y_frame": 406.7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299582.37,
+     5038526.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0191",
+    "ways": 4,
+    "from_nodes": "N12-0325",
+    "x_frame": 237.85,
+    "y_frame": 405.29
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299417.85,
+     5038525.29
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0192",
+    "ways": 3,
+    "from_nodes": "N12-0330",
+    "x_frame": 260.81,
+    "y_frame": 389.7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299440.81,
+     5038509.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0193",
+    "ways": 2,
+    "from_nodes": "RN-R22-R02-11",
+    "x_frame": 302.22,
+    "y_frame": 362.78
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299482.22,
+     5038482.78
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0194",
+    "ways": 1,
+    "from_nodes": "N12-0335",
+    "x_frame": 300.45,
+    "y_frame": 360.66
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299480.45,
+     5038480.66
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0195",
+    "ways": 3,
+    "from_nodes": "N12-0337",
+    "x_frame": 182.47,
+    "y_frame": 354.12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299362.47,
+     5038474.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0196",
+    "ways": 3,
+    "from_nodes": "N12-0336",
+    "x_frame": 142.91,
+    "y_frame": 353.99
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299322.91,
+     5038473.99
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0197",
+    "ways": 1,
+    "from_nodes": "N12-0341",
+    "x_frame": 322.62,
+    "y_frame": 335.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299502.62,
+     5038455.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0198",
+    "ways": 3,
+    "from_nodes": "N12-0340",
+    "x_frame": 169.46,
+    "y_frame": 334.72
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299349.46,
+     5038454.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0199",
+    "ways": 3,
+    "from_nodes": "N12-0343",
+    "x_frame": 219.1,
+    "y_frame": 329.47
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299399.1,
+     5038449.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0200",
+    "ways": 1,
+    "from_nodes": "N12-0350",
+    "x_frame": 430.08,
+    "y_frame": 311.92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299610.08,
+     5038431.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0201",
+    "ways": 3,
+    "from_nodes": "N12-0349",
+    "x_frame": 205.69,
+    "y_frame": 310.48
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299385.69,
+     5038430.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0202",
+    "ways": 2,
+    "from_nodes": "N12-0355",
+    "x_frame": 225.39,
+    "y_frame": 291.37
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299405.39,
+     5038411.37
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "node_id": "SN12-0203",
+    "ways": 1,
+    "from_nodes": "N12-0368",
+    "x_frame": 16.75,
+    "y_frame": 164.75
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299196.75,
+     5038284.75
+    ]
+   }
+  }
+ ]
+}

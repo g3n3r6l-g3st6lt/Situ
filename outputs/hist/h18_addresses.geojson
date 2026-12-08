@@ -1,0 +1,2664 @@
+{
+ "type": "FeatureCollection",
+ "name": "h18_addresses",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:32188"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-218",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Shannon",
+    "side": "west (even)",
+    "numbers_raw": "218",
+    "label_1918": "leather warehouse",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T001",
+    "top_footprint": "ITM-PAI1918-S27-T001",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300050.28832146013,
+     5039483.945097977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-216",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Shannon",
+    "side": "west (even)",
+    "numbers_raw": "216",
+    "label_1918": "leather warehouse",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T001",
+    "top_footprint": "ITM-PAI1918-S27-T001",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300061.2986858545,
+     5039478.142425518
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-206",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Shannon",
+    "side": "west (even)",
+    "numbers_raw": "206",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "printed beside an open yard",
+    "footprint_id": "ITM-PAI1918-S27-T018",
+    "top_footprint": "ITM-PAI1918-S27-T018",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300075.8268845159,
+     5039470.485787167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-204",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Shannon",
+    "side": "west (even)",
+    "numbers_raw": "204",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T022",
+    "top_footprint": "ITM-PAI1918-S27-T022",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300081.44628211134,
+     5039467.52425724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-202",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Shannon",
+    "side": "west (even)",
+    "numbers_raw": "202",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T022",
+    "top_footprint": "ITM-PAI1918-S27-T022",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300088.1621475303,
+     5039463.984867814
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-184",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Shannon",
+    "side": "west (even)",
+    "numbers_raw": "184 186",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T062",
+    "top_footprint": "ITM-PAI1918-S27-T061",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300117.9952095615,
+     5039448.26227397
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-170",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Shannon",
+    "side": "west (even)",
+    "numbers_raw": "170 172 174 176 178 180",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "printed '170 to 180'",
+    "footprint_id": "ITM-PAI1918-S27-T084",
+    "top_footprint": "ITM-PAI1918-S27-T084",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300127.4065583799,
+     5039443.3023132775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-168",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Shannon",
+    "side": "west (even)",
+    "numbers_raw": "168",
+    "label_1918": "club rooms, gymnasium",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T103",
+    "top_footprint": "ITM-PAI1918-S27-T103",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300137.64025806595,
+     5039437.908957962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-166",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Shannon",
+    "side": "west (even)",
+    "numbers_raw": "166",
+    "label_1918": "club rooms, gymnasium",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T103",
+    "top_footprint": "ITM-PAI1918-S27-T103",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300142.2088739972,
+     5039435.501210053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-161",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "161",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "printed beside an open yard",
+    "footprint_id": null,
+    "top_footprint": null,
+    "link": "no traced outline at the point (open lot or uncoloured)",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300025.0403105831,
+     5039435.373304232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-157",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "157",
+    "label_1918": "scrap metals (frame)",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T008",
+    "top_footprint": "ITM-PAI1918-S27-T008",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300031.48205904616,
+     5039431.97837968
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-155",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "155",
+    "label_1918": "scrap metals (frame)",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T008",
+    "top_footprint": "ITM-PAI1918-S27-T008",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300037.3755735975,
+     5039428.872384878
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-145",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "145 147 149",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T024",
+    "top_footprint": "ITM-PAI1918-S27-T024",
+    "link": "nearest outline within 2.0 m (point fell in a notch or on an edge)",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300059.944536298,
+     5039416.978110209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-141",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "141 143",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T034",
+    "top_footprint": "ITM-PAI1918-S27-T034",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300071.5031346041,
+     5039410.886507999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-137",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "137 139",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T047",
+    "top_footprint": "ITM-PAI1918-S27-T047",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300076.3458674912,
+     5039408.334295216
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-135",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "135",
+    "label_1918": "'B.Sm.'",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T052",
+    "top_footprint": "ITM-PAI1918-S27-T052",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300084.1582007337,
+     5039404.2170462925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-133",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "133",
+    "label_1918": "dwelling",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T063",
+    "top_footprint": "ITM-PAI1918-S27-T063",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300092.4730817286,
+     5039399.8349450985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-131",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "131 131½",
+    "label_1918": "store",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T074",
+    "top_footprint": "ITM-PAI1918-S27-T074",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300097.31581461575,
+     5039397.282732315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-127",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "127 129",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T086",
+    "top_footprint": "ITM-PAI1918-S27-T086",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300104.57991394645,
+     5039393.45441314
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-123",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "123 125",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T098",
+    "top_footprint": "ITM-PAI1918-S27-T098",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300109.69676378946,
+     5039390.757735482
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-119",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "119 121",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T112",
+    "top_footprint": "ITM-PAI1918-S27-T112",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300116.96086312016,
+     5039386.929416307
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-117",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "117 117½",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T124",
+    "top_footprint": "ITM-PAI1918-S27-T124",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300123.67672853917,
+     5039383.390026881
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-115",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "115 115½",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T136",
+    "top_footprint": "ITM-PAI1918-S27-T136",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300129.2961261346,
+     5039380.428496954
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-113",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "113 113½",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T142",
+    "top_footprint": "ITM-PAI1918-S27-T142",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300136.0119915536,
+     5039376.889107528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-111",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "111 111½",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T146",
+    "top_footprint": "ITM-PAI1918-S27-T146",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300143.0019739284,
+     5039373.205253228
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-109",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "109 109A",
+    "label_1918": "store",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T147",
+    "top_footprint": "ITM-PAI1918-S27-T147",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300146.5198081955,
+     5039371.351287338
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-COLB-107",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Colborne",
+    "side": "east (odd)",
+    "numbers_raw": "107",
+    "label_1918": "store",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T151",
+    "top_footprint": "ITM-PAI1918-S27-T151",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300152.96155665856,
+     5039367.956362786
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-WILL-170",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "William",
+    "side": "south (even)",
+    "numbers_raw": "170",
+    "label_1918": "leather warehouse",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T001",
+    "top_footprint": "ITM-PAI1918-S27-T001",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300041.6178799076,
+     5039480.342023248
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-WILL-188",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "William",
+    "side": "south (even)",
+    "numbers_raw": "188",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "corner number beside the scrap yard",
+    "footprint_id": null,
+    "top_footprint": null,
+    "link": "no traced outline at the point (open lot or uncoloured)",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300021.6088842762,
+     5039441.2680130415
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-143",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "143",
+    "label_1918": "store",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T151",
+    "top_footprint": "ITM-PAI1918-S27-T151",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300157.1023260735,
+     5039366.065975423
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-141",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "141 141½",
+    "label_1918": "store",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T157",
+    "top_footprint": "ITM-PAI1918-S27-T157",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300160.5935605412,
+     5039372.690468524
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-139",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "139 139½",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T159",
+    "top_footprint": "ITM-PAI1918-S27-T159",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300163.2420832409,
+     5039377.715946048
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-137",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "137½",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T158",
+    "top_footprint": "ITM-PAI1918-S27-T158",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300165.8906059405,
+     5039382.741423572
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-137-2",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "137",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T160",
+    "top_footprint": "ITM-PAI1918-S27-T160",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300167.8168042675,
+     5039386.396316317
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-127",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-COLB-SHAN",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "127",
+    "label_1918": "'L' storage of carts",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T123",
+    "top_footprint": "ITM-PAI1918-S27-T123",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300176.0031471573,
+     5039401.929610483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-219",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "219",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T002",
+    "top_footprint": "ITM-PAI1918-S27-T002",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300054.78273962194,
+     5039499.672843506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-217",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "217",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T006",
+    "top_footprint": "ITM-PAI1918-S27-T006",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300066.0672209722,
+     5039493.72570617
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-215",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "215",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T014",
+    "top_footprint": "ITM-PAI1918-S27-T014",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300078.99640405766,
+     5039486.911779589
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-195",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "195",
+    "label_1918": "brass foundry",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T020",
+    "top_footprint": "ITM-PAI1918-S27-T020",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300094.3012674274,
+     5039478.8458240945
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-185",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "185",
+    "label_1918": "smelter refinery",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T037",
+    "top_footprint": "ITM-PAI1918-S27-T037",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300105.3116318218,
+     5039473.043151634
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-183",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "183",
+    "label_1918": "storage",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T055",
+    "top_footprint": "ITM-PAI1918-S27-T055",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300119.8398304832,
+     5039465.386513284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-171",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "171 173",
+    "label_1918": "dwelling",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T082",
+    "top_footprint": "ITM-PAI1918-S27-T082",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300133.81979523285,
+     5039458.018804683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-167",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "167 169",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T097",
+    "top_footprint": "ITM-PAI1918-S27-T097",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300141.586442316,
+     5039453.925633239
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-163",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "163 165",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T108",
+    "top_footprint": "ITM-PAI1918-S27-T108",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300146.15505824727,
+     5039451.51788533
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-159",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "159 161",
+    "label_1918": "store",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T117",
+    "top_footprint": "ITM-PAI1918-S27-T117",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300153.6932745339,
+     5039447.54510128
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-157",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "157",
+    "label_1918": "dwelling",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T132",
+    "top_footprint": "ITM-PAI1918-S27-T132",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300161.2314908205,
+     5039443.572317231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-155",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "155",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T139",
+    "top_footprint": "ITM-PAI1918-S27-T139",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300173.01851992315,
+     5039437.360327627
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-SHAN-153",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Shannon",
+    "side": "east (odd)",
+    "numbers_raw": "153",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T148",
+    "top_footprint": "ITM-PAI1918-S27-T148",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300187.2726016287,
+     5039429.848154151
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-234",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "234",
+    "label_1918": "store, tenement 'E'",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T005",
+    "top_footprint": "ITM-PAI1918-S27-T005",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300087.4282184897,
+     5039542.011012206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-232",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "232",
+    "label_1918": "tenement 'D'",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T009",
+    "top_footprint": "ITM-PAI1918-S27-T009",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300094.920748617,
+     5039538.062305635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-230",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "230",
+    "label_1918": "tenement 'C'",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T016",
+    "top_footprint": "ITM-PAI1918-S27-T016",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300105.70268221473,
+     5039532.380020571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-228",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "228",
+    "label_1918": "No. 13 garage",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T023",
+    "top_footprint": "ITM-PAI1918-S27-T023",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300114.29168016557,
+     5039527.853454502
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-196",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "196",
+    "label_1918": "No. 12 smelting plant",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T044",
+    "top_footprint": "ITM-PAI1918-S27-T044",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300134.16515946656,
+     5039517.379751099
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-192",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "192 194",
+    "label_1918": "store",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T058",
+    "top_footprint": "ITM-PAI1918-S27-T058",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300145.9978747285,
+     5039511.143684016
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-190",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "190",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T069",
+    "top_footprint": "ITM-PAI1918-S27-T069",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300150.5664906598,
+     5039508.735936106
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-188",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "188",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "printed on the hydrant symbol",
+    "footprint_id": "ITM-PAI1918-S27-T071",
+    "top_footprint": "ITM-PAI1918-S27-T071",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300154.5868726793,
+     5039506.617117947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-184",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "184 186",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T083",
+    "top_footprint": "ITM-PAI1918-S27-T083",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300159.15548861056,
+     5039504.209370038
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-180",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "180 182",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T093",
+    "top_footprint": "ITM-PAI1918-S27-T093",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300166.96782185306,
+     5039500.092121114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-176",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "176 178",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T107",
+    "top_footprint": "ITM-PAI1918-S27-T107",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300172.5872194485,
+     5039497.130591187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-172",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "172 174",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T121",
+    "top_footprint": "ITM-PAI1918-S27-T121",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300180.9477866027,
+     5039492.724412513
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-168",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "168 170",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T134",
+    "top_footprint": "ITM-PAI1918-S27-T134",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300186.2930672423,
+     5039489.90734746
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-166",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "166½",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T140",
+    "top_footprint": "ITM-PAI1918-S27-T140",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300193.8312835289,
+     5039485.9345634105
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-154",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "154",
+    "label_1918": "'Patrol'",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T140",
+    "top_footprint": "ITM-PAI1918-S27-T140",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300202.42028147966,
+     5039481.407997342
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-152",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "152",
+    "label_1918": "stores",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T149",
+    "top_footprint": "ITM-PAI1918-S27-T149",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300210.50673167803,
+     5039477.146283544
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-150",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ann",
+    "side": "west (even)",
+    "numbers_raw": "150",
+    "label_1918": "stores",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T149",
+    "top_footprint": "ITM-PAI1918-S27-T149",
+    "link": "nearest outline within 2.0 m (point fell in a notch or on an edge)",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300216.9484801411,
+     5039473.751358992
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-WILL-150",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "William",
+    "side": "south (even)",
+    "numbers_raw": "150 152",
+    "label_1918": "store, tenement 'E'",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T005",
+    "top_footprint": "ITM-PAI1918-S27-T005",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300084.96982006315,
+     5039541.555371632
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-117",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "117",
+    "label_1918": "'M' cart shed",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T141",
+    "top_footprint": "ITM-PAI1918-S27-T141",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300198.5155901043,
+     5039444.646169441
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-107",
+    "item_id": "ITM-PAI1918-S27",
+    "block_id": "B-SHAN-ANN",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "107",
+    "label_1918": "stores",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S27-T155",
+    "top_footprint": "ITM-PAI1918-S27-T155",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300206.0999960169,
+     5039459.037309624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-203",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "203",
+    "label_1918": "No. 11 warehouse",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T001",
+    "top_footprint": "ITM-PAI1918-S28-T001",
+    "link": "nearest outline within 2.0 m (point fell in a notch or on an edge)",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300106.98884025344,
+     5039552.436884895
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-197",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "197 199",
+    "label_1918": "No. 10 plumbers' supplies warehouse",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T004",
+    "top_footprint": "ITM-PAI1918-S28-T004",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300128.20444151544,
+     5039541.322591238
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-195",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "195",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T004",
+    "top_footprint": "ITM-PAI1918-S28-T004",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300134.16699611844,
+     5039538.198966224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-193",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "193",
+    "label_1918": "No. 9 galvanized iron warehouse",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T009",
+    "top_footprint": "ITM-PAI1918-S28-T009",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300145.0290141938,
+     5039532.508641585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-179",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "179",
+    "label_1918": "No. 8 packing",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T018",
+    "top_footprint": "ITM-PAI1918-S28-T018",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300157.5550009955,
+     5039525.946607639
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-177",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "177",
+    "label_1918": "No. 8 packing",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T018",
+    "top_footprint": "ITM-PAI1918-S28-T018",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300163.5175555986,
+     5039522.822982624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-185",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "185",
+    "label_1918": "metal storage",
+    "reading_status": "read_by_claude",
+    "note": "out of sequence as read; possibly 175",
+    "footprint_id": "ITM-PAI1918-S28-T021",
+    "top_footprint": "ITM-PAI1918-S28-T021",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300170.58942268585,
+     5039519.118218072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-173",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "173",
+    "label_1918": "Wm. Lunn school",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T024",
+    "top_footprint": "ITM-PAI1918-S28-T024",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300180.11102150934,
+     5039514.130103708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-171",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "171",
+    "label_1918": "Wm. Lunn school",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T024",
+    "top_footprint": "ITM-PAI1918-S28-T024",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300196.14983117796,
+     5039505.72779456
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-169",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "169",
+    "label_1918": "Wm. Lunn school",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T024",
+    "top_footprint": "ITM-PAI1918-S28-T024",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300203.2216982653,
+     5039502.023030008
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-ANN-161",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ann",
+    "side": "east (odd)",
+    "numbers_raw": "161",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T033",
+    "top_footprint": "ITM-PAI1918-S28-T033",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300214.0837163406,
+     5039496.332705369
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-248",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "248",
+    "label_1918": "No. 1 lead pipe works",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T003",
+    "top_footprint": "ITM-PAI1918-S28-T003",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300136.3445925997,
+     5039596.553752317
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-246",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "246",
+    "label_1918": "No. 1 lead pipe works",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T003",
+    "top_footprint": "ITM-PAI1918-S28-T003",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300145.58886330214,
+     5039591.710922837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-244",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "244",
+    "label_1918": "No. 2 lead pipe works",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T006",
+    "top_footprint": "ITM-PAI1918-S28-T006",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300158.06862875033,
+     5039585.173103039
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-242",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "242",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T014",
+    "top_footprint": "ITM-PAI1918-S28-T014",
+    "link": "nearest outline within 2.0 m (point fell in a notch or on an edge)",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300167.31289945275,
+     5039580.330273559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-240",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "240",
+    "label_1918": "No. 3 tin storage",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T015",
+    "top_footprint": "ITM-PAI1918-S28-T015",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300172.76701916714,
+     5039577.473004166
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-236",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "236",
+    "label_1918": "No. 4 metal storage",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T020",
+    "top_footprint": "ITM-PAI1918-S28-T020",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300184.7383497267,
+     5039571.20153999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-226",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "226",
+    "label_1918": "'6' storage of plumbers' supplies",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T025",
+    "top_footprint": "ITM-PAI1918-S28-T025",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300205.56419327547,
+     5039556.757039732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-214",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "214 216",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T027",
+    "top_footprint": "ITM-PAI1918-S28-T027",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300213.468044726,
+     5039552.616420527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-210",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "210 212",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T027",
+    "top_footprint": "ITM-PAI1918-S28-T027",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300219.153271208,
+     5039549.638080397
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-206",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "206 208",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T027",
+    "top_footprint": "ITM-PAI1918-S28-T027",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300223.4980784381,
+     5039547.361950541
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-202",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "202 204",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T031",
+    "top_footprint": "ITM-PAI1918-S28-T031",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300230.0615106368,
+     5039543.92354161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-198",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "198 200",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T031",
+    "top_footprint": "ITM-PAI1918-S28-T031",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300235.46940899774,
+     5039541.090486364
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-194",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "194 196",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T031",
+    "top_footprint": "ITM-PAI1918-S28-T031",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300240.64620059106,
+     5039538.378501856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-DALH-192",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Dalhousie",
+    "side": "west (even)",
+    "numbers_raw": "192",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T039",
+    "top_footprint": "ITM-PAI1918-S28-T039",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300247.16341143625,
+     5039534.964307072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-WILL-144",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "William",
+    "side": "south (even)",
+    "numbers_raw": "144",
+    "label_1918": "No. 11 warehouse",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T001",
+    "top_footprint": "ITM-PAI1918-S28-T001",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300099.26570916147,
+     5039561.195349982
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-WILL-142",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "William",
+    "side": "south (even)",
+    "numbers_raw": "142",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T001",
+    "top_footprint": "ITM-PAI1918-S28-T001",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300109.5233066533,
+     5039572.904552183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-WILL-140",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "William",
+    "side": "south (even)",
+    "numbers_raw": "140",
+    "label_1918": "driveway, storage 2nd",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T002",
+    "top_footprint": "ITM-PAI1918-S28-T002",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300114.5641387815,
+     5039580.277899331
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-WILL-138",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "William",
+    "side": "south (even)",
+    "numbers_raw": "138",
+    "label_1918": "No. 1 lead pipe works",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T003",
+    "top_footprint": "ITM-PAI1918-S28-T003",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300122.224388298,
+     5039590.402458278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-105",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "105 107",
+    "label_1918": "store",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T036",
+    "top_footprint": "ITM-PAI1918-S28-T036",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300223.2486615702,
+     5039489.7642372195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-101",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "101 103",
+    "label_1918": "dwelling",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T036",
+    "top_footprint": "ITM-PAI1918-S28-T036",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300225.18579336215,
+     5039493.461945501
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-93",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "93 95 97 99",
+    "label_1918": "tenements",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T037",
+    "top_footprint": "ITM-PAI1918-S28-T037",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300230.02862284216,
+     5039502.706216203
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-91",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "91",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T039",
+    "top_footprint": "ITM-PAI1918-S28-T039",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300243.8306868602,
+     5039529.052387705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "addr_id": "A18-OTTA-89",
+    "item_id": "ITM-PAI1918-S28",
+    "block_id": "B-ANN-DALH",
+    "street": "Ottawa",
+    "side": "north (odd)",
+    "numbers_raw": "89",
+    "label_1918": "",
+    "reading_status": "read_by_claude",
+    "note": "",
+    "footprint_id": "ITM-PAI1918-S28-T039",
+    "top_footprint": "ITM-PAI1918-S28-T039",
+    "link": "inside a traced outline",
+    "valid_from": "1918-05",
+    "valid_to": "1918-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300246.4942430742,
+     5039534.136736591
+    ]
+   }
+  }
+ ]
+}

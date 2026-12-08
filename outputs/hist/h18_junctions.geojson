@@ -1,0 +1,324 @@
+{
+ "type": "FeatureCollection",
+ "name": "h18_junctions",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:32188"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18-W-YOUN",
+    "item_id": "ITM-PAI1918-S27",
+    "name_hist": "William × Young",
+    "col_px": 1759.0,
+    "row_px": 3865.8,
+    "control": 1,
+    "present_junction": "J093",
+    "dist_present_m": 0.08,
+    "loo_m": 0.13,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 797.65,
+    "y_frame": 1252.73
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     299977.6497977418,
+     5039372.727458329
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18-W-COLB",
+    "item_id": "ITM-PAI1918-S27",
+    "name_hist": "William × Colborne",
+    "col_px": 3137.0,
+    "row_px": 3865.5,
+    "control": 0,
+    "present_junction": "J081",
+    "dist_present_m": 8.11,
+    "loo_m": null,
+    "hist_junction": "HJ05",
+    "dist_1890_m": 2.31,
+    "reading": "independent check (not in the fit)",
+    "x_frame": 830.82,
+    "y_frame": 1315.69
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300010.81714238477,
+     5039435.6890052315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18-W-SHAN",
+    "item_id": "ITM-PAI1918-S27",
+    "name_hist": "William × Shannon",
+    "col_px": 4487.5,
+    "row_px": 3870.5,
+    "control": 1,
+    "present_junction": "J087",
+    "dist_present_m": 2.2,
+    "loo_m": 2.97,
+    "hist_junction": "HJ06",
+    "dist_1890_m": 0.6,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 863.56,
+    "y_frame": 1377.27
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300043.56220868917,
+     5039497.267775987
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18-W-ANN",
+    "item_id": "ITM-PAI1918-S27",
+    "name_hist": "William × Ann",
+    "col_px": 5812.0,
+    "row_px": 4008.0,
+    "control": 1,
+    "present_junction": "J008",
+    "dist_present_m": 2.77,
+    "loo_m": 4.18,
+    "hist_junction": "HJ07",
+    "dist_1890_m": 3.69,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 901.73,
+    "y_frame": 1434.47
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300081.73467664624,
+     5039554.468440623
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18-O-YOUN",
+    "item_id": "ITM-PAI1918-S27",
+    "name_hist": "Ottawa × Young",
+    "col_px": 1739.0,
+    "row_px": 7170.8,
+    "control": 1,
+    "present_junction": "J075",
+    "dist_present_m": 0.91,
+    "loo_m": 1.52,
+    "hist_junction": null,
+    "dist_1890_m": null,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 948.16,
+    "y_frame": 1172.24
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300128.1610046884,
+     5039292.237666758
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18-O-COLB",
+    "item_id": "ITM-PAI1918-S27",
+    "name_hist": "Ottawa × Colborne",
+    "col_px": 3071.0,
+    "row_px": 7175.0,
+    "control": 0,
+    "present_junction": "J074",
+    "dist_present_m": 5.69,
+    "loo_m": null,
+    "hist_junction": "HJ01",
+    "dist_1890_m": 1.29,
+    "reading": "independent check (not in the fit)",
+    "x_frame": 980.43,
+    "y_frame": 1232.99
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300160.4263730102,
+     5039352.989301676
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18-O-SHAN",
+    "item_id": "ITM-PAI1918-S27",
+    "name_hist": "Ottawa × Shannon",
+    "col_px": 4414.5,
+    "row_px": 7190.8,
+    "control": 1,
+    "present_junction": "J073",
+    "dist_present_m": 1.71,
+    "loo_m": 2.29,
+    "hist_junction": "HJ02",
+    "dist_1890_m": 2.51,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 1013.49,
+    "y_frame": 1293.99
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300193.49402317364,
+     5039413.989436417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18-O-ANN",
+    "item_id": "ITM-PAI1918-S27",
+    "name_hist": "Ottawa × Ann",
+    "col_px": 5809.0,
+    "row_px": 7217.8,
+    "control": 1,
+    "present_junction": "J007",
+    "dist_present_m": 1.11,
+    "loo_m": 1.7,
+    "hist_junction": "HJ03",
+    "dist_1890_m": 1.65,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 1048.3,
+    "y_frame": 1357.05
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300228.3035940628,
+     5039477.048693643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18B-W-ANN",
+    "item_id": "ITM-PAI1918-S28",
+    "name_hist": "William × Ann",
+    "col_px": 556.0,
+    "row_px": 4023.8,
+    "control": 1,
+    "present_junction": "J008",
+    "dist_present_m": 1.36,
+    "loo_m": 2.39,
+    "hist_junction": "HJ07",
+    "dist_1890_m": 1.61,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 904.48,
+    "y_frame": 1432.8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300084.48451921734,
+     5039552.798442599
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18B-W-INSP",
+    "item_id": "ITM-PAI1918-S28",
+    "name_hist": "William × Inspector",
+    "col_px": 1221.5,
+    "row_px": 4100.0,
+    "control": 1,
+    "present_junction": "J042",
+    "dist_present_m": 1.2,
+    "loo_m": 1.79,
+    "hist_junction": "HJ09",
+    "dist_1890_m": 1.47,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 924.12,
+    "y_frame": 1461.71
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300104.12341251737,
+     5039581.712424622
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18B-W-DALH",
+    "item_id": "ITM-PAI1918-S28",
+    "name_hist": "William × Dalhousie",
+    "col_px": 1931.0,
+    "row_px": 4263.0,
+    "control": 1,
+    "present_junction": "J033",
+    "dist_present_m": 0.52,
+    "loo_m": 0.78,
+    "hist_junction": "HJ08",
+    "dist_1890_m": 0.82,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 948.84,
+    "y_frame": 1490.56
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300128.8374307201,
+     5039610.559568913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "pick_id": "P18B-O-DALH",
+    "item_id": "ITM-PAI1918-S28",
+    "name_hist": "Ottawa × Dalhousie",
+    "col_px": 1883.5,
+    "row_px": 7128.8,
+    "control": 1,
+    "present_junction": "J032",
+    "dist_present_m": 0.37,
+    "loo_m": 4.02,
+    "hist_junction": "HJ04",
+    "dist_1890_m": 1.49,
+    "reading": "control: agrees with the present by construction; see loo_m",
+    "x_frame": 1080.15,
+    "y_frame": 1418.97
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300260.1461025455,
+     5039538.972361709
+    ]
+   }
+  }
+ ]
+}

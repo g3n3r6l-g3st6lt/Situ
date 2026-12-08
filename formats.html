@@ -588,7 +588,62 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>This page is the agreement between G1 World and an engine. A file that keeps it can be read by any engine, for Griffintown or any other city. It is a draft: version <strong>0.10</strong> (0.2 added the measured heights of G1b; 0.3 heights in the frame and the terrain grid; 0.4 roofs from the 2016 3D buildings; 0.5 the greybox block in the frame and areas.geojson; 0.6 areas painted into the ground, ground_kinds.png, and no top_m; 0.7 flat_ground.geojson in place of ground_kinds.png; 0.8 heights first from the 2023 lidar, height_2023_m, present_2023 and height_discarded, and a 2016 roof only where it fits the height; 0.9 massing: an outline split into its measured parts; 0.10 the city’s road surfaces as the area kind <code>roadway</code>, and its cycle lanes as <code>bike</code>). Each file states its version, and the version changes whenever a field is added, renamed or changes meaning.</p>
+<p>G1 writes draft format <strong>0.10</strong>. Each file gives its version. Adding or renaming a field, or changing its meaning, changes the version.</p>
+<details>
+<summary>
+Changes since version 0.2
+</summary>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Version</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0.2</td>
+<td>Measured heights from G1b.</td>
+</tr>
+<tr class="even">
+<td>0.3</td>
+<td>Heights in the frame and a terrain grid.</td>
+</tr>
+<tr class="odd">
+<td>0.4</td>
+<td>Roofs from the 2016 3D buildings.</td>
+</tr>
+<tr class="even">
+<td>0.5</td>
+<td>The greybox block in the frame and <code>areas.geojson</code>.</td>
+</tr>
+<tr class="odd">
+<td>0.6</td>
+<td>Areas painted into the ground, <code>ground_kinds.png</code>, and removal of <code>top_m</code>.</td>
+</tr>
+<tr class="even">
+<td>0.7</td>
+<td><code>flat_ground.geojson</code> replaces <code>ground_kinds.png</code>.</td>
+</tr>
+<tr class="odd">
+<td>0.8</td>
+<td>Heights drawn first from the 2023 lidar. Adds <code>height_2023_m</code>, <code>present_2023</code> and <code>height_discarded</code>. A 2016 roof is kept where it fits the height.</td>
+</tr>
+<tr class="even">
+<td>0.9</td>
+<td>An outline can be split into measured building parts.</td>
+</tr>
+<tr class="odd">
+<td>0.10</td>
+<td>City road surfaces use the area kind <code>roadway</code>, cycle lanes <code>bike</code>.</td>
+</tr>
+</tbody>
+</table>
+</details>
 <section id="rules" class="level2">
 <h2 class="anchored" data-anchor-id="rules">Rules for every file</h2>
 <table class="caption-top table">

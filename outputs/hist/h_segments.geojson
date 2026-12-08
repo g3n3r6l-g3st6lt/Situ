@@ -1,0 +1,353 @@
+{
+ "type": "FeatureCollection",
+ "name": "h_segments",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:32188"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS01",
+    "street_hist": "Ottawa",
+    "from_junction": "HJ01",
+    "to_junction": "HJ02",
+    "length_m": 71.53,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300159.35827496194,
+      5039353.717132611
+     ],
+     [
+      300193.6267756857,
+      5039416.49940661
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS02",
+    "street_hist": "Ottawa",
+    "from_junction": "HJ02",
+    "to_junction": "HJ03",
+    "length_m": 70.42,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300193.6267756857,
+      5039416.49940661
+     ],
+     [
+      300227.289496488,
+      5039478.35622832
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS03",
+    "street_hist": "Ottawa",
+    "from_junction": "HJ03",
+    "to_junction": "HJ04",
+    "length_m": 70.4,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300227.289496488,
+      5039478.35622832
+     ],
+     [
+      300260.5394588699,
+      5039540.408925115
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS04",
+    "street_hist": "William",
+    "from_junction": "HJ05",
+    "to_junction": "HJ06",
+    "length_m": 71.01,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300008.53769779886,
+      5039435.303743036
+     ],
+     [
+      300042.9764144831,
+      5039497.405062407
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS05",
+    "street_hist": "William",
+    "from_junction": "HJ06",
+    "to_junction": "HJ07",
+    "length_m": 70.83,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300042.9764144831,
+      5039497.405062407
+     ],
+     [
+      300085.40771669924,
+      5039554.117203143
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS06",
+    "street_hist": "William",
+    "from_junction": "HJ07",
+    "to_junction": "HJ09",
+    "length_m": 33.9,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300085.40771669924,
+      5039554.117203143
+     ],
+     [
+      300105.55668914324,
+      5039581.380039041
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS11",
+    "street_hist": "William",
+    "from_junction": "HJ09",
+    "to_junction": "HJ08",
+    "length_m": 38.1,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300105.55668914324,
+      5039581.380039041
+     ],
+     [
+      300129.53934537544,
+      5039610.983993955
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS07",
+    "street_hist": "Colborne",
+    "from_junction": "HJ05",
+    "to_junction": "HJ01",
+    "length_m": 171.47,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300008.53769779886,
+      5039435.303743036
+     ],
+     [
+      300159.35827496194,
+      5039353.717132611
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS08",
+    "street_hist": "Shannon",
+    "from_junction": "HJ06",
+    "to_junction": "HJ02",
+    "length_m": 171.0,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300042.9764144831,
+      5039497.405062407
+     ],
+     [
+      300193.6267756857,
+      5039416.49940661
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS09",
+    "street_hist": "Ann",
+    "from_junction": "HJ07",
+    "to_junction": "HJ03",
+    "length_m": 160.84,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300085.40771669924,
+      5039554.117203143
+     ],
+     [
+      300227.289496488,
+      5039478.35622832
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "HS10",
+    "street_hist": "Dalhousie",
+    "from_junction": "HJ08",
+    "to_junction": "HJ04",
+    "length_m": 148.8,
+    "walk": null,
+    "walk_status": "unknown",
+    "car_from_to": null,
+    "car_to_from": null,
+    "car_status": "unknown",
+    "surface": null,
+    "surface_status": "unknown",
+    "geometry_note": "straight line between reconstructed junctions; kerb lines not traced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      300129.53934537544,
+      5039610.983993955
+     ],
+     [
+      300260.5394588699,
+      5039540.408925115
+     ]
+    ]
+   }
+  }
+ ]
+}

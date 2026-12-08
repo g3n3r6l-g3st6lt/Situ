@@ -1,0 +1,147 @@
+est_id,listing_id,street,number,suffix,name_raw,segment_id,kind,use,use_status,building_id,placement,sequence_outlier,transcription_status
+HE-OTTAWA-032,OBS-L27-OTTAWA-032,Ottawa,91.0,,Volume Navid,HS03,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-033,OBS-L27-OTTAWA-033,Ottawa,160.0,,Atlas Press Ltd Montreal Light Heat & Power ‘Consolidated,HS03,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-OTTAWA-034,OBS-L27-OTTAWA-034,Ottawa,101.0,,Sullivan J,HS03,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-035,OBS-L27-OTTAWA-035,Ottawa,103.0,,Fequet Plerre,HS03,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-036,OBS-L27-OTTAWA-036,Ottawa,109.0,,Main Alexander,HS03,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-037,OBS-L27-OTTAWA-037,Ottawa,118.0,,Tremblay Louls,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-038,OBS-L27-OTTAWA-038,Ottawa,120.0,,Galen Mrs J wid John,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-039,OBS-L27-OTTAWA-039,Ottawa,124.0,,Mullins John,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-040,OBS-L27-OTTAWA-040,Ottawa,128.0,,Filion Arthur,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-041,OBS-L27-OTTAWA-041,Ottawa,128.0,,Moriarty Patrick,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-042,OBS-L27-OTTAWA-042,Ottawa,130.0,,Willoughby Geo,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-043,OBS-L27-OTTAWA-043,Ottawa,132.0,,O'Brien M,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-044,OBS-L27-OTTAWA-044,Ottawa,134.0,,Conlon Mrs Mary wid J,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-045,OBS-L27-OTTAWA-045,Ottawa,134.0,a,Champagne Pascal,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-046,OBS-L27-OTTAWA-046,Ottawa,137.0,,Bowes Mrs K wid J,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-047,OBS-L27-OTTAWA-047,Ottawa,137.0,a,Higgins James Boyle Miss M,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-048,OBS-L27-OTTAWA-048,Ottawa,138.0,,Regan Mrs M L wid,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-049,OBS-L27-OTTAWA-049,Ottawa,13.0,,SaBoles Bernar,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-OTTAWA-050,OBS-L27-OTTAWA-050,Ottawa,139.0,,Beatty Mrs S wid Geo,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-051,OBS-L27-OTTAWA-051,Ottawa,199.0,a,Tarbour J,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-OTTAWA-052,OBS-L27-OTTAWA-052,Ottawa,1.0,,Ottawa Shoe Hospital Ye iadaseino Pasquale,HS01,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-OTTAWA-053,OBS-L27-OTTAWA-053,Ottawa,143.0,,Renau Minot Adrien,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-OTTAWA-054,OBS-L27-OTTAWA-054,Ottawa,144.0,,Chong Charlie,HS01,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-006,OBS-L27-ANN-006,Ann,168.0,,Bray Fred,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-007,OBS-L27-ANN-007,Ann,170.0,,Cullen Jam 171,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-008,OBS-L27-ANN-008,Ann,1.0,,William Lun Laon 3 school Te Les Wm 17¢ Devine Jas,HS09,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-ANN-009,OBS-L27-ANN-009,Ann,178.0,,Lynch Mise. Margaret,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-010,OBS-L27-ANN-010,Ann,180.0,,Grelg Futer,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-011,OBS-L27-ANN-011,Ann,183.0,,Martin James,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-012,OBS-L27-ANN-012,Ann,184.0,,Lee Wm,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-013,OBS-L27-ANN-013,Ann,186.0,,Newman W L,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-014,OBS-L27-ANN-014,Ann,188.0,,McIntyre John,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-015,OBS-L27-ANN-015,Ann,230.0,e,Lacey Matthew,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-016,OBS-L27-ANN-016,Ann,230.0,t,Moxham Harry 23°aWindsor James 232,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-017,OBS-L27-ANN-017,Ann,232.0,c,Gilbert Sam,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-ANN-018,OBS-L27-ANN-018,Ann,2334.0,,Whittingham Jobn,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-ANN-019,OBS-L27-ANN-019,Ann,234.0,,Bray Stan,HS09,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-010,OBS-L27-DALHOUSIE-010,Dalhousie,192.0,,Adams Mrs M wid Jos,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-011,OBS-L27-DALHOUSIE-011,Dalhousie,194.0,,Helly Ja,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-012,OBS-L27-DALHOUSIE-012,Dalhousie,198.0,,Me enemy Patrick,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-013,OBS-L27-DALHOUSIE-013,Dalhousie,198.0,,Thompson Mrs 13 wid Wm,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-014,OBS-L27-DALHOUSIE-014,Dalhousie,200.0,,French Edward,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-015,OBS-L27-DALHOUSIE-015,Dalhousie,2.0,,Conway Mrs M wid P,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-DALHOUSIE-016,OBS-L27-DALHOUSIE-016,Dalhousie,204.0,,McKenna Sydney,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-017,OBS-L27-DALHOUSIE-017,Dalhousie,205.0,,Brabant E,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-018,OBS-L27-DALHOUSIE-018,Dalhousie,208.0,,Roden Ben),HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-019,OBS-L27-DALHOUSIE-019,Dalhousie,207.0,,Bray Wm Pawsey I Mrs L wid Wm,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-020,OBS-L27-DALHOUSIE-020,Dalhousie,208.0,,Irvine,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-021,OBS-L27-DALHOUSIE-021,Dalhousie,209.0,,"MeKeogh ""John Boylan Walter",HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-022,OBS-L27-DALHOUSIE-022,Dalhousie,210.0,,Sibley G,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-023,OBS-L27-DALHOUSIE-023,Dalhousie,211.0,,Moffatt Crs M wid T,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-024,OBS-L27-DALHOUSIE-024,Dalhousie,212.0,,Doherty Jon,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-025,OBS-L27-DALHOUSIE-025,Dalhousie,314.0,,Flynn Pet,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-DALHOUSIE-026,OBS-L27-DALHOUSIE-026,Dalhousie,216.0,,Ward Mrs Tr wid B McVey James Costello John T Hall Mrs H wid John Buchanan Mrs M,HS10,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-DALHOUSIE-027,OBS-L27-DALHOUSIE-027,Dalhousie,171.0,,DALHOUSIE 225 227 231,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-DALHOUSIE-028,OBS-L27-DALHOUSIE-028,Dalhousie,8.0,,Mrs Jane wid John,HS10,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-DALHOUSIE-029,OBS-L27-DALHOUSIE-029,Dalhousie,1.0,,Co Ltd Presby- John A,HS10,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-COLBORNE-002,OBS-L27-COLBORNE-002,Colborne,105.0,,Serres Louis Denis,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-003,OBS-L27-COLBORNE-003,Colborne,106.0,,Pauley Thos,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-004,OBS-L27-COLBORNE-004,Colborne,108.0,,Perrault Delphis an 265,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-005,OBS-L27-COLBORNE-005,Colborne,110.0,,Melia Patrick,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-006,OBS-L27-COLBORNE-006,Colborne,111.0,,Croteau Alfred 11l1aAdelin Joseph Guerin Wm,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-007,OBS-L27-COLBORNE-007,Colborne,113.0,,Mathieu Gilbert COLBORNE,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-008,OBS-L27-COLBORNE-008,Colborne,112.0,,Tajoie Aime : | 157,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-009,OBS-L27-COLBORNE-009,Colborne,113.0,n,Brackin Henry Mathieu Adelard,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-010,OBS-L27-COLBORNE-010,Colborne,1.0,,Hodgman Geo,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-COLBORNE-011,OBS-L27-COLBORNE-011,Colborne,6.0,,Wagner Bon) FERMI Mrs E wid W H Douel Alb,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-COLBORNE-012,OBS-L27-COLBORNE-012,Colborne,116.0,,O'Donnell James,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-013,OBS-L27-COLBORNE-013,Colborne,117.0,,Vandelac Napoleon 1l7aLangevin C Groulx Elz,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-014,OBS-L27-COLBORNE-014,Colborne,118.0,a,Brophy Jas,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-015,OBS-L27-COLBORNE-015,Colborne,118.0,b,MeMahon Datrick,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-016,OBS-L27-COLBORNE-016,Colborne,119.0,,Filion Alph,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-017,OBS-L27-COLBORNE-017,Colborne,120.0,,Boyle Wm Sr,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-018,OBS-L27-COLBORNE-018,Colborne,121.0,,Stroller C,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-019,OBS-L27-COLBORNE-019,Colborne,122.0,,Garage Brabant,HS07,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-020,OBS-L27-COLBORNE-020,Colborne,123.0,,Godin Romeo,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-021,OBS-L27-COLBORNE-021,Colborne,124.0,,Brabant A,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-022,OBS-L27-COLBORNE-022,Colborne,125.0,,Brackin Ernest,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-023,OBS-L27-COLBORNE-023,Colborne,126.0,,McCullough Miss Mary,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-024,OBS-L27-COLBORNE-024,Colborne,126.0,a,Martin Alb,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-025,OBS-L27-COLBORNE-025,Colborne,126.0,b,Meredith Iarry,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-026,OBS-L27-COLBORNE-026,Colborne,127.0,,Kelly Wm,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-027,OBS-L27-COLBORNE-027,Colborne,128.0,,Easton John ih John,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-028,OBS-L27-COLBORNE-028,Colborne,129.0,,Stacey Jas,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-029,OBS-L27-COLBORNE-029,Colborne,130.0,,Ainslie Mrs Edith wid WwW,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-030,OBS-L27-COLBORNE-030,Colborne,130.0,a,Morris John Henry,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-031,OBS-L27-COLBORNE-031,Colborne,130.0,b,Muirhead Daniel,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-032,OBS-L27-COLBORNE-032,Colborne,131.0,,Martin Ern 13laAhearn Mrs wid Patrick,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-033,OBS-L27-COLBORNE-033,Colborne,132.0,,Hibbard Albert Newman,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-034,OBS-L27-COLBORNE-034,Colborne,182.0,a,"Lepard I, H",HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-COLBORNE-035,OBS-L27-COLBORNE-035,Colborne,132.0,b,Smith Mrs BE wid W,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-036,OBS-L27-COLBORNE-036,Colborne,183.0,,Cullen Ed,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-COLBORNE-037,OBS-L27-COLBORNE-037,Colborne,134.0,,Lorge John L,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-038,OBS-L27-COLBORNE-038,Colborne,134.0,a,Mann William,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-039,OBS-L27-COLBORNE-039,Colborne,134.0,b,Flint F,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-040,OBS-L27-COLBORNE-040,Colborne,135.0,,Prouix Alexandre,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-041,OBS-L27-COLBORNE-041,Colborne,136.0,,Lartigue A J,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-042,OBS-L27-COLBORNE-042,Colborne,136.0,b,Virtue J,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-043,OBS-L27-COLBORNE-043,Colborne,138.0,,Recette Miss Jeannette,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-044,OBS-L27-COLBORNE-044,Colborne,1380.0,,Kirt ton L,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-COLBORNE-045,OBS-L27-COLBORNE-045,Colborne,138.0,b,Murray Te HonCadions Hilaire,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-046,OBS-L27-COLBORNE-046,Colborne,140.0,b,Allen Alf,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-047,OBS-L27-COLBORNE-047,Colborne,142.0,,Underhill Geo lizaPreston Wm,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-048,OBS-L27-COLBORNE-048,Colborne,144.0,a,Cartridge Robert,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-049,OBS-L27-COLBORNE-049,Colborne,144.0,b,Bronsgust Mrs J wid Theo,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-050,OBS-L27-COLBORNE-050,Colborne,145.0,,Phelay F H,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-051,OBS-L27-COLBORNE-051,Colborne,146.0,,Boyle Miss E 146a 3rown M,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-052,OBS-L27-COLBORNE-052,Colborne,146.0,b,Barrette Alex,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-053,OBS-L27-COLBORNE-053,Colborne,1.0,,Gibbons R Bowell Mrs A wid Daniel Lib Aron ibaid John,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-COLBORNE-054,OBS-L27-COLBORNE-054,Colborne,149.0,,Gareau Cesaire,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-055,OBS-L27-COLBORNE-055,Colborne,150.0,,Kulhlman J,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-056,OBS-L27-COLBORNE-056,Colborne,150.0,a,Sheehan Hervey,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-057,OBS-L27-COLBORNE-057,Colborne,152.0,,Swanson Jes,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-058,OBS-L27-COLBORNE-058,Colborne,152.0,a,Coombs Miss P,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-059,OBS-L27-COLBORNE-059,Colborne,152.0,b,Sutherlund Alfred,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-060,OBS-L27-COLBORNE-060,Colborne,154.0,,Morrison M = = 154a,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-061,OBS-L27-COLBORNE-061,Colborne,154.0,b,Lyons J f,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-062,OBS-L27-COLBORNE-062,Colborne,156.0,,Donnelly John,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-063,OBS-L27-COLBORNE-063,Colborne,156.0,a,Bissonnette Narcisse Van Alstyne Robert,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-064,OBS-L27-COLBORNE-064,Colborne,160.0,,Butler Jas F,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-065,OBS-L27-COLBORNE-065,Colborne,162.0,,Mooney Jas 164,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-COLBORNE-066,OBS-L27-COLBORNE-066,Colborne,166.0,,Moore Thos,HS07,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-008,OBS-L27-SHANNON-008,Shannon,271.0,,Arbour Ls,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-009,OBS-L27-SHANNON-009,Shannon,276.0,,Montreal Armature Works t,HS08,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-010,OBS-L27-SHANNON-010,Shannon,271.0,,Arbour Cartage Co,HS08,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-011,OBS-L27-SHANNON-011,Shannon,279.0,,Grou Brow ux vm,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-012,OBS-L27-SHANNON-012,Shannon,281.0,,Maynard Fred,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-013,OBS-L27-SHANNON-013,Shannon,282.0,,Griffintown Boys’ Club,HS08,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-014,OBS-L27-SHANNON-014,Shannon,283.0,,Brown Walter,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-015,OBS-L27-SHANNON-015,Shannon,284.0,,"Charbonneau ""\",HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-016,OBS-L27-SHANNON-016,Shannon,285.0,,Sicotte Ernest,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-017,OBS-L27-SHANNON-017,Shannon,286.0,,Norman Albert,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-018,OBS-L27-SHANNON-018,Shannon,287.0,,Prentoviteh Mrs B,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-019,OBS-L27-SHANNON-019,Shannon,298.0,,LaJoie Mrs E wid J,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-020,OBS-L27-SHANNON-020,Shannon,298.0,,Beauchamp Mrs V,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-021,OBS-L27-SHANNON-021,Shannon,800.0,,Wilson Miss Marg,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-SHANNON-022,OBS-L27-SHANNON-022,Shannon,210.0,,De Roche Nap,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-SHANNON-023,OBS-L27-SHANNON-023,Shannon,812.0,,Gagnier Jos,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-SHANNON-024,OBS-L27-SHANNON-024,Shannon,814.0,,Harrington John,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-SHANNON-025,OBS-L27-SHANNON-025,Shannon,316.0,,Cumming Daniel = &œ b c d a b € d a b,HS08,listed occupant,,unknown,,street stretch between two corners (no building yet),1.0,ocr_unverified
+HE-WILLIAM-022,OBS-L27-WILLIAM-022,William,142.0,,Canada Lead Works Robertson Jas Co Ltd The,HS11,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-WILLIAM-023,OBS-L27-WILLIAM-023,William,150.0,,Farber M,HS05,listed occupant,,unknown,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-WILLIAM-024,OBS-L27-WILLIAM-024,William,165.0,,Lowne Walter M Co Ltd,HS05,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-WILLIAM-025,OBS-L27-WILLIAM-025,William,169.0,,Canadian Cocoa & Choco- late Cn Ltd,HS05,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-WILLIAM-026,OBS-L27-WILLIAM-026,William,170.0,,Kennedy Mfg Co,HS04,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified
+HE-WILLIAM-027,OBS-L27-WILLIAM-027,William,173.0,,Marconi Wireless Tele- graph Co of Canada Ltd,HS04,establishment (inferred from name),,inferred,,street stretch between two corners (no building yet),0.0,ocr_unverified

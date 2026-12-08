@@ -1,0 +1,237 @@
+{
+ "type": "FeatureCollection",
+ "name": "h_junctions",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:32188"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "junction_id": "HJ01",
+    "name_hist": "Ottawa × Colborne",
+    "form": "crossroads (4 corners on plate)",
+    "continues_beyond_window": "Ottawa east and west; Colborne north and south",
+    "col_px": 998.5,
+    "row_px": 4590.8,
+    "item_id": "ITM-GOAD1890-P24",
+    "transform": "affine (D005)",
+    "pos_error_m": 4.33,
+    "x_frame": 979.36,
+    "y_frame": 1233.72,
+    "geometry_status_1890": "documented",
+    "geometry_status_c1927": "inferred"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300159.35827496194,
+     5039353.717132611
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "junction_id": "HJ02",
+    "name_hist": "Ottawa × Shannon",
+    "form": "crossroads",
+    "continues_beyond_window": "Ottawa east and west; Shannon south",
+    "col_px": 1692.8,
+    "row_px": 4550.2,
+    "item_id": "ITM-GOAD1890-P24",
+    "transform": "affine (D005)",
+    "pos_error_m": 4.33,
+    "x_frame": 1013.63,
+    "y_frame": 1296.5,
+    "geometry_status_1890": "documented",
+    "geometry_status_c1927": "inferred"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300193.6267756857,
+     5039416.49940661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "junction_id": "HJ03",
+    "name_hist": "Ottawa × Ann",
+    "form": "crossroads",
+    "continues_beyond_window": "Ottawa east and west; Ann south",
+    "col_px": 2376.2,
+    "row_px": 4509.5,
+    "item_id": "ITM-GOAD1890-P24",
+    "transform": "affine (D005)",
+    "pos_error_m": 4.33,
+    "x_frame": 1047.29,
+    "y_frame": 1358.36,
+    "geometry_status_1890": "documented",
+    "geometry_status_c1927": "inferred"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300227.289496488,
+     5039478.35622832
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "junction_id": "HJ04",
+    "name_hist": "Ottawa × Dalhousie",
+    "form": "crossroads",
+    "continues_beyond_window": "Ottawa east and west; Dalhousie south",
+    "col_px": 3059.2,
+    "row_px": 4464.2,
+    "item_id": "ITM-GOAD1890-P24",
+    "transform": "affine (D005)",
+    "pos_error_m": 4.33,
+    "x_frame": 1080.54,
+    "y_frame": 1420.41,
+    "geometry_status_1890": "documented",
+    "geometry_status_c1927": "inferred"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300260.5394588699,
+     5039540.408925115
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "junction_id": "HJ05",
+    "name_hist": "William × Colborne",
+    "form": "crossroads",
+    "continues_beyond_window": "William east and west; Colborne north",
+    "col_px": 898.5,
+    "row_px": 2894.0,
+    "item_id": "ITM-GOAD1890-P24",
+    "transform": "affine (D005)",
+    "pos_error_m": 4.33,
+    "x_frame": 828.54,
+    "y_frame": 1315.3,
+    "geometry_status_1890": "documented",
+    "geometry_status_c1927": "inferred"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300008.53769779886,
+     5039435.303743036
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "junction_id": "HJ06",
+    "name_hist": "William × Shannon",
+    "form": "T (Shannon ends at William)",
+    "continues_beyond_window": "William east and west",
+    "col_px": 1588.0,
+    "row_px": 2858.5,
+    "item_id": "ITM-GOAD1890-P24",
+    "transform": "affine (D005)",
+    "pos_error_m": 4.33,
+    "x_frame": 862.98,
+    "y_frame": 1377.41,
+    "geometry_status_1890": "documented",
+    "geometry_status_c1927": "inferred"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300042.9764144831,
+     5039497.405062407
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "junction_id": "HJ07",
+    "name_hist": "William × Ann",
+    "form": "T (Ann ends at William)",
+    "continues_beyond_window": "William east and west",
+    "col_px": 2274.0,
+    "row_px": 2918.5,
+    "item_id": "ITM-GOAD1890-P24",
+    "transform": "affine (D005)",
+    "pos_error_m": 4.33,
+    "x_frame": 905.41,
+    "y_frame": 1434.12,
+    "geometry_status_1890": "documented",
+    "geometry_status_c1927": "inferred"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300085.40771669924,
+     5039554.117203143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "junction_id": "HJ08",
+    "name_hist": "William × Dalhousie",
+    "form": "T (Dalhousie ends at William)",
+    "continues_beyond_window": "William east and west",
+    "col_px": 2970.0,
+    "row_px": 2992.0,
+    "item_id": "ITM-GOAD1890-P24",
+    "transform": "affine (D005)",
+    "pos_error_m": 4.33,
+    "x_frame": 949.54,
+    "y_frame": 1490.98,
+    "geometry_status_1890": "documented",
+    "geometry_status_c1927": "inferred"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300129.53934537544,
+     5039610.983993955
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "junction_id": "HJ09",
+    "name_hist": "William × Inspector",
+    "form": "T (Inspector begins north of William)",
+    "continues_beyond_window": "Inspector north",
+    "col_px": 2602.5,
+    "row_px": 2945.2,
+    "item_id": "ITM-GOAD1890-P24",
+    "transform": "affine (D005)",
+    "pos_error_m": 4.33,
+    "x_frame": 925.56,
+    "y_frame": 1461.38,
+    "geometry_status_1890": "documented",
+    "geometry_status_c1927": "inferred"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     300105.55668914324,
+     5039581.380039041
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+cont_id,junction_id,name_hist,present_junction,present_streets,distance_m,pos_error_m,reading,use
+CP-HJ01,HJ01,Ottawa × Colborne,J074,Rue Ottawa × Rue Peel,6.05,4.33,within error,comparison only; present geometry never copied (D006)
+CP-HJ02,HJ02,Ottawa × Shannon,J073,Rue Ottawa × Rue du Shannon,1.06,4.33,within error,comparison only; present geometry never copied (D006)
+CP-HJ03,HJ03,Ottawa × Ann,J007,Rue Ann × Rue Ottawa,1.23,4.33,within error,comparison only; present geometry never copied (D006)
+CP-HJ04,HJ04,Ottawa × Dalhousie,J032,Rue Dalhousie × Rue Ottawa,1.43,4.33,within error,comparison only; present geometry never copied (D006)
+CP-HJ05,HJ05,William × Colborne,J081,Rue Peel × Rue William,6.61,4.33,within error,comparison only; present geometry never copied (D006)
+CP-HJ06,HJ06,William × Shannon,J087,Rue William × Rue du Shannon,1.68,4.33,within error,comparison only; present geometry never copied (D006)
+CP-HJ07,HJ07,William × Ann,J008,Rue Ann × Rue William,0.92,4.33,within error,comparison only; present geometry never copied (D006)
+CP-HJ08,HJ08,William × Dalhousie,J033,Rue Dalhousie × Rue William,1.33,4.33,within error,comparison only; present geometry never copied (D006)
+CP-HJ09,HJ09,William × Inspector,J042,Rue William × Rue de l'Inspecteur,1.57,4.33,within error,comparison only; present geometry never copied (D006)
