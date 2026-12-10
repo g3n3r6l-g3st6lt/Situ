@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Mohamed Gharbia">
-<meta name="dcterms.date" content="2026-12-08">
+<meta name="dcterms.date" content="2026-12-09">
 
 <title>Lab notes – Situ</title>
 <style>
@@ -588,7 +588,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Last revised</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 8, 2026</p>
+      <p class="date">December 9, 2026</p>
     </div>
   </div>
   
@@ -670,12 +670,14 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Every tab can also be seen in 3D: the 3D button under the zoom buttons turns the map into a model. The streets, surfaces and marks are the 2D map’s own, with its colours, so the 3D view always shows the same tab and the same choices. Each building stands at the height <a href="./g1-world.html#heights">G1 World</a> gives it, with its towers on their podium where G1 splits it into measured parts; a building no source measures stays a thin plate, never a guessed mass. Drag to turn and scroll to zoom. Pointing and clicking are the 2D map’s own: the 3D view hands each click to whatever the 2D map holds at that point on the ground, so every street, junction, sign, place, object and tool answers in 3D as it does in 2D, and zooming in 3D brings the same labels as zooming in 2D. In S6, each object stands as a small model of its icon (a tree, a bench, a light post, a hydrant…), at a common size: the shapes are icons, not measurements, and a bench or a crossing turns with its street. Where a model stands in front of a street, a click opens the object, since the model is what the pointer meets. The 3D view uses three.js (MIT licence).</p>
+<p>In Today, the 3D button below the zoom controls shows the selected tab as a model. Drag to turn and scroll to zoom. A building takes its height from <a href="./g1-world.html#heights">G1 World</a>. Where G1 records a tower and podium separately, both appear. A building with no measured height stays a thin plate.</p>
+<p>Click a feature to open the same record as in 2D. In S6, street objects use common-sized icons. A bench or crossing follows the direction of its street. Clicking an object in front of a street opens the object. The model uses three.js (MIT licence).</p>
 <p>Integration and choice are the <a href="./space-syntax.html">space syntax</a> measures S2 gives each street. Integration is how easy a street is to reach. Choice is how often it lies on the way between other places. The stress tests sit with each system’s tests, where their numbers can be read in full.</p>
 </section>
 <section id="eras" class="level2">
 <h2 class="anchored" data-anchor-id="eras">Two eras</h2>
-<p>Above the tabs, a switch moves the Lab between today, 1912 and the two compared. In 1912 the map shows the streets read from the Goad atlas (<a href="./h1-streets.html">S1 · past</a>), their space syntax values (<a href="./h2-scores.html">S2 · past</a>) and the building outlines traced across the study area from 1912 and the available 1918 sheets, plus the smaller three-block pilot carried to c1927 (<a href="./h4-buildings.html">S4 · past</a>), on the same ground and the same study area as today. The other systems have not started in the past era, so their tabs are off. Compare puts 1912 above today, on two maps of the same ground that move together, so each can be clicked on its own. It colours only the streets inside the study area, in both eras, each ranked among its own; outside it, each era’s own context (today’s edge streets, 1912’s halo and ring) is drawn faint. A test checks that 1912 streets which still exist lie on today’s, within the plates’ registration error. In 1912 the 3D view is off, because its buildings are today’s.</p>
+<p>Choose <strong>Historical</strong> to see what each archival source records. <a href="./h1-streets.html">Streets</a> includes the 1890 pilot, the 1912 street network and the junctions used to register later plans. <a href="./h2-scores.html">Scores</a> shows the reported space syntax values on the 1912 network. <a href="./h4-buildings.html">Buildings</a> distinguishes the 1912 outlines, the available May 1918 sheets and the buildings carried to c1927 on three pilot blocks. Select a 1918 address or label to see its source. A link to a 1927 directory listing carries its own date and basis. <a href="./s8-views.html#historical-views">Views</a> measures sight lines from the 1912 streets where the atlas covers the full 300 m radius.</p>
+<p><strong>Compare</strong> places the historical map above today’s. Panning either map moves both. For street scores, each era ranks its own streets inside the study area. The surrounding networks appear faintly as context. A registration check uses streets present in both eras. The 3D buildings belong to Today.</p>
 </section>
 <section id="how-it-is-built" class="level2">
 <h2 class="anchored" data-anchor-id="how-it-is-built">How it is built</h2>
@@ -693,7 +695,7 @@ ul.task-list li input[type="checkbox"] {
   K["walk tools&lt;br/&gt;minutes and views"]:::step --&gt; L
   D --&gt; L["the Lab"]:::test
   G["G1 heights"]:::step --&gt; D
-  D --&gt; T["the Lab checks&lt;br/&gt;L1 to L15"]:::test
+  D --&gt; T["the Lab checks"]:::test
   K --&gt; T
   classDef rule fill:none,stroke:#8a8a8a,stroke-dasharray:4 3,color:#a6a6a6
   classDef step fill:none,stroke:#e6e6e6,color:#e6e6e6
@@ -718,7 +720,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="tests" class="level2">
 <h2 class="anchored" data-anchor-id="tests">How the Lab is tested</h2>
-<p>The fourteen Lab checks ask one thing: does the Lab show exactly what the systems wrote?</p>
+<p>The data checks compare the Lab with the system outputs.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -791,13 +793,17 @@ ul.task-list li input[type="checkbox"] {
 <td>L15</td>
 <td>Does every material entry the Lab shows equal its record, stand on an S4 building, and keep its estimated maps called estimated?</td>
 </tr>
+<tr class="even">
+<td>L16</td>
+<td>Do the historical records in the Lab match the imported geometry and reported values, and do streets common to both maps fall within the registration error?</td>
+</tr>
 </tbody>
 </table>
-<p>All fourteen pass, and the <a href="./lab.html">Lab</a> shows the latest results. Before trusting the checks, I broke the files on purpose. I changed one S2 value in the Lab’s copy, and L2 caught it. Earlier, L3 caught a stop switched off on Rue Chatham. I added 3 m to one walking distance, and L5 found the route no longer added up. When I made the browser’s detour rule one decimetre stricter, L5 found 6,116 cases that differed. For L6, I turned one unknown dwelling count into 0 and moved one outline point by 1 m, and L6 caught both. For L7, I changed one letter of a place’s week, and L7 caught it.</p>
+<p><a href="outputs/lab/test_report.txt">Latest data-check results</a>. I also tested whether the checks detect deliberate changes. I changed one S2 value in the Lab’s copy, and L2 caught it. Earlier, L3 caught a stop switched off on Rue Chatham. I added 3 m to one walking distance, and L5 found the route no longer added up. When I made the browser’s detour rule one decimetre stricter, L5 found 6,116 cases that differed. For L6, I turned one unknown dwelling count into 0 and moved one outline point by 1 m, and L6 caught both. For L7, I changed one letter of a place’s week, and L7 caught it.</p>
 <p>The shortest-route check does not trust the method that found the routes. It uses a simple test instead: if a route is real, and no single move anywhere could shorten any distance, then no shorter route exists. That condition is checked separately, for every start and every move.</p>
 <section id="ui-tests" class="level3">
 <h3 class="anchored" data-anchor-id="ui-tests">In a browser</h3>
-<p>The checks above read the Lab’s data. Thirteen more open the Lab itself in a browser, the way a visitor does, and click through it (<a href="outputs/lab/ui_report.txt">last results</a>).</p>
+<p>The checks above read the Lab’s data. The browser checks open the map and exercise its controls (<a href="outputs/lab/ui_report.txt">last results</a>).</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -862,9 +868,17 @@ ul.task-list li input[type="checkbox"] {
 <td>U13</td>
 <td>Do the same points clicked in 2D and in 3D (a roof, a street, a junction, an object of S6) open the same panel, and does the 2D map come back?</td>
 </tr>
+<tr class="even">
+<td>U14</td>
+<td>Does each tab show its system, and does Overview bring their records together?</td>
+</tr>
+<tr class="odd">
+<td>U15</td>
+<td>Can a visitor open historical records and move the linked maps together in Compare?</td>
+</tr>
 </tbody>
 </table>
-<p>All thirteen pass. The first run of U8 failed: a table on <a href="./provenance.html">Tracing a result</a> was wider than a phone. Wide tables now scroll inside themselves.</p>
+<p>The first run of U8 failed: a table on <a href="./provenance.html">Tracing a result</a> was wider than a phone. Wide tables now scroll inside themselves.</p>
 
 
 </section>

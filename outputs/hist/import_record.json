@@ -1,5 +1,5 @@
 {
- "made": "2026-12-08T16:43:53+00:00",
+ "made": "2026-12-09T17:36:59+00:00",
  "tool": "tools/hist_import.py",
  "read": [
   {
@@ -111,6 +111,16 @@
    "path": "historical_situ/exports/csv/addr_crosswalk_1918_1927.csv",
    "sha256": "aa3c3064a17cb7c3721c05a03805bd57c086691a993a15af0f5e3b5cb6e3334e",
    "copied_to": "outputs/hist/addr_crosswalk_1918_1927.csv"
+  },
+  {
+   "path": "historical_situ/register/plate_coverage.csv",
+   "sha256": "ccf8de7dbc64b31eb25d79048e812a5b3baa5480e1e5451592196537e9e3e9d0",
+   "copied_to": "outputs/hist/plate_coverage.csv"
+  },
+  {
+   "path": "historical_situ/exports/csv/georef_assessment.csv",
+   "sha256": "cc5acef5c5c6a562a1f47fec97f70356139cd5493420c12cae0db1893feef32c",
+   "copied_to": "outputs/hist/georef_assessment.csv"
   },
   {
    "path": "historical_situ/register/sources.csv",

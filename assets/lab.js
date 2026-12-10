@@ -136,7 +136,7 @@
     { id: "s5", name: "Rhythm", ok: !!S5 && !!S4 },
     { id: "s6", name: "Streetscape", ok: !!S6 },
     { id: "s7", name: "Commuters", ok: !!S7 },
-    { id: "s8", name: "Views", ok: !!S8 },
+    { id: "s8", name: "Views", ok: !!S8, past: !!H?.archive?.views1912 },
     { id: "s9", name: "Observer", ok: !!S9 },
     { id: "mat", tag: "M", name: "Materials", ok: !!MAT && !!S4 },   // the materials library: not a system, a record of the walls
   ];
@@ -276,7 +276,7 @@
   const hcol = () => state.hmeasure + "_" + state.hradius;
   const archiveGroups = {}, archiveRecords = new Map();
   const archiveLabels = {pilot_streets: "1890 streets", pilot_junctions: "1890 junctions", nodes1912: "1912 nodes",
-    junctions1918: "1918 registration", junctions1949: "1949 registration", addresses1918: "Address readings", labels1918: "Building labels"};
+    junctions1918: "1918 registration", junctions1949: "1949 registration", addresses1918: "Address readings", labels1918: "Building labels", views1912: "1912 plan visibility"};
   for (const [key, records] of Object.entries(H?.archive || {})) {
     const layer = archiveGroups[key] = pmap.layer(key);
     for (const record of records) {
@@ -293,6 +293,7 @@
   function activeArchive() {
     if (!H?.archive || !past()) return null;
     if (state.tab === "s1") return state.hstreets;
+    if (state.tab === "s8") return "views1912";
     if (state.tab === "s4" && state.hbld === "1918") return state.hlabels;
     return null;
   }
@@ -506,6 +507,10 @@
   }
 
   function drawKey(rk, hn) {
+    if (past() && (state.tab === "s8" || (state.tab === "s1" && archiveGroups[activeArchive()]))) {
+      key.textContent = archiveLabels[activeArchive()] + " · select a gold mark";
+      return;
+    }
     if (past() && state.tab === "s4") {
       const M = H.meta.buildings[state.hbld];
       key.innerHTML = `<span><i class="kb hb-brick"></i>brick${state.hbld === "1912" ? " or stone" : ""}</span><span><i class="kb hb-frame"></i>frame</span>${state.hbld !== "1912" ? `<span><i class="kb hb-stone"></i>stone or concrete</span>` : ""}` +
@@ -1078,7 +1083,8 @@
   const NAMEW = { documented: "documented: printed on the plate, or listed in a 1912 directory", inferred: "inferred: read as the same street, not printed on this stretch", unknown: "unknown: no name found" };
   function archiveHTML(record, key) {
     const fields = record.fields;
-    const labels = {item_id:"Archive item", street:"Street", numbers_raw:"Number on plan", label_1918:"Plan label", reading_status:"Reading",
+    const labels = {item_id:"Archive item", street:"Street", segment:"1912 segment", area_m2:"Visible area (m²)", longest_m:"Longest sight line (m)", compactness:"Compactness",
+      numbers_raw:"Number on plan", label_1918:"Plan label", reading_status:"Reading",
       footprint_id:"Outline", construction:"Construction", use_raw:"Use", storeys_raw:"Storeys", occupant:"Occupant",
       ways:"Connected ways", form:"Junction form", from_junction:"From", to_junction:"To", geometry_note:"Geometry",
       walk_status:"Walking access", car_status:"Car access", surface_status:"Surface", pos_error_m:"Position error (m)",
@@ -1090,6 +1096,7 @@
     if (record.continuity_present) html += record.continuity_present.map(r => `<p>Present junction ${esc(r.present_junction)} · ${esc(r.distance_m)} m apart. ${esc(r.reading)} (comparison only).</p>`).join("");
     if (record.establishments) html += `<details><summary>1927 directory entries on this street stretch (${record.establishments.length})</summary><ul>${record.establishments.map(r => `<li>${esc(r.name_raw)} · ${esc(r.listing_id)} · ${esc(r.transcription_status)}</li>`).join("")}</ul></details>`;
     if (record.addr_crosswalk_1918_1927) html += `<h3>1927 directory comparison</h3>` + record.addr_crosswalk_1918_1927.map(r => `<p>${esc(r.number_1918)} · ${esc(r.result)}. ${esc(r.names_1927 || "")} (${esc(r.rule_status)}, ${esc(r.decision)}).</p>`).join("");
+    if (key === "views1912") html += "<p>Calculated from the 1912 street trace and machine-traced building outlines. Street access in 1912 is unknown.</p>";
     return html + '<p><a href="past-sources.html">Historical sources</a></p>';
   }
   function hsegHTML(s) {
@@ -1365,6 +1372,12 @@
   }
   function pastSide() {
     const t = state.tab, M = H.meta;
+    if (t === "s8") {
+      const v = M.views1912;
+      return `<p>${H.archive.views1912.length} viewpoints meet the coverage rule. Select a gold point to see the area visible from it on the 1912 Goad plan.</p>
+        <p>Points are spaced about ${v.step_m} m along street traces inside the study area. At each point, ${v.rays} rays extend up to ${v.radius_m} m and stop at the first traced building. The whole search circle must fall within registered plate coverage. ${v.omitted.coverage.toLocaleString("en")} points fall outside that limit.</p>
+        <p>The calculation uses building outlines alone. Walking permissions and conditions at eye level are unknown. <a href="h4-buildings.html">Building traces</a> · <a href="s8-build.html">Sight-line method</a></p>`;
+    }
     let h = state.era === "compare"
       ? `<p class="sub">The historical map is above today's map. Pan or zoom either map to compare the same ground.</p>`
       : "";
@@ -1395,7 +1408,7 @@
     let h = "";
     if (t === "all") return overviewSide();
     if (past()) {
-      const nm = t === "s2" ? "S2 · Scores, 1912" : t === "s4" ? "S4 · Buildings, 1912 to c1927" : "S1 · Streets, 1912";
+      const nm = t === "s8" ? "S8 · Views, 1912" : t === "s2" ? "S2 · Scores, 1912" : t === "s4" ? "S4 · Buildings, 1912 to c1927" : "S1 · Historical streets";
       return `<h2 class="lab-t">${state.era === "compare" ? (t === "s4" ? "S4 · Buildings: the past and today" : nm.replace(", 1912", ": 1912 and today")) : nm}</h2>` + pastSide();
     }
     if (t === "s1") {
@@ -1908,7 +1921,7 @@
   function fromHash() {
     const h = location.hash;
     let m;
-    if ((m = /^#(past|compare)(?:-(s[124]|all))?$/.exec(h)) && H) { state.era = m[1] === "past" ? "1912" : "compare"; state.tab = m[2] || "s1"; state.pick = null; render(); return; }
+    if ((m = /^#(past|compare)(?:-(s[1248]|all))?$/.exec(h)) && H) { state.era = m[1] === "past" ? "1912" : "compare"; state.tab = TABS.some(t => t.id === m[2] && t.past) ? m[2] : "s1"; state.pick = null; render(); return; }
     if (h === "#overview") { setEra("now"); setTab("all"); return; }
     if ((m = /^#(s[1-9])$/.exec(h))) { if (past()) setEra("now"); setTab(m[1]); return; }
     if (h === "#radius") { setTab("s2"); playRadius(); return; }

@@ -100,7 +100,7 @@ return { buildings, objects, unitsPerMetre };`;
       bridge:"In SITU, a 15 m general limit and a 25 m checked-area limit are decisions tied to the evidence. Do not copy those distances into another city without checking. Split a real street where a supported connector lands mid-line; this fixture already has explicit nodes.",links:[["SITU's walking network","network.html"],["S1 construction","s1-build.html"],["Keep a provenance trail","provenance.html"]],
       reflection:"For your own archive, what evidence would make you accept or reject a proposed connection?",badge:"Network builder"},
     {id:"routes",title:"Change the meaning of near",tag:"02 / ROUTE ANALYSIS",skill:"Loops · costs · tied paths",minutes:"15–20 minutes",input:routeInput,
-      question:"Shortest in metres—or fewest turns?",brief:"The same network can favour different routes. Compare distance with angular change, then inspect which edges share the most best routes.",
+      question:"Which route is shortest, and which has the fewest turns?",brief:"The same network can favour different routes. Compare distance with angular change, then see which edges appear most often on those routes.",
       prediction:"If a street has a high route-choice score, what can you conclude?",
       choices:["Many people must walk there.","It has the most shops.","It lies on many modelled best routes under these settings."],answer:2,
       task:"Run metric first. Then change mode to angular and radius to 220. Inspect the edge counts before claiming anything about people.",
