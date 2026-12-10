@@ -285,6 +285,14 @@
       const attrs = {"data-archive": id, stroke: "#141414", fill: "#f3bd63"};
       const marker = record.pts.length === 1 ? pmap.dot(layer, record.pts[0], 4, attrs)
         : pmap.line(layer, record.pts, {...attrs, stroke: "#f3bd63", fill: "none", "stroke-width": 4});
+      if (key === "views1912") {
+        marker.setAttribute("tabindex", "0");
+        marker.setAttribute("role", "button");
+        marker.setAttribute("aria-label", `${record.fields.street || record.fields.segment}, viewpoint ${record.id}`);
+        marker.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); select({kind: "archive", id}); }
+        });
+      }
       marker.addEventListener("pointermove", ev => pmap.tip(ev, esc(record.fields.name_hist || record.fields.street_hist || record.fields.street || record.id)));
       marker.addEventListener("pointerleave", () => pmap.untip());
       marker.addEventListener("click", () => { if (!pmap.wasDrag()) select({kind: "archive", id}); });
@@ -386,16 +394,18 @@
   }
 
   function paintPast() {
-    const on1 = H && past() && state.tab !== "s2", on2 = H && past() && state.tab === "s2", onb = H && H.buildings && past() && (state.tab === "s4" || state.tab === "all");
+    const on1 = H && past() && state.tab !== "s2", on2 = H && past() && state.tab === "s2";
 
     const archive = activeArchive();
     const otherPeriod = ["pilot_streets", "pilot_junctions", "junctions1918", "junctions1949"].includes(archive);
+    const year = state.tab === "s4" ? state.hbld : archive === "junctions1918" ? "1918" : otherPeriod ? null : "1912";
+    const onb = H?.buildings && past() && year != null;
     for (const [key, layer] of Object.entries(archiveGroups)) layer.style.display = key === archive ? "" : "none";
     h1Layer.style.display = on1 && !otherPeriod ? "" : "none";
     $(".lab-pmap .lab-maptag").textContent = otherPeriod ? archiveLabels[archive] : state.tab === "s4" ? state.hbld : "1912";
     hbLayer.style.display = onb ? "" : "none";
-    if (onb) Object.values(hbRec).forEach(b => hbEl[b.id].setAttribute("class", b.year !== state.hbld ? "lab-hbld off" :
-      "lab-hbld " + (state.tab === "all" ? "ov" : HB_COL[b.construction] || "unknown") + (b.nested_in ? " nested" : "") + (state.pick && state.pick.kind === "hbld" && state.pick.id === b.id ? " picked" : "")));
+    if (onb) Object.values(hbRec).forEach(b => hbEl[b.id].setAttribute("class", b.year !== year ? "lab-hbld off" :
+      "lab-hbld " + (state.tab !== "s4" ? "ov" : HB_COL[b.construction] || "unknown") + (b.nested_in ? " nested" : "") + (state.pick && state.pick.kind === "hbld" && state.pick.id === b.id ? " picked" : "")));
     h2Layer.style.display = on2 ? "" : "none";
     $(".lab-pmap").hidden = !past(); $(".lab-map").hidden = state.era === "1912";
     $(".lab-maps").classList.toggle("split", state.era === "compare");
@@ -602,6 +612,14 @@
     pmap.clear("pmarks");
     if (!H || !past()) return;
     const g = pmap.layer("pmarks");
+    if (state.tab === "s8") {
+      const view = state.pick?.kind === "archive" && archiveRecords.get(state.pick.id);
+      if (view?.outline) {
+        pmap.line(g, [...view.outline, view.outline[0]], {class: "lab-view8"});
+        pmap.dot(g, view.pts[0], 4, {class: "lab-viewpt8"});
+      }
+      archiveGroups.views1912?.querySelectorAll("circle").forEach(c => c.setAttribute("r", pmap.px(3)));
+    }
     pmap.line(g, H.boundary, { class: "lab-hbound" });
     if (H.blocks && (state.tab === "s4" || state.tab === "all")) H.blocks.forEach(b => pmap.line(g, b.ring.concat([b.ring[0]]), { class: "lab-hblock" }));
   }
@@ -1096,7 +1114,13 @@
     if (record.continuity_present) html += record.continuity_present.map(r => `<p>Present junction ${esc(r.present_junction)} · ${esc(r.distance_m)} m apart. ${esc(r.reading)} (comparison only).</p>`).join("");
     if (record.establishments) html += `<details><summary>1927 directory entries on this street stretch (${record.establishments.length})</summary><ul>${record.establishments.map(r => `<li>${esc(r.name_raw)} · ${esc(r.listing_id)} · ${esc(r.transcription_status)}</li>`).join("")}</ul></details>`;
     if (record.addr_crosswalk_1918_1927) html += `<h3>1927 directory comparison</h3>` + record.addr_crosswalk_1918_1927.map(r => `<p>${esc(r.number_1918)} · ${esc(r.result)}. ${esc(r.names_1927 || "")} (${esc(r.rule_status)}, ${esc(r.decision)}).</p>`).join("");
-    if (key === "views1912") html += "<p>Calculated from the 1912 street trace and machine-traced building outlines. Street access in 1912 is unknown.</p>";
+    if (key === "views1912") {
+      const points = H.archive.views1912.filter(v => v.fields.segment === fields.segment);
+      const index = points.indexOf(record);
+      const step = (v,label) => `<button type="button" class="sx-link" ${v ? 'data-viewpoint="' + esc(v.id) + '"' : 'disabled'}>${label}</button>`;
+      html += `<p>Viewpoint ${index + 1} of ${points.length} on this segment. The green outline follows the calculated sight lines.</p>${step(points[index-1],"Previous viewpoint")} ${step(points[index+1],"Next viewpoint")}
+        <p>Calculated from the 1912 street trace and machine-traced building outlines. Street access in 1912 is unknown.</p>`;
+    }
     return html + '<p><a href="past-sources.html">Historical sources</a></p>';
   }
   function hsegHTML(s) {
@@ -1124,12 +1148,15 @@
       <p>Construction: <b>${esc(b.construction || "unknown")}</b> <span class="sub">read from the fill colour; the legend of this edition is not read yet, so provisional</span></p>`;
     if (b.year === "1918") h += `<p>Storeys: ${b.storeys_raw ? `<b>${esc(b.storeys_raw)}</b> <span class="sub">as printed on the plan</span>` : `<span class="warn">not read yet</span>`}</p>` +
       (b.use_raw ? `<p>Use: <b>${esc(b.use_raw)}</b> <span class="sub">as printed</span></p>` : "") + (b.occupant ? `<p>Occupant: <b>${esc(b.occupant)}</b></p>` : "") +
-      `<p class="sub">Carried to c1927: ${esc(b.carried_to_c1927 || "no")}</p>`;
+      (b.address_readings?.length ? `<p>Address readings on this outline (May 1918): ${b.address_readings.map(a => esc(a.numbers_raw) + " " + esc(a.street) + " (" + esc(a.addr_id) + ")").join("; ")}</p>` : "") +
+      (b.carry ? `<p>c1927: ${b.carry.building ? "carried as " + esc(b.carry.building) : "not carried"}. ${esc(b.carry.basis)} (${esc(b.carry.decision)}).</p>`
+        : `<p class="sub">No separate c1927 assessment for this outline.</p>`);
     if (b.year === "1912") h += `<p class="sub">Carried to c1927: ${esc(b.carried_to_c1927 || "no")}. The 1912 outlines are compared with 1918, not carried directly.</p>`;
     if (b.year === "c1927") h += `<p>Storeys: ${b.storeys ? `<b>${esc(b.storeys)}</b> <span class="sub">from 1918</span>` : `<span class="warn">unknown</span>`}</p>
       <p>Why it is carried: ${esc(b.basis)} <span class="sub">(${esc(b.strength)})</span></p>${b.addresses_1927 ? `<p class="sub">1927 directory: ${esc(b.addresses_1927)}</p>` : ""}
-      <p class="sub">Every value here is inferred from 1918, bracketed by 1949 (D039). From 1918 outline ${esc(b.footprint_1918)}.</p>`;
-    if (b.scope === "area") h += `<p class="sub">Traced beyond the pilot blocks by the same script and settings (${b.year === "1912" ? "D042" : "D043"}). In a sample of 40 checked on the plate, 31 outlines followed one building, 4 joined two neighbours and 5 were partial: this one may do either.${b.year === "1918" ? " Its storeys, use and numbers are not read yet, and it is not evaluated for c1927." : ""}</p>`;
+      ${b.use_1927 ? `<p>Recorded 1927 use or identity: ${esc(b.use_1927)}</p>` : ""}
+      <p class="sub">The outline is inferred from 1918 and bracketed by the 1949 plan (D039). From 1918 outline ${esc(b.footprint_1918)}.</p>`;
+    if (b.scope === "area") h += `<p class="sub">Machine-traced beyond the pilot blocks (${b.year === "1912" ? "D042" : "D043"}).${b.audit_reading ? " Machine check against the 1912 plate: " + esc(b.audit_reading) + "." : ""}</p>`;
     if (b.nested_in) h += `<p class="sub">Inside the larger outline ${esc(b.nested_in)}: an addition, or a shed in a yard.</p>`;
     return h + (state.tab !== "all" ? "" : "");
   }
@@ -1774,12 +1801,14 @@
     if (!pick) return;
     if (before && before.kind === pick.kind && before.id === pick.id) return;
     const v8 = state.tab === "s8" && S8 && pick.kind === "segment" && S8.segments[pick.id] && S8.segments[pick.id].view;
-    if (v8) {                                   // frame the whole view, so its far ends stay on screen
-      const poly = viewPolygon(v8), xs = poly.map(q => q[0]), ys = poly.map(q => q[1]);
-      if (!map.cw) map.measure();
-      const cw = map.cw, free = Math.max(200, cw - map.cover());          // the part of the map the side panel leaves open
-      const w = Math.max((Math.max(...xs) - Math.min(...xs)) * cw / free, (Math.max(...ys) - Math.min(...ys)) * cw / map.ch);
-      map.zoomTo([(Math.max(...xs) + Math.min(...xs)) / 2, (Math.max(...ys) + Math.min(...ys)) / 2], Math.max(380, w * 1.1));
+    const historicalView = pick.kind === "archive" && archiveRecords.get(pick.id)?.outline;
+    if (v8 || historicalView) {
+      const viewMap = historicalView ? pmap : map;
+      const poly = historicalView || viewPolygon(v8), xs = poly.map(q => q[0]), ys = poly.map(q => q[1]);
+      viewMap.measure();
+      const cw = viewMap.cw, free = Math.max(200, cw - viewMap.cover());
+      const w = Math.max((Math.max(...xs) - Math.min(...xs)) * cw / free, (Math.max(...ys) - Math.min(...ys)) * cw / viewMap.ch);
+      viewMap.zoomTo([(Math.max(...xs) + Math.min(...xs)) / 2, (Math.max(...ys) + Math.min(...ys)) / 2], Math.max(380, w * 1.1));
     } else {
       const xy = centreOf(pick);
       if (xy) shownMap().zoomTo(xy, pick.kind === "junction" ? 220 : 380);
@@ -1859,6 +1888,7 @@
     if (!b) return;
     if (b.dataset.tab) { setTab(b.dataset.tab); return; }
     if (b.dataset.era) { setEra(b.dataset.era); return; }
+    if (b.dataset.viewpoint) { select({kind: "archive", id: "views1912/" + b.dataset.viewpoint}); return; }
     if (b.dataset.overview) { const p = state.pick; state.tab = "all"; render(); select(p); return; }
     if (b.dataset.hseg) { select({ kind: "hseg", id: b.dataset.hseg }); return; }
     const group = b.closest(".lab-seg");
