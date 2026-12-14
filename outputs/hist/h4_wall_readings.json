@@ -1,0 +1,741 @@
+{
+  "ITM-PAI1918-S27-A0103": {
+    "note": "Shop frontage and rear line agree across the revision."
+  },
+  "ITM-PAI1918-S27-A0124": {
+    "note": "Narrow shop bays retain the same partitions and rear line."
+  },
+  "ITM-PAI1918-S27-A0130": {
+    "note": "Narrow shop bays retain the same partitions and rear line."
+  },
+  "ITM-PAI1918-S27-A0134": {
+    "note": "Narrow shop bays retain the same partitions and rear line."
+  },
+  "ITM-PAI1918-S27-A0148": {
+    "note": "The stepped rear wall and street frontage recur."
+  },
+  "ITM-PAI1918-S27-A0158": {
+    "note": "Shop frontage and flanking walls recur along Notre Dame West."
+  },
+  "ITM-PAI1918-S27-A0160": {
+    "note": "Shop frontage and flanking walls recur along Notre Dame West."
+  },
+  "ITM-PAI1918-S27-A0184": {
+    "note": "Shop frontage and flanking walls recur along Notre Dame West."
+  },
+  "ITM-PAI1918-S27-A0199": {
+    "note": "Shop frontage and flanking walls recur along Notre Dame West."
+  },
+  "ITM-PAI1918-S27-A0291": {
+    "note": "Two adjoining bays retain their shared wall and offset at the left corner."
+  },
+  "ITM-PAI1918-S27-A0110": {
+    "note": "The oblique rear line and long side walls remain aligned."
+  },
+  "ITM-PAI1918-S27-A0024": {
+    "note": "The L-shaped return and adjoining bays remain visible."
+  },
+  "ITM-PAI1918-S27-A0100": {
+    "note": "The narrow outer section retains its long edge and end walls. Its internal use changed."
+  },
+  "ITM-PAI1918-S27-A0338": {
+    "note": "Paired tenement bays retain the dividing wall and street line."
+  },
+  "ITM-PAI1918-S27-A0378": {
+    "note": "Paired tenement bays retain the dividing wall and street line."
+  },
+  "ITM-PAI1918-S27-A0438": {
+    "note": "The outer walls and courtyard recess recur."
+  },
+  "ITM-PAI1918-S27-A0439": {
+    "note": "The outer walls and courtyard recess recur."
+  },
+  "ITM-PAI1918-S27-A0436": {
+    "note": "The adjoining bays retain the stepped rear wall."
+  },
+  "ITM-PAI1918-S27-A0437": {
+    "note": "The adjoining bays retain the stepped rear wall."
+  },
+  "ITM-PAI1918-S27-A0368": {
+    "note": "The hall retains the street line and side walls."
+  },
+  "ITM-PAI1918-S27-A0344": {
+    "note": "The gymnasium retains its stepped side wall and rear projection."
+  },
+  "ITM-PAI1918-S27-A0264": {
+    "note": "The narrow yard structure retains all four edges."
+  },
+  "ITM-PAI1918-S28-A0153": {
+    "note": "The school wing retains its angled frontage and rear recess."
+  },
+  "ITM-PAI1918-S28-A0047": {
+    "note": "Side walls and the street line coincide in the two drawings."
+  },
+  "ITM-PAI1918-S28-A0066": {
+    "note": "Side walls and the street line coincide in the two drawings."
+  },
+  "ITM-PAI1918-S28-A0011": {
+    "note": "The pair of dwellings retains its shared division and outside edges."
+  },
+  "ITM-PAI1918-S28-A0042": {
+    "note": "Both end walls and the internal division recur."
+  },
+  "ITM-PAI1918-S28-A0094": {
+    "note": "The church tower, projecting bays and long side walls recur. The colour screen missed the blue fill."
+  },
+  "ITM-PAI1918-S28-A0074": {
+    "note": "The church retains its recessed front, paired projections and flanking walls."
+  },
+  "ITM-PAI1918-S28-A0105": {
+    "note": "Both drawings show an octagonal office, the attached scales and two small extensions. The colour trace covered only the east part. The outer walls were traced again.",
+    "ring_px": [
+      [
+        2089,
+        3632
+      ],
+      [
+        2094,
+        3586
+      ],
+      [
+        2130,
+        3564
+      ],
+      [
+        2220,
+        3575
+      ],
+      [
+        2301,
+        3525
+      ],
+      [
+        2391,
+        3532
+      ],
+      [
+        2462,
+        3609
+      ],
+      [
+        2454,
+        3698
+      ],
+      [
+        2366,
+        3752
+      ],
+      [
+        2363,
+        3786
+      ],
+      [
+        2274,
+        3775
+      ],
+      [
+        2277,
+        3739
+      ],
+      [
+        2211,
+        3671
+      ],
+      [
+        2209,
+        3709
+      ],
+      [
+        2142,
+        3701
+      ],
+      [
+        2145,
+        3662
+      ],
+      [
+        2114,
+        3659
+      ]
+    ],
+    "ring_1940_px": [
+      [
+        2354,
+        3791
+      ],
+      [
+        2357,
+        3747
+      ],
+      [
+        2397,
+        3723
+      ],
+      [
+        2486,
+        3731
+      ],
+      [
+        2572,
+        3680
+      ],
+      [
+        2656,
+        3686
+      ],
+      [
+        2721,
+        3754
+      ],
+      [
+        2715,
+        3849
+      ],
+      [
+        2637,
+        3901
+      ],
+      [
+        2633,
+        3937
+      ],
+      [
+        2542,
+        3928
+      ],
+      [
+        2545,
+        3890
+      ],
+      [
+        2477,
+        3826
+      ],
+      [
+        2474,
+        3865
+      ],
+      [
+        2407,
+        3858
+      ],
+      [
+        2411,
+        3819
+      ],
+      [
+        2381,
+        3816
+      ]
+    ]
+  },
+  "ITM-PAI1918-S28-A0086": {
+    "note": "The William corner and adjoining dwelling share an outer wall. The dashed division and chamfer recur.",
+    "also": "ITM-PAI1918-S28-A0081",
+    "ring_px": [
+      [
+        3379,
+        4593
+      ],
+      [
+        3408,
+        4573
+      ],
+      [
+        3646,
+        4608
+      ],
+      [
+        3646,
+        4782
+      ],
+      [
+        3379,
+        4734
+      ]
+    ]
+  },
+  "ITM-PAI1918-S28-A0090": {
+    "note": "Three Nazareth entrances share a rectangular outline with a dashed internal division in both drawings.",
+    "also": "ITM-PAI1918-S28-A0092",
+    "ring_px": [
+      [
+        3378,
+        4874
+      ],
+      [
+        3550,
+        4874
+      ],
+      [
+        3554,
+        5183
+      ],
+      [
+        3375,
+        5183
+      ]
+    ]
+  },
+  "ITM-PAI1918-S28-A0101": {
+    "note": "The rectangular dwelling retains its setback. The label interrupted the colour trace.",
+    "ring_px": [
+      [
+        3406,
+        5465
+      ],
+      [
+        3554,
+        5465
+      ],
+      [
+        3554,
+        5634
+      ],
+      [
+        3406,
+        5634
+      ]
+    ]
+  },
+  "ITM-PAI1918-S28-A0139": {
+    "note": "The chamfered Ottawa corner and both side walls recur."
+  },
+  "ITM-PAI1918-S30-A0002": {
+    "note": "The narrow bays retain the same shared walls and rear line."
+  },
+  "ITM-PAI1918-S30-A0003": {
+    "note": "The narrow bays retain the same shared walls and rear line."
+  },
+  "ITM-PAI1918-S30-A0004": {
+    "note": "The narrow bays retain the same shared walls and rear line."
+  },
+  "ITM-PAI1918-S30-A0087": {
+    "note": "The corner and neighbouring bays retain their dividing walls along Ottawa."
+  },
+  "ITM-PAI1918-S30-A0088": {
+    "note": "The corner and neighbouring bays retain their dividing walls along Ottawa."
+  },
+  "ITM-PAI1918-S30-A0089": {
+    "note": "The corner and neighbouring bays retain their dividing walls along Ottawa."
+  },
+  "ITM-PAI1918-S30-A0128": {
+    "note": "The office bay retains its walls. Its later vacancy label concerns 1940."
+  },
+  "ITM-PAI1918-S30-A0211": {
+    "note": "The office and shop share one outer rectangle with a dashed division. The colour screen separated the two parts.",
+    "also": "ITM-PAI1918-S30-A0213",
+    "ring_px": [
+      [
+        537,
+        4998
+      ],
+      [
+        630,
+        4999
+      ],
+      [
+        628,
+        5215
+      ],
+      [
+        536,
+        5215
+      ]
+    ]
+  },
+  "ITM-PAI1918-S30-A0212": {
+    "note": "The detached auto bay retains its four walls beside the office."
+  },
+  "ITM-PAI1918-S30-A0236": {
+    "note": "The small rear structure retains its rectangular outline."
+  },
+  "ITM-PAI1918-S30-A0253": {
+    "note": "The lot divisions and street wall recur with a small shift between scans."
+  },
+  "ITM-PAI1918-S30-A0254": {
+    "note": "The lot divisions and street wall recur with a small shift between scans."
+  },
+  "ITM-PAI1918-S30-A0255": {
+    "note": "The lot divisions and street wall recur with a small shift between scans."
+  },
+  "ITM-PAI1918-S30-A0256": {
+    "note": "The lot divisions and street wall recur with a small shift between scans."
+  },
+  "ITM-PAI1918-S30-A0257": {
+    "note": "The lot divisions and street wall recur with a small shift between scans."
+  },
+  "ITM-PAI1918-S30-A0352": {
+    "note": "The Ann Street office retains its narrow frontage and side walls."
+  },
+  "ITM-PAI1918-S27-A0443": {
+    "note": "The street wall, rear line and division between adjoining units recur despite the change in street numbers."
+  },
+  "ITM-PAI1918-S27-A0441": {
+    "note": "The street wall, rear line and division between adjoining units recur despite the change in street numbers."
+  },
+  "ITM-PAI1918-S27-A0289": {
+    "note": "The street wall, rear line and division between adjoining units recur despite the change in street numbers."
+  },
+  "ITM-PAI1918-S27-A0319": {
+    "note": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
+  },
+  "ITM-PAI1918-S27-A0434": {
+    "note": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
+  },
+  "ITM-PAI1918-S27-A0404": {
+    "note": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
+  },
+  "ITM-PAI1918-S27-A0137": {
+    "note": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
+  },
+  "ITM-PAI1918-S27-A0218": {
+    "note": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
+  },
+  "ITM-PAI1918-S27-A0242": {
+    "note": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
+  },
+  "ITM-PAI1918-S27-A0243": {
+    "note": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
+  },
+  "ITM-PAI1918-S27-A0351": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0357": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0358": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0367": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0370": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0366": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0397": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0391": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0376": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0304": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0285": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0315": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0283": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0269": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0294": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0312": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0336": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0305": {
+    "note": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
+  },
+  "ITM-PAI1918-S27-A0215": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0293": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0254": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0239": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0281": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0244": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0276": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0182": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0207": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0221": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0320": {
+    "note": "Both side walls terminate at the same frontage and rear boundary on the revision."
+  },
+  "ITM-PAI1918-S27-A0233": {
+    "note": "The long warehouse walls and both ends recur. The later label is not evidence of the 1927 occupant."
+  },
+  "ITM-PAI1918-S27-A0170": {
+    "note": "The long warehouse walls and both ends recur. The later label is not evidence of the 1927 occupant."
+  },
+  "ITM-PAI1918-S27-A0352": {
+    "note": "The long warehouse walls and both ends recur. The later label is not evidence of the 1927 occupant."
+  },
+  "ITM-PAI1918-S27-A0256": {
+    "note": "The long warehouse walls and both ends recur. The later label is not evidence of the 1927 occupant."
+  },
+  "ITM-PAI1918-S30-A0258": {
+    "note": "The frontage, side walls and back line recur. Internal divisions and labels may differ."
+  },
+  "ITM-PAI1918-S30-A0005": {
+    "note": "The frontage, side walls and back line recur. Internal divisions and labels may differ."
+  },
+  "ITM-PAI1918-S30-A0001": {
+    "note": "The frontage, side walls and back line recur. Internal divisions and labels may differ."
+  },
+  "ITM-PAI1918-S30-A0152": {
+    "note": "The street wall and rear line meet the same side walls on both plans. The outline follows the outer walls across door openings and internal divisions.",
+    "ring_px": [
+      [
+        1910,
+        2568
+      ],
+      [
+        2040,
+        2568
+      ],
+      [
+        2040,
+        2770
+      ],
+      [
+        1910,
+        2770
+      ]
+    ]
+  },
+  "ITM-PAI1918-S30-A0038": {
+    "note": "The frontage, side walls and back line recur. Internal divisions and labels may differ."
+  },
+  "ITM-PAI1918-S30-A0159": {
+    "note": "The street wall and rear line meet the same side walls on both plans. The outline follows the outer walls across door openings and internal divisions.",
+    "ring_px": [
+      [
+        1910,
+        2770
+      ],
+      [
+        2042,
+        2770
+      ],
+      [
+        2042,
+        2980
+      ],
+      [
+        1910,
+        2980
+      ]
+    ]
+  },
+  "ITM-PAI1918-S30-A0052": {
+    "note": "The frontage, side walls and back line recur. Internal divisions and labels may differ."
+  },
+  "ITM-PAI1918-S30-A0058": {
+    "note": "The frontage, side walls and back line recur. Internal divisions and labels may differ."
+  },
+  "ITM-PAI1918-S30-A0080": {
+    "note": "The same exterior bay is bounded by corresponding walls on both plans."
+  },
+  "ITM-PAI1918-S30-A0082": {
+    "note": "The same exterior bay is bounded by corresponding walls on both plans."
+  },
+  "ITM-PAI1918-S30-A0134": {
+    "note": "The same exterior bay is bounded by corresponding walls on both plans."
+  },
+  "ITM-PAI1918-S30-A0131": {
+    "note": "The same exterior bay is bounded by corresponding walls on both plans."
+  },
+  "ITM-PAI1918-S30-A0072": {
+    "note": "The same exterior bay is bounded by corresponding walls on both plans."
+  },
+  "ITM-PAI1918-S30-A0073": {
+    "note": "The same exterior bay is bounded by corresponding walls on both plans."
+  },
+  "ITM-PAI1918-S30-A0078": {
+    "note": "The same exterior bay is bounded by corresponding walls on both plans."
+  },
+  "ITM-PAI1918-S30-A0355": {
+    "note": "The same exterior bay is bounded by corresponding walls on both plans."
+  },
+  "ITM-PAI1918-S30-A0083": {
+    "note": "The gable recess and adjoining walls recur on the revision."
+  },
+  "ITM-PAI1918-S30-A0074": {
+    "note": "The gable recess and adjoining walls recur on the revision."
+  },
+  "ITM-PAI1918-S30-A0276": {
+    "note": "The stepped back wall and party walls recur in the same positions."
+  },
+  "ITM-PAI1918-S30-A0270": {
+    "note": "The stepped back wall and party walls recur in the same positions."
+  },
+  "ITM-PAI1918-S30-A0246": {
+    "note": "The oblique frontage and the opposing wall follow the same lines, with matching side boundaries."
+  },
+  "ITM-PAI1918-S30-A0409": {
+    "note": "The oblique frontage and the opposing wall follow the same lines, with matching side boundaries."
+  },
+  "ITM-PAI1918-S30-A0408": {
+    "note": "The oblique frontage and the opposing wall follow the same lines, with matching side boundaries."
+  },
+  "ITM-PAI1918-S30-A0050": {
+    "note": "The narrow yard structure retains both end lines and the same long sides."
+  },
+  "ITM-PAI1918-S30-A0059": {
+    "note": "The narrow yard structure retains both end lines and the same long sides."
+  },
+  "ITM-PAI1918-S30-A0266": {
+    "note": "The narrow yard structure retains both end lines and the same long sides."
+  },
+  "ITM-PAI1918-S30-A0145": {
+    "note": "The narrow yard structure retains both end lines and the same long sides."
+  },
+  "ITM-PAI1918-S30-A0210": {
+    "note": "The narrow yard structure retains both end lines and the same long sides."
+  },
+  "ITM-PAI1918-S30-A0151": {
+    "note": "The narrow yard structure retains both end lines and the same long sides."
+  },
+  "ITM-PAI1918-S30-A0161": {
+    "note": "The narrow yard structure retains both end lines and the same long sides."
+  },
+  "ITM-PAI1918-S30-A0039": {
+    "note": "The narrow yard structure retains both end lines and the same long sides."
+  },
+  "ITM-PAI1918-S30-A0011": {
+    "note": "The narrow yard structure retains both end lines and the same long sides."
+  },
+  "ITM-PAI1918-S30-A0057": {
+    "note": "The street wall and rear line meet the same side walls on both plans. The outline follows the outer walls across door openings and internal divisions.",
+    "ring_px": [
+      [
+        1505,
+        2364
+      ],
+      [
+        1684,
+        2364
+      ],
+      [
+        1684,
+        2505
+      ],
+      [
+        1505,
+        2505
+      ]
+    ]
+  },
+  "ITM-PAI1918-S28-A0114": {
+    "note": "The shop frontage and its two side boundaries recur. The revised plan changes the label."
+  },
+  "ITM-PAI1918-S30-A0024": {
+    "note": "The street wall and rear line meet the same side walls on both plans. The outline follows the outer walls across door openings and internal divisions.",
+    "ring_px": [
+      [
+        1478,
+        1394
+      ],
+      [
+        1685,
+        1394
+      ],
+      [
+        1685,
+        1659
+      ],
+      [
+        1478,
+        1659
+      ]
+    ]
+  },
+  "ITM-PAI1918-S30-A0040": {
+    "note": "The street wall and rear line meet the same side walls on both plans. The outline follows the outer walls across door openings and internal divisions.",
+    "ring_px": [
+      [
+        1485,
+        1940
+      ],
+      [
+        1684,
+        1940
+      ],
+      [
+        1684,
+        2215
+      ],
+      [
+        1485,
+        2215
+      ]
+    ]
+  },
+  "ITM-PAI1918-S30-A0055": {
+    "note": "The street wall and rear line meet the same side walls on both plans. The outline follows the outer walls across door openings and internal divisions.",
+    "ring_px": [
+      [
+        1505,
+        2215
+      ],
+      [
+        1684,
+        2215
+      ],
+      [
+        1684,
+        2364
+      ],
+      [
+        1505,
+        2364
+      ]
+    ]
+  },
+  "ITM-PAI1918-S30-A0063": {
+    "also": "ITM-PAI1918-S30-A0065",
+    "ring_px": [
+      [
+        537,
+        2505
+      ],
+      [
+        719,
+        2505
+      ],
+      [
+        719,
+        2641
+      ],
+      [
+        537,
+        2641
+      ]
+    ],
+    "note": "The office at 61 Murray retains the same four outer walls. The revision marks 191 on this frontage."
+  }
+}

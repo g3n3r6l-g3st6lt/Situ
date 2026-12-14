@@ -1,5 +1,5 @@
 {
- "made": "2026-12-09",
+ "made": "2026-12-13",
  "segmap": {
   "segments": 283,
   "km": 22.3,
@@ -174,14 +174,14 @@
    }
   },
   "1918": {
-   "outlines": 800,
-   "m2": 54104,
+   "outlines": 1210,
+   "m2": 88258,
    "construction": {
-    "brick": 353,
-    "frame": 400,
-    "stone or concrete": 47
+    "brick": 516,
+    "frame": 637,
+    "stone or concrete": 57
    },
-   "with_storeys": 33,
+   "with_storeys": 113,
    "nested": 9,
    "pilot": {
     "outlines": 192,
@@ -193,27 +193,38 @@
     }
    },
    "area": {
-    "outlines": 608,
-    "m2": 38038,
+    "outlines": 1018,
+    "m2": 72192,
     "by_plate": {
      "S27": 428,
-     "S28": 180
+     "S28": 180,
+     "S30": 410
     },
     "construction": {
-     "stone or concrete": 45,
-     "brick": 258,
-     "frame": 305
+     "stone or concrete": 55,
+     "brick": 421,
+     "frame": 542
     }
    }
   },
   "c1927": {
-   "outlines": 25,
-   "m2": 3385,
+   "outlines": 156,
+   "m2": 16944,
    "construction": {
-    "brick": 18,
-    "frame": 6,
-    "stone or concrete": 1
+    "brick": 117,
+    "frame": 35,
+    "stone or concrete": 4
    },
+   "pilot": {
+    "outlines": 25,
+    "m2": 3385,
+    "construction": {
+     "brick": 18,
+     "frame": 6,
+     "stone or concrete": 1
+    }
+   },
+   "block_count": 18,
    "top_1918": 183,
    "meet_d020": 62,
    "read_1949": 62,

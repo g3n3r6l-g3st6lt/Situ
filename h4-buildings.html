@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Mohamed Gharbia">
-<meta name="dcterms.date" content="2026-12-09">
+<meta name="dcterms.date" content="2026-12-13">
 
 <title>S4 Buildings · past – Situ</title>
 <style>
@@ -586,7 +586,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Last revised</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 9, 2026</p>
+      <p class="date">December 13, 2026</p>
     </div>
   </div>
   
@@ -603,24 +603,32 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="glance">
 <p><strong>Asks</strong> Which buildings stood in Griffintown, what they were built of, and how tall they were, read from the 1912 atlas and the 1918 insurance plan.</p>
-<p><strong>Found</strong> Across the study area, 2,233 outlines on the 1912 atlas. On the two sheets of the May 1918 plan that reach it here, 800. On three pilot blocks between Colborne and Dalhousie, William and Ottawa, 25 are carried to the represented period, c1927, after each was read against the 1949 plans.</p>
-<p><strong>Stands</strong> partial. Readings: assumption. The outlines are traced from the plans’ coloured fills by a script, and their construction is read from the fill colour before the legend has been read. Whether each outline is still drawn in 1949 is read on the 1949 plan, and waits for my review.</p>
-<p><strong>Leaves out</strong> 1918 beyond sheets 27 and 28: the only digitised copy of the 1918 plan has five sheets of this volume, so most of the area has no 1918 layer, and an empty map there means no source, never no building. Buildings left uncoloured on the plans, and those in the orange of fireproof construction. c1927 beyond the three pilot blocks, until a rule for it is decided. Storeys and uses for most 1918 outlines.</p>
+<p><strong>Found</strong> Across the study area, 2,233 outlines on the 1912 atlas. The May 1918 insurance plan gives 1,210 outlines on sheets 27, 28 and 30. On three pilot blocks, 25 are carried to the represented period, c1927, after comparison with the 1949 plans. On 15 other blocks, 131 more follow the walls drawn in both 1918 and the February 1940 revision. That gives 156 inferred outlines across 18 blocks.</p>
+<p><strong>Stands</strong> partial. The machine readings of the plans and directories remain assumptions pending review. The c1927 outlines are inferences from plans drawn before and after that year.</p>
+<p><strong>Leaves out</strong> The 1918 layer stops at the edges of the three sheets. Within them, the tracing misses uncoloured buildings and those marked in orange for fireproof construction. Most outlines still lack storey and use readings. A gap in the c1927 layer leaves the building’s presence that year open.</p>
 <p><strong>In the game</strong> Not yet.</p>
 <p><strong>Trace</strong> from the historical workspace by <a href="./provenance.html">tools/hist_import.py</a> · <a href="outputs/hist/h4_outlines_1912.geojson">1912 outlines</a> · <a href="outputs/hist/h4_outlines_1918.geojson">1918 outlines</a> · <a href="outputs/hist/h4_carried_c1927.geojson">carried to c1927</a> · <a href="./past-sources.html">sources</a></p>
 </div>
 <section id="what-h-s4-does" class="level2">
 <h2 class="anchored" data-anchor-id="what-h-s4-does">What H-S4 does</h2>
-<p>In the <a href="./lab.html#past-s4">historical Lab</a>, select May 1918 to inspect a building label or street address. Where a directory comparison exists, the record gives the 1927 entry and the rule used to match it.</p>
-<p>The 1912 layer records each traced outline and the construction suggested by its fill colour. It has no fields for storeys, use or occupant. The 1918 layer has those fields, but the readings cover only part of the pilot area. Of the 800 outlines, 608 lie beyond the pilot blocks. All 608 still lack storey, use and occupant readings.</p>
-<p>The 1912 atlas is traced across the whole study area, plate by plate (D042). The 1918 plan is traced on the two sheets that reach the area, 27 and 28, from Murray to Prince (D043). The three pilot blocks of the historical workspace, Colborne to Shannon, Shannon to Ann and Ann to Dalhousie between William and Ottawa, go further: there the 1918 storeys, uses and numbers are read, the two years are compared, and buildings are carried to c1927.</p>
+<p>In the <a href="./lab.html#past-s4">historical Lab</a>, select May 1918 and click an outline to see what the plan records. Select c1927 to compare the inferred walls with possible matches in Lovell’s street directory. The gold dots locate listings on the associated 1918 outlines. Several listings can share a street number.</p>
+<p>On block 201, the 1918 plan shows St.&nbsp;Mark’s Church and its Sunday school at the corner of William and Dalhousie. Lovell’s lists St.&nbsp;Mark’s United Presbyterian Church at 245 Dalhousie in 1927 (street directory, PDF p.&nbsp;131, VL27-DALH-034). The February 1940 revision of sheet 28 shows Canadian National offices and an express garage. The two plans leave the date of the change open.</p>
+<p>The machine comparison covers all 29 traces on block 201. Fourteen have 33 possible directory matches. The 11 perimeters redrawn from the 1918 plan help locate those addresses. The extent of the walls in 1927 remains unknown.</p>
+<p>The 1912 atlas covers the whole study area (D042). Its layer records the outlines and the construction suggested by their colour. On the May 1918 plan, sheets 27 and 28 run from Murray to Prince. Sheet 30 adds 410 machine-traced outlines on blocks 212 to 217, between Murray and Ann, south of Ottawa (D043). Across the three sheets, 1,018 outlines lie outside the pilot blocks.</p>
+<section id="reading-the-directory" class="level3">
+<h3 class="anchored" data-anchor-id="reading-the-directory">Reading the directory</h3>
+<p>On block 189 the shop fronts face Notre Dame West. On block 202 the tenements face Nazareth. The machine readings compare the civic numbers on the 1918 plan with the listings on the same side of each street between the same intersections (Lovell’s, 1927, PDF pp.&nbsp;116 and 108 respectively).</p>
+<p>On block 213, the station number links two different addresses. The 1918 plan places Police Station No.&nbsp;7 at 67 and 69 Young. Lovell’s lists Police Station No.&nbsp;7 at 217 Young in 1927 (street directory, PDF p.&nbsp;160).</p>
+<p>On block 214, Lovell’s lists Cunningham &amp; Wells at 23 Murray in 1912. The 1918 plan marks the office at 23 in the carters’ yard. In 1927 the directory lists Cunningham &amp; Wells Ltd at 121 Murray on the same stretch of street (1912, PDF p.&nbsp;47 and 1927, PDF p.&nbsp;107). The office locates the yard approximately. The 1927 entrance remains uncertain.</p>
+<p>Storeys are read so far for 113 outlines, 80 of them outside the pilot blocks. Across 15 of the 16 blocks outside the pilot, 91 outlines have 176 possible matches in the 1927 directory.</p>
+</section>
 </section>
 <section id="result" class="level2">
 <h2 class="anchored" data-anchor-id="result">Result</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="outputs/hist/h4_outlines_area.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="The whole study area (dashed). Left: the 1912 Goad atlas. Middle: the May 1918 insurance plan, sheets 27 and 28. Right: the outlines carried to c1927. Pink-red: brick (on the 1912 atlas, brick or stone); yellow: frame; blue-grey: stone or concrete."><img src="outputs/hist/h4_outlines_area.png" class="img-fluid figure-img" alt="The whole study area (dashed). Left: the 1912 Goad atlas. Middle: the May 1918 insurance plan, sheets 27 and 28. Right: the outlines carried to c1927. Pink-red: brick (on the 1912 atlas, brick or stone); yellow: frame; blue-grey: stone or concrete."></a></p>
-<figcaption>The whole study area (dashed). Left: the 1912 Goad atlas. Middle: the May 1918 insurance plan, sheets 27 and 28. Right: the outlines carried to c1927. Pink-red: brick (on the 1912 atlas, brick or stone); yellow: frame; blue-grey: stone or concrete.</figcaption>
+<p><a href="outputs/hist/h4_outlines_area.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="The dashed line marks the study area. From left to right, the 1912 Goad atlas, sheets 27, 28 and 30 of the May 1918 insurance plan, and the outlines carried to c1927. Pink-red indicates brick (brick or stone on the 1912 atlas), yellow indicates frame and blue-grey indicates stone or concrete."><img src="outputs/hist/h4_outlines_area.png" class="img-fluid figure-img" alt="The dashed line marks the study area. From left to right, the 1912 Goad atlas, sheets 27, 28 and 30 of the May 1918 insurance plan, and the outlines carried to c1927. Pink-red indicates brick (brick or stone on the 1912 atlas), yellow indicates frame and blue-grey indicates stone or concrete."></a></p>
+<figcaption>The dashed line marks the study area. From left to right, the 1912 Goad atlas, sheets 27, 28 and 30 of the May 1918 insurance plan, and the outlines carried to c1927. Pink-red indicates brick (brick or stone on the 1912 atlas), yellow indicates frame and blue-grey indicates stone or concrete.</figcaption>
 </figure>
 </div>
 <table class="caption-top table">
@@ -638,13 +646,18 @@ ul.task-list li input[type="checkbox"] {
 <td>270,655 m²</td>
 </tr>
 <tr class="even">
-<td>insurance plan, May 1918, sheets 27 and 28</td>
-<td>800</td>
-<td>54,104 m²</td>
+<td>insurance plan, May 1918, sheets 27, 28 and 30</td>
+<td>1,210</td>
+<td>88,258 m²</td>
+</tr>
+<tr class="odd">
+<td>c1927, inferred outlines</td>
+<td>156</td>
+<td>16,944 m²</td>
 </tr>
 </tbody>
 </table>
-<p>On 26 November 2026 a second AI model (Codex) looked at the source images again. It found four numbered diamond symbols among the traced 1918 shapes, now left out, and repaired 44 outlines (38 from 1912, six from 1918); the originals are kept in the <a href="outputs/hist/h4_geometry_corrections.json">correction ledger</a>. Of 288 outlines flagged as doubtful, 244 are still unresolved. So the counts above are traced shapes, and no count of buildings has been checked by a person.</p>
+<p>The table counts traced shapes. One building can give several shapes. On 26 November 2026 a machine review by Codex found four numbered diamond symbols among the 1918 traces, now excluded. It repaired 44 outlines, 38 from 1912 and six from 1918. The <a href="outputs/hist/h4_geometry_corrections.json">correction ledger</a> keeps the originals. Of 288 outlines flagged in that review, 244 remain unresolved. Sheet 30 was traced later.</p>
 <section id="the-three-pilot-blocks" class="level3">
 <h3 class="anchored" data-anchor-id="the-three-pilot-blocks">The three pilot blocks</h3>
 <div class="quarto-figure quarto-figure-center">
@@ -688,13 +701,16 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Outlines.</strong> A script follows the coloured fill of each building and cuts it along the plan’s ink lines (decision D017). It works at the scan’s resolution, about 5 cm per pixel. Buildings left uncoloured on the plan, such as open sheds and platforms, are not traced.</li>
 <li><strong>Across the area.</strong> The same script, with the same settings, runs over each 1912 plate and each registered 1918 sheet where it covers the study area. Where two plates overlap, each place is taken from the plate that holds it most deeply, to avoid tracing the same place from overlapping plates (D042, D043). Separate colour components within one plate can still produce duplicate or partial footprints; these need reconciliation. On the 1912 atlas: plate 23 gives 1,111 outlines, plate 22 399, plate 27 283, plate 24 201 and plate 26 128.</li>
 <li><strong>Construction.</strong> Read from the fill colour by the usual key of these plans: pink brick, yellow frame, blue stone or concrete (D016, D018). The legend sheets have not been read yet, so the key is provisional.</li>
-<li><strong>Place.</strong> Each outline sits where its plan’s registration puts it: to about 3.5 m on the 1912 plate, 2.5 to 2.6 m on the 1918 sheets. The 1949 sheet 51-70 is registered on ten junctions of William and Ottawa to about 2.0 m, and the two Colborne junctions, kept out of the fit as checks, land 3.9 and 4.5 m from today’s (D040). The east part of the Ann–Dalhousie block is on the next sheet, 52-70. That sheet is drawn stretched along William, so it is fitted together with 51-70, on four junctions and on the points where William and Ottawa cross the edge the two sheets share: to about 3.9 m, and the shared edge meets within 1.7 m (D041).</li>
-<li><strong>Carried to c1927.</strong> A 1918 outline is carried to the represented period only when two things hold (D039). First, the 1927 directory ties its occupant to the same firm, or it was drawn on both the 1912 and 1918 maps and one of its addresses is listed in 1927 (the earlier rule, D020). Second, it is still drawn on the city’s 1949 land-use plans, so 1918 and 1949 bracket the 1920s. 62 of the 183 main 1918 outlines pass the first test. Each of the 62 is laid on the 1949 sheets and read: 25 are still drawn there, 33 partly (a building covers the place, and its walls do not follow the 1918 outline), 2 not, and 2 cannot be told. The 25 are carried. Many of the outlines read partly stand inside one larger 1949 building, such as the Robertson works on Ann, which the 1949 plan draws as one outline where the 1918 plan draws several. Every value carried is inferred, and an outline that is not carried is unknown in c1927, never absent.</li>
+<li><strong>Place.</strong> The registration error is about 3.5 m on the 1912 atlas and 2.5 to 2.6 m on sheets 27 and 28 of the 1918 plan. On sheet 30, a machine reading matched 12 junctions to the 1912 street network. Leaving each junction out in turn gave a root mean square error of 3.09 m. South of Smith and west of Young, the fit extends beyond the junctions used to place the plan.</li>
+<li><strong>The 1949 plans.</strong> Sheet 51-70 is registered on ten junctions of William and Ottawa to about 2.0 m. The two Colborne junctions, kept out of the fit as checks, land 3.9 and 4.5 m from today’s (D040). The east part of the Ann–Dalhousie block is on sheet 52-70. That sheet is drawn stretched along William, so it is fitted together with 51-70 on four junctions and on the points where William and Ottawa cross the edge the two sheets share. The fit is about 3.9 m and the shared edge meets within 1.7 m (D041).</li>
+<li><strong>Carried to c1927.</strong> The pilot used two tests to carry a 1918 outline to the represented period (D039). First, the 1927 directory ties its occupant to the same firm, or it was drawn on both the 1912 and 1918 maps and one of its addresses is listed in 1927 (the earlier rule, D020). Second, it is still drawn on the city’s 1949 land-use plans, so 1918 and 1949 bracket the 1920s. 62 of the 183 main 1918 outlines pass the first test. Each of the 62 is laid on the 1949 sheets and read: 25 are still drawn there, 33 partly (a building covers the place, and its walls do not follow the 1918 outline), 2 not, and 2 cannot be told. The 25 are carried. Many of the outlines read partly stand inside one larger 1949 building, such as the Robertson works on Ann, which the 1949 plan draws as one outline where the 1918 plan draws several. Every value carried is inferred, and an outline that is not carried is unknown in c1927, never absent.</li>
 </ul>
 </section>
 <section id="how-sure" class="level2">
 <h2 class="anchored" data-anchor-id="how-sure">How sure</h2>
 <p>Across the area, 40 of the 1912 outlines drawn at random were checked on the plate by the AI model that ran the tracing: 31 follow one building, 4 join two neighbours where the line between them is faint, and 5 are partial or doubtful, traced around a number or along a ragged edge. So the outlines show where buildings stood more surely than how many there were. They stand as an assumption until I have reviewed a sample myself.</p>
+<p>Decision D045 compares all 1,210 outlines from 1918 with the February 1940 revision. The machine measured how much colour falls inside and beside each earlier outline. It assigned 440 to “yes”, 364 to “partly”, 342 to “no” and 64 to “can’t tell”. A second machine reading compares individual walls on the two plans. Where the walls agree, the earlier outline can be inferred for c1927. A rebuild on the same footprint is still possible.</p>
+<p>At Haymarket Square on block 198, the first trace captured only part of the blue fill of the offices and scales. The colour comparison returned “no”. On sheet 28 the 1918 plan and the February 1940 revision both show the octagonal office, the attached scales and two small extensions. A machine reading traced the outer walls again, giving 165.1 m² (HB27-S28-A0105). Lovell’s names the square on St.&nbsp;Paul West in 1927, leaving the occupants of the offices unknown (POUZ, PDF p.&nbsp;92).</p>
 <p>The 1949 readings were made by the same AI model and stand the same way, as assumptions until I review them (<a href="./about.html#status">what the words mean</a>). The 1949 plan carries later notes written over some buildings, such as “démolie”, so a reading can take a later state for the 1949 one. Large lettering across a wall leaves notched edges in a few outlines, visible in the middle map.</p>
 </section>
 <section id="compare" class="level2">

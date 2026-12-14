@@ -142,7 +142,7 @@
   ];
   const state = {
     era: "now",                      // "now", "1912" or "compare" (1912 above, today below, moving together)
-    hmeasure: "nach", hradius: "800", hbld: "1912", hstreets: "segments", hlabels: "none",
+    hmeasure: "nach", hradius: "800", hbld: "1912", hdirectory: "directory1927", hstreets: "segments", hlabels: "none",
     tab: "s1",
     s1try: "details", s1mode: "walk", reachStart: null, reachStep: 0, routeA: null, routeB: null, routeSlack: 2,
     s2net: "ped", s2measure: "NACH", s2radius: 2, s2view: "one",
@@ -247,9 +247,21 @@
     const id = b.footprint_id || b.building_id;
     hbRec[id] = Object.assign({ year: yr, id }, b);
     const e = pmap.path(hbLayer, "M" + b.ring.map(p => pmap.P(p).join(",")).join("L") + "Z", { class: "lab-hbld", "data-yr": yr });
-    e.addEventListener("pointermove", ev => pmap.tip(ev, `${esc(b.occupant || id)}<br><span>${yr === "c1927" ? "carried to c1927" : yr} · ${esc(b.construction || "construction unknown")}${b.storeys_raw || b.storeys ? " · " + esc(b.storeys_raw || b.storeys) + " storeys" : ""}</span>`));
+    e.addEventListener("pointermove", ev => pmap.tip(ev, `${esc(b.occupant || b.use_raw || id)}<br><span>${yr === "c1927" ? "carried to c1927" : yr} · ${esc(b.construction || "construction unknown")}${b.storeys_raw || b.storeys ? " · " + esc(b.storeys_raw || b.storeys) + " storeys" : ""}</span>`));
     e.addEventListener("pointerleave", () => pmap.untip());
     e.addEventListener("click", () => { if (!pmap.wasDrag()) select({ kind: "hbld", id }); });
+    if (yr === "c1927") {
+      e.setAttribute("role", "button");
+      e.setAttribute("aria-label", "Inferred outline " + id + " · " + b.block_id);
+      e.setAttribute("tabindex", "0");
+      e.addEventListener("keydown", ev => {
+        if (ev.key === "Enter" || ev.key === " ") {
+          ev.preventDefault();
+          ev.stopPropagation();
+          select({kind: "hbld", id});
+        }
+      });
+    }
     hbEl[id] = e;
   }));
   const hseg = {}, hnet = {}, h1El = {}, h2El = {};
@@ -275,7 +287,7 @@
   }
   const hcol = () => state.hmeasure + "_" + state.hradius;
   const archiveGroups = {}, archiveRecords = new Map();
-  const archiveLabels = {pilot_streets: "1890 streets", pilot_junctions: "1890 junctions", nodes1912: "1912 nodes",
+  const archiveLabels = {directory1927: "Lovell 1927", pilot_streets: "1890 streets", pilot_junctions: "1890 junctions", nodes1912: "1912 nodes",
     junctions1918: "1918 registration", junctions1949: "1949 registration", addresses1918: "Address readings", labels1918: "Building labels", views1912: "1912 plan visibility"};
   for (const [key, records] of Object.entries(H?.archive || {})) {
     const layer = archiveGroups[key] = pmap.layer(key);
@@ -285,10 +297,10 @@
       const attrs = {"data-archive": id, stroke: "#141414", fill: "#f3bd63"};
       const marker = record.pts.length === 1 ? pmap.dot(layer, record.pts[0], 4, attrs)
         : pmap.line(layer, record.pts, {...attrs, stroke: "#f3bd63", fill: "none", "stroke-width": 4});
-      if (key === "views1912") {
+      if (key === "views1912" || key === "directory1927") {
         marker.setAttribute("tabindex", "0");
         marker.setAttribute("role", "button");
-        marker.setAttribute("aria-label", `${record.fields.street || record.fields.segment}, viewpoint ${record.id}`);
+        marker.setAttribute("aria-label", key === "directory1927" ? "Lovell 1927 · " + record.fields.street + " · " + record.id : `${record.fields.street || record.fields.segment}, viewpoint ${record.id}`);
         marker.addEventListener("keydown", e => {
           if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); select({kind: "archive", id}); }
         });
@@ -302,6 +314,7 @@
     if (!H?.archive || !past()) return null;
     if (state.tab === "s1") return state.hstreets;
     if (state.tab === "s8") return "views1912";
+    if (state.tab === "s4" && state.hbld === "c1927") return state.hdirectory;
     if (state.tab === "s4" && state.hbld === "1918") return state.hlabels;
     return null;
   }
@@ -524,7 +537,7 @@
     if (past() && state.tab === "s4") {
       const M = H.meta.buildings[state.hbld];
       key.innerHTML = `<span><i class="kb hb-brick"></i>brick${state.hbld === "1912" ? " or stone" : ""}</span><span><i class="kb hb-frame"></i>frame</span>${state.hbld !== "1912" ? `<span><i class="kb hb-stone"></i>stone or concrete</span>` : ""}` +
-        `<span><i class="kb hb-nested"></i>inside a larger outline</span><span>${state.hbld === "c1927" ? (M.outlines ? M.outlines + " outlines carried, on " + (M.blocks_1949 || []).length + " of " + H.blocks.length + " blocks; the rest is unknown in c1927" : "none carried yet: waiting for the 1949 plans") : M.outlines.toLocaleString("en") + " outlines" + (state.hbld === "1918" ? ", sheets 27 and 28 only: beyond them no 1918 sheet survives in the digitised copy" : " across the study area")}</span>` + (state.era === "compare" ? `<span><i class="kb ov"></i>today's buildings (S4)</span>` : "");
+        `<span><i class="kb hb-nested"></i>inside a larger outline</span><span>${state.hbld === "c1927" ? (M.outlines ? M.outlines + " inferred outlines on " + M.block_count + " blocks" : "none carried yet: waiting for the 1949 plans") : M.outlines.toLocaleString("en") + " outlines" + (state.hbld === "1918" ? ", sheets 27, 28 and 30" : " across the study area")}</span>` + (state.era === "compare" ? `<span><i class="kb ov"></i>today's buildings (S4)</span>` : "");
       return;
     }
     if (past() && (state.tab === "s1" || state.tab === "all" || state.tab === "s2")) {
@@ -612,6 +625,9 @@
     pmap.clear("pmarks");
     if (!H || !past()) return;
     const g = pmap.layer("pmarks");
+    if (activeArchive() === "directory1927") {
+      archiveGroups.directory1927?.querySelectorAll("circle").forEach(c => c.setAttribute("r", pmap.px(4)));
+    }
     if (state.tab === "s8") {
       const view = state.pick?.kind === "archive" && archiveRecords.get(state.pick.id);
       if (view?.outline) {
@@ -1097,9 +1113,15 @@
     if (p.kind === "hbld") return back + hbldHTML(hbRec[p.id]) + PROVH;
     return "";
   }
-  const PROVH = `<p class="sx-prov">The past era repeats the historical workspace's files exactly (the Lab's tests check it). How the 1912 network was read: <a href="h1-streets.html">S1 · past</a>; its values: <a href="h2-scores.html">S2 · past</a>.</p>`;
+  const PROVH = `<p class="sx-prov">The historical layers include machine readings of the original plans and directories. How the 1912 network was read: <a href="h1-streets.html">S1 · past</a>; its values: <a href="h2-scores.html">S2 · past</a>.</p>`;
   const NAMEW = { documented: "documented: printed on the plate, or listed in a 1912 directory", inferred: "inferred: read as the same street, not printed on this stretch", unknown: "unknown: no name found" };
   function archiveHTML(record, key) {
+    if (key === "directory1927" || record.machineOutline) {
+      const outline = hbRec[record.id];
+      if (record.machineOutline) return hbldHTML(outline);
+      return `<h2 class="lab-pt">Lovell 1927 · ${esc(record.fields.street || record.id)}</h2>
+        <p>${esc(BLOCK(outline.block_id))} · approximate location on the 1918 plan · ${esc(record.id)}</p>` + directoryHTML(outline) + (outline.carry?.decision === "D045" ? `<p>Inferred outline ${esc(outline.carry.building)} · ${esc(outline.carry.basis)}</p>` : "");
+    }
     const fields = record.fields;
     const labels = {item_id:"Archive item", street:"Street", segment:"1912 segment", area_m2:"Visible area (m²)", longest_m:"Longest sight line (m)", compactness:"Compactness",
       numbers_raw:"Number on plan", label_1918:"Plan label", reading_status:"Reading",
@@ -1139,9 +1161,63 @@
       `<p class="sub">Normalised values, with no unit, from PlanX 4.19.0 on the 1912 network. A street's rank moves by ${list.map(n => n.es800 == null ? "none" : n.es800.toFixed(2)).join(", ")} at 800 m when the ring around the halo is removed${list.some(n => n.es800 > 0.2) ? ": more than 0.2, so this value leans on the edge" : ""}.</p>`;
   }
   const BLOCK = id => { if (!id) return "beyond the pilot blocks"; const b = H.blocks.find(x => x.id === id); return b ? b.name : id; };
+  function referencePlan(b) {
+    if (!b.wall_review) return "";
+    const groups = H.buildings["1918"].filter(item =>
+      item.wall_review?.reference_1918?.source_traces[0] === item.footprint_id
+    ).map(item => item.wall_review.reference_1918);
+    const paths = groups.map(group => {
+      const active = group.source_traces.includes(b.id);
+      return `<polygon points="${group.ring_px.map(p => p.join(",")).join(" ")}"
+        fill="${active ? "#dca032" : "currentColor"}" fill-opacity="${active ? 1 : .13}"
+        stroke="currentColor" stroke-width="8"/>`;
+    }).join("");
+    return `<h3 class="lab-s">Block 201 · May 1918</h3>
+      <svg role="img" aria-label="Selected 1918 perimeters between William and Ottawa" viewBox="1610 4090 1920 3210" style="width:100%;height:220px">
+        ${paths}
+        <g text-anchor="middle" fill="currentColor" font-size="128">
+          <text x="2560" y="4300">William</text><text x="2560" y="7210">Ottawa</text>
+          <text transform="translate(1870 5700) rotate(-90)">Dalhousie</text>
+          <text transform="translate(3340 5700) rotate(90)">Nazareth</text>
+        </g>
+      </svg>
+      <p class="sub">Machine reading of 1918 sheet 28 · ${groups.length} selected perimeters. ${b.wall_review.reference_1918 ? "Gold marks the group containing this trace." : "This trace falls outside the selected groups."}</p>
+      <p>1927 walls unknown. ${esc(b.wall_review.note)}</p><p class="sub">${esc(b.wall_review.item_id)}</p>`;
+  }
+  function directoryHTML(b) {
+    const r = b.plan_reading;
+    if (!r) return referencePlan(b);
+    let html = '<p class="sub">Machine reading of the May 1918 plan';
+    if (r.street) html += " · " + esc(r.street) + (r.numbers ? " " + esc(r.numbers) : "");
+    html += "</p>";
+    if (r.note) html += "<p>" + esc(r.note) + "</p>";
+    if (b.lovell1927?.length) {
+      html += '<h3 class="lab-s">Possible matches in Lovell’s 1927 directory</h3><ul>';
+      for (const entry of b.lovell1927) {
+        html += `<li>${esc(entry.number)} ${esc(entry.street)} · ${esc(entry.name || "No name printed")}
+          <br><span class="sub">${esc(entry.item_id)} · PDF p. ${esc(entry.pdf_page)}${entry.vl_id ? " · " + esc(entry.vl_id) : ""}</span></li>`;
+      }
+      html += '</ul><p class="sub">Machine transcriptions. A listing gives an address. The plans provide the wall evidence.</p>';
+    }
+    return html + referencePlan(b);
+  }
+  function historicalWallHTML(b) {
+    const sources = b.source_traces.map(id => hbRec[id]);
+    const title = b.block_id === "Block 198" ? "Haymarket Square · offices and scales" : BLOCK(b.block_id);
+    return `<h2 class="lab-pt">${esc(title)}</h2>
+      <p class="sub">${esc(b.id)} · ${b.area_m2} m² · c1927 inferred</p>
+      <h3 class="lab-s">May 1918 and February 1940 · D045</h3>
+      <p>${esc(b.basis)}</p>
+      <p class="sub">Machine reading of ${esc(b.source_traces.join(", "))} and ${esc(b.item_id)}. The date of any change between plans is unknown.</p>
+      ${sources.map(part => `<p>${esc(part.id)} · 1940 colour result “${esc(part.screen_1940.reading)}”${part.use_raw ? " · 1918 label " + esc(part.use_raw) : ""}</p>` + directoryHTML(part)).join("")}
+      ${b.block_id === "Block 198" ? "<p>Lovell’s 1927 directory names Haymarket Square on St Paul West (POUZ, PDF p. 92). The listing identifies the square only.</p>" : ""}
+      ${b.block_id === "Block 214" ? "<p>The southwest part of this block extends beyond the alignment controls.</p>" : ""}
+      <p><a href="h4-buildings.html">How the outlines were inferred</a></p>`;
+  }
   function hbldHTML(b) {
+    if (b.decision === "D045") return historicalWallHTML(b);
     const src = b.year === "1912" ? "the 1912 Goad atlas" : b.year === "1918" ? "the May 1918 insurance plan" : "the May 1918 plan, carried to c1927";
-    let h = `<h2 class="lab-pt">${esc(b.occupant || (b.year === "c1927" ? "A building carried to c1927" : "A building in " + b.year))}</h2>
+    let h = `<h2 class="lab-pt">${esc(b.occupant || b.use_raw || (b.year === "c1927" ? "A building carried to c1927" : "A building in " + b.year))}</h2>
       <p class="sub">${esc(b.id)} · ${Math.round(b.area_m2)} m² · ${esc(BLOCK(b.block_id))}</p>
       <h3 class="lab-s"><a href="h4-buildings.html" title="the S4 past page">S4 · past</a> · ${b.year === "c1927" ? "c1927" : b.year}</h3>
       <p>Outline traced from the coloured fills of ${src}${b.pos_error_m ? `, placed to about ${b.pos_error_m} m` : ""}: a reading, so an assumption.</p>
@@ -1150,7 +1226,24 @@
       (b.use_raw ? `<p>Use: <b>${esc(b.use_raw)}</b> <span class="sub">as printed</span></p>` : "") + (b.occupant ? `<p>Occupant: <b>${esc(b.occupant)}</b></p>` : "") +
       (b.address_readings?.length ? `<p>Address readings on this outline (May 1918): ${b.address_readings.map(a => esc(a.numbers_raw) + " " + esc(a.street) + " (" + esc(a.addr_id) + ")").join("; ")}</p>` : "") +
       (b.carry ? `<p>c1927: ${b.carry.building ? "carried as " + esc(b.carry.building) : "not carried"}. ${esc(b.carry.basis)} (${esc(b.carry.decision)}).</p>`
-        : `<p class="sub">No separate c1927 assessment for this outline.</p>`);
+        : `<p class="sub">Outside the set of main outlines assessed in the 1949 pilot comparison.</p>`);
+    if (b.year === "1918") {
+      h += directoryHTML(b);
+      if (b.scope === "area" && b.block_id) {
+        const group = H.buildings["1918"].filter(item => item.block_id === b.block_id);
+        const matched = group.filter(item => item.lovell1927?.length).length;
+        h += `<h3 class="lab-s">${esc(b.block_id)} · machine readings</h3>
+          <p>${group.length} traces · ${group.filter(item => item.storeys_raw).length} with storey readings.
+          ${matched ? matched + " with possible directory matches." : "Directory matches remain open."}</p>`;
+      }
+    }
+    if (b.block_id === "Block 214") h += '<p>The southwest corner extends beyond the alignment controls. Wall positions are approximate.</p>';
+    if (b.comparison_1912_1918) h += `<p>1912 and 1918 plan overlap (D019): ${esc(b.comparison_1912_1918)}.</p>`;
+    if (b.screen_1940) {
+      const s = b.screen_1940;
+      h += `<p>February 1940 machine comparison (D045): <b>${esc(s.reading)}</b>. Colour covers ${(100*s.cover).toFixed(1)}% of the 1918 outline. New colour covers ${(100*s.grow).toFixed(1)}% of the adjacent ground tested. ${b.carry?.decision === "D045" ? "The wall comparison is recorded above." : "Building continuity requires a boundary check on the plans."}</p>`;
+    }
+    if (b.screen_pending) h += '<p>The outline was repaired. Its February 1940 comparison awaits recalculation.</p>';
     if (b.year === "1912") h += `<p class="sub">Carried to c1927: ${esc(b.carried_to_c1927 || "no")}. The 1912 outlines are compared with 1918, not carried directly.</p>`;
     if (b.year === "c1927") h += `<p>Storeys: ${b.storeys ? `<b>${esc(b.storeys)}</b> <span class="sub">from 1918</span>` : `<span class="warn">unknown</span>`}</p>
       <p>Why it is carried: ${esc(b.basis)} <span class="sub">(${esc(b.strength)})</span></p>${b.addresses_1927 ? `<p class="sub">1927 directory: ${esc(b.addresses_1927)}</p>` : ""}
@@ -1411,11 +1504,12 @@
     if (t === "s4") {
       const B = M.buildings, b = B[state.hbld];
       h += seg2("hbld", [["1912", "1912 atlas"], ["1918", "May 1918 plan"], ["c1927", "carried to c1927"]]) +
-        (state.hbld === "c1927" ? `<p class="sub">${b.outlines} outlines, ${b.m2.toLocaleString("en")} m², on ${b.blocks_1949 ? `${b.blocks_1949.length} of the ${B.blocks.length} pilot blocks: ${b.blocks_1949.map(esc).join("; ")}` : `${B.blocks.length} pilot blocks`}. Beyond them, c1927 waits for a rule: empty there means not decided, never no building.</p>`
-          : `<p class="sub">${b.outlines.toLocaleString("en")} outlines, ${b.m2.toLocaleString("en")} m², ${state.hbld === "1912" ? "across the study area, plate by plate (D042)" : "on sheets 27 and 28, from Murray to Prince (D043). The digitised 1918 plan has no other sheet here: empty beyond them means no source, never no building"}. In the ${B.blocks.length} pilot blocks (${B.blocks.map(esc).join("; ")}) the two years are also compared${state.hbld === "1918" ? ", and storeys, uses and numbers read" : ""}.</p>`) +
+        (state.hbld === "c1927" ? seg2("hdirectory", [["directory1927", "With directory"], ["none", "Outlines only"]]) +
+          `<p class="sub">${b.outlines} inferred outlines on ${b.block_count} blocks · ${b.m2.toLocaleString("en")} m². ${state.hdirectory === "directory1927" ? "Gold points locate " + H.archive.directory1927.length + " possible matches to Lovell’s directory on the 1918 plan." : "Select an outline to read the wall evidence."}</p>`
+          : `<p class="sub">${b.outlines.toLocaleString("en")} outlines, ${b.m2.toLocaleString("en")} m², ${state.hbld === "1912" ? "across the study area, plate by plate (D042)" : "on sheets 27, 28 and 30 (D043). Sheet 30 covers blocks 212 to 217 south of Ottawa"}. In the ${B.blocks.length} pilot blocks (${B.blocks.map(esc).join("; ")}) the two years are also compared${state.hbld === "1918" ? ", and storeys, uses and numbers read" : ""}.</p>`) +
         (state.hbld === "1912" ? `<p class="sub">Construction from the fill colour: pink brick or stone, yellow frame. This atlas does not tell brick from stone.</p>`
-         : state.hbld === "1918" ? `<p class="sub">The insurance plan prints storeys and uses: read so far for ${B["1918"].with_storeys} outlines. ${B["1918"].nested} outlines sit inside a larger one (additions, yard sheds).</p>`
-         : `<p class="sub">A 1918 outline is carried to the represented period only when it passes the 1912 to 1927 test (D020) and is still drawn on the 1949 land-use plans, so 1918 and 1949 bracket the 1920s (D039). ${B.c1927.outlines ? `${B.c1927.meet_d020} of the ${B.c1927.top_1918} main 1918 outlines pass the first test. ${B.c1927.read_1949} of them are read on the 1949 sheets, on ${(B.c1927.blocks_1949 || []).length} blocks: ${B.c1927.carried} are still drawn and carried. ${B.c1927.wait_1949 ? `${B.c1927.wait_1949} on ${(B.c1927.blocks_wait_1949 || []).map(esc).join(" and ")} wait for a 1949 sheet not read yet. ` : ""}The 1949 readings wait for review. Every value carried is inferred; an outline not carried is unknown in c1927, never absent.` : `${B.c1927.meet_d020} of the ${B.c1927.top_1918} main 1918 outlines pass the first test; the 1949 plans are not read yet, so none is carried and c1927 buildings stay unknown.`}</p>`) +
+         : state.hbld === "1918" ? `<p class="sub">Storey readings are available for ${B["1918"].with_storeys} outlines. ${B["1918"].nested} outlines sit inside a larger one (additions, yard sheds).</p>`
+         : `<p class="sub">The pilot compares ${b.carried} outlines with the 1949 plans (D039). The other ${b.outlines - b.carried} follow walls drawn in 1918 and again in February 1940 (D045, machine readings). Blank areas remain unresolved.</p>`) +
         (state.era === "compare" ? `<p class="sub">Below: today's buildings (S4), in grey.</p>` : "");
     } else if (t === "s2") h += seg2("hmeasure", [["nach", "choice"], ["nain", "integration"]]) + seg2("hradius", [["400", "400 m"], ["800", "800 m"]]) +
       `<p class="sub">${M.reported.segments} segments inside the study area and its halo carry values (${M.reported.km} km). The ring beyond the halo is analysed so they have a city around them, and is not reported.${state.era === "compare" ? " To set like beside like, Compare colours only the streets inside the study area, in both eras, each ranked among its own; the rest is drawn faint as context. Each era was analysed with its own city around it, so a rank compares a street's place in its own network." : ""}</p>`;
@@ -1425,7 +1519,7 @@
       h = seg2("hstreets", [["segments","1912 streets"], ...keys.map(k => [k,archiveLabels[k]])]) + (state.hstreets === "segments" ? h :
         `<p>${H.archive[state.hstreets].length} records. Select a mark to inspect its source fields. The 1918 and 1949 junctions locate the plans on today's ground.</p>`);
     }
-    if (H.archive && t === "s4" && state.hbld === "1918") h += seg2("hlabels", [["none","Outlines only"],["addresses1918","Address readings"],["labels1918","Building labels"]]) + '<p class="sub">Points are machine readings of labels on the May 1918 plan.</p>';
+    if (H.archive && t === "s4" && state.hbld === "1918") h += seg2("hlabels", [["none","Outlines only"],["addresses1918","Address readings"],["labels1918","Building labels"]]) + '<p class="sub">Gold points locate machine readings. Outside the pilot, points sit inside the associated 1918 outline.</p>';
     return h + `<p class="sub">Represented period: ${esc(M.represented)}. Each layer retains the date of its source.</p>
       <p><a href="h1-streets.html">S1 · past</a> · <a href="h2-scores.html">S2 · past</a> · <a href="h4-buildings.html">S4 · past</a> · <a href="past-sources.html">past sources</a></p>`;
   }
@@ -1894,7 +1988,7 @@
     const group = b.closest(".lab-seg");
     if (group) {
       state[group.dataset.key] = b.dataset.v;
-      if (["hstreets","hlabels","hbld"].includes(group.dataset.key)) state.pick = null;
+      if (["hstreets","hlabels","hbld","hdirectory"].includes(group.dataset.key)) state.pick = null;
       if (group.dataset.key === "s2net" && state.s2radius > RADII[state.s2net].length - 1) state.s2radius = RADII[state.s2net].length - 1;
       if (group.dataset.key === "s1mode") state.reachStep = 0;
       if (group.dataset.key === "s8tool") stopWalk();

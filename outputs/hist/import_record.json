@@ -1,5 +1,5 @@
 {
- "made": "2026-12-09T17:36:59+00:00",
+ "made": "2026-12-14T03:09:40+00:00",
  "tool": "tools/hist_import.py",
  "read": [
   {
@@ -118,9 +118,104 @@
    "copied_to": "outputs/hist/plate_coverage.csv"
   },
   {
+   "path": "historical_situ/register/compare_1940.csv",
+   "sha256": "c0d40c3c149ac03b2e627518c0c49c9c4411a32df9ab4907cc1a00ba53c368ee",
+   "copied_to": "outputs/hist/h4_compare_1940.csv"
+  },
+  {
+   "path": "historical_situ/exports/csv/cmp_1912_1918.csv",
+   "sha256": "a7fcd8dfa97901db578b4c71cfb036fcacc1d89f3066a9473fdcc94d4cdb0c7f",
+   "copied_to": "outputs/hist/h4_compare_1912_1918.csv"
+  },
+  {
    "path": "historical_situ/exports/csv/georef_assessment.csv",
    "sha256": "cc5acef5c5c6a562a1f47fec97f70356139cd5493420c12cae0db1893feef32c",
    "copied_to": "outputs/hist/georef_assessment.csv"
+  },
+  {
+   "path": "historical_situ/register/lovell1927_verified.csv",
+   "sha256": "b9d2dd4459afd48a937e26aff6df1413ff23284f6786c3c96469e71d8463919d",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/register/traces_1918_area.csv",
+   "sha256": "26ee8d0306e978a5b709240171fa57a8a7fa95a0e5b2eea508b4aa3ab1fc9166",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_PAI_V1_1918/179181_27.jpg",
+   "sha256": "3ba0c7a4d424d6f1293587a4247d1dfdaa5afeb8e5f4d0eba3cf4735ee889f45",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_PAI_V1_1918/179181_28.jpg",
+   "sha256": "83c72406e410bcd5308e06fa7a979e840ee1292e8b56b254264762422051576a",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_PAI_V1_1918/179181_30.jpg",
+   "sha256": "e239dfcaac08b0e3fd6b7a6ff67c38d31c80aae47252843e3c5025b8fc08e545",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0030.tif",
+   "sha256": "28f03fabdc75dba75a50ef61f9851ea38089d6c94e999a855c2ea58268e2aa54",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_LOVELL1927/110643_1927-04-01.pdf",
+   "sha256": "5c3b61a38e7497006b493948645eab5d7d27e76b094f2bab6ccaf74b89adcc35",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_LOVELL1927/110643_1927-04-02.pdf",
+   "sha256": "f3b5f48b634d360f1aca34c8d59899b949272a0df8b4152341774af315cd7ebb",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_LOVELL1927/110643_1927-04-03.pdf",
+   "sha256": "20f4e0d7493f27efb1ee586330554337e5db5e72ab28dc2c40658184210ba7ec",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "outputs/hist/h4_machine_readings.json",
+   "sha256": "c47425ec20087b819b734f1c47ef5b74dca58966eec30ee7b8d5ea1a6fcc8b0f",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "outputs/hist/h4_wall_readings.json",
+   "sha256": "205300633088bac9bd9ee9bcf64547ed60330e95ceee18273e0aab83d98e06fa",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/exports/csv/georef_assessment.csv",
+   "sha256": "cc5acef5c5c6a562a1f47fec97f70356139cd5493420c12cae0db1893feef32c",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0027.tif",
+   "sha256": "f1d5171ea8f9813c80108b7a626a2a9246896fe9d6d1eec72905574d3049d2d8",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0028.tif",
+   "sha256": "16ae51f2035e62990d9ad94df3c7921c19e7a207f72fde55bcd5806a02627d61",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "outputs/hist/h4_sheet30_pixels.json",
+   "sha256": "7df4c618b63e047b0403045c01ed4f3e2e9634dc1ce850d31d6f3fbab9f4bcc6",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "outputs/hist/h4_sheet30_screen.csv",
+   "sha256": "d95ba3ace211aa2ef5891fd6ce1c582ec68f29682397d3926b007b965d7f1dd8",
+   "copied_to": "1918 enrichment"
+  },
+  {
+   "path": "tools/historical_blocks.py",
+   "sha256": "8c5140f8155b0f2f94153e8faf111849d0d108ca5aef01ab759f95b3307c5651",
+   "copied_to": "1918 enrichment"
   },
   {
    "path": "historical_situ/register/sources.csv",

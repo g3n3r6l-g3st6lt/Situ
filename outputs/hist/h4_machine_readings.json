@@ -1,0 +1,2174 @@
+{
+  "method": "Machine readings from May 1918 plan sheets 27, 28 and 30 and Lovell 1927 street directory. Review against original images.",
+  "rows": {
+    "ITM-PAI1918-S27-A0443": {
+      "storeys_raw": "2",
+      "use_raw": "S.",
+      "street": "Ottawa",
+      "numbers": "183",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0441": {
+      "storeys_raw": null,
+      "use_raw": "D.",
+      "street": "Ottawa",
+      "numbers": "181",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0437": {
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "179 179a 179b",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0436": {
+      "storeys_raw": null,
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "177 177a 177b",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0368": {
+      "storeys_raw": "3",
+      "use_raw": "St. Ann’s Young Men’s Hall",
+      "street": "Ottawa",
+      "numbers": "157",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0350": {
+      "storeys_raw": "2¾",
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "153 155",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0322": {
+      "storeys_raw": null,
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "145 147 149 151",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0105": {
+      "storeys_raw": null,
+      "use_raw": "Offices and scales",
+      "street": null,
+      "numbers": null,
+      "note": "Multiple sections. Offices marked 2½, scales marked 1."
+    },
+    "ITM-PAI1918-S28-A0119": {
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "street": "Nazareth",
+      "numbers": "178",
+      "note": "Check adjoining division"
+    },
+    "ITM-PAI1918-S28-A0121": {
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "street": "Nazareth",
+      "numbers": "176 174 172",
+      "note": "Address group"
+    },
+    "ITM-PAI1918-S28-A0130": {
+      "storeys_raw": "1",
+      "use_raw": null,
+      "street": null,
+      "numbers": null,
+      "note": "Annex"
+    },
+    "ITM-PAI1918-S28-A0138": {
+      "storeys_raw": "1",
+      "use_raw": "OH",
+      "street": null,
+      "numbers": null,
+      "note": "Two adjacent marks, check separation"
+    },
+    "ITM-PAI1918-S28-A0141": {
+      "storeys_raw": null,
+      "use_raw": "St. Mark’s Ch. (Presbyterian)",
+      "street": "William",
+      "numbers": "128",
+      "note": "Lovell leaves 128 William unnamed (PDF p. 152). The church appears at 245 Dalhousie on p. 131, beside the Sunday school on the plan."
+    },
+    "ITM-PAI1918-S28-A0142": {
+      "storeys_raw": "1",
+      "use_raw": null,
+      "street": null,
+      "numbers": null,
+      "note": "Detached yellow rectangle"
+    },
+    "ITM-PAI1918-S28-A0143": {
+      "storeys_raw": "2",
+      "use_raw": "Sunday School 1st / D. 2d",
+      "street": "Dalhousie",
+      "numbers": "245",
+      "note": "VL27-DALH-034 names the church at this address"
+    },
+    "ITM-PAI1918-S28-A0144": {
+      "storeys_raw": "2",
+      "use_raw": "OH",
+      "street": null,
+      "numbers": null,
+      "note": "Check shared enclosure with A0146"
+    },
+    "ITM-PAI1918-S28-A0145": {
+      "storeys_raw": "2",
+      "use_raw": null,
+      "street": null,
+      "numbers": null,
+      "note": "Fragment of crossed rectangle 19"
+    },
+    "ITM-PAI1918-S28-A0146": {
+      "storeys_raw": "2",
+      "use_raw": "OH",
+      "street": null,
+      "numbers": null,
+      "note": "Same enclosure as A0144"
+    },
+    "ITM-PAI1918-S28-A0147": {
+      "storeys_raw": "2",
+      "use_raw": "OH",
+      "street": null,
+      "numbers": null,
+      "note": "Rear of Dalhousie row"
+    },
+    "ITM-PAI1918-S28-A0152": {
+      "storeys_raw": "2",
+      "use_raw": "Storage",
+      "street": null,
+      "numbers": null,
+      "note": "Behind Dalhousie"
+    },
+    "ITM-PAI1918-S28-A0154": {
+      "storeys_raw": "1",
+      "use_raw": "Hay Shed",
+      "street": null,
+      "numbers": null,
+      "note": "Check border"
+    },
+    "ITM-PAI1918-S28-A0155": {
+      "storeys_raw": "2",
+      "use_raw": "Ten’s",
+      "street": "Dalhousie",
+      "numbers": "241",
+      "note": "VL27-DALH-033 lists Can Seamless Wire Co Ltd in 1927. Check A0156."
+    },
+    "ITM-PAI1918-S28-A0156": {
+      "storeys_raw": null,
+      "use_raw": null,
+      "street": null,
+      "numbers": null,
+      "note": "Interior colour within A0155"
+    },
+    "ITM-PAI1918-S28-A0159": {
+      "storeys_raw": "2",
+      "use_raw": "Ten’s",
+      "street": "Dalhousie",
+      "numbers": "235",
+      "note": "Check division with A0162"
+    },
+    "ITM-PAI1918-S28-A0162": {
+      "storeys_raw": null,
+      "use_raw": "Ten’s",
+      "street": "Dalhousie",
+      "numbers": "233 231",
+      "note": "Shared row with A0159"
+    },
+    "ITM-PAI1918-S28-A0163": {
+      "storeys_raw": "1",
+      "use_raw": "OH",
+      "street": null,
+      "numbers": null,
+      "note": "Long narrow yellow strip"
+    },
+    "ITM-PAI1918-S28-A0164": {
+      "storeys_raw": "2½",
+      "use_raw": "D.",
+      "street": "Dalhousie",
+      "numbers": "227",
+      "note": "Mark applies to row, check A0169"
+    },
+    "ITM-PAI1918-S28-A0167": {
+      "storeys_raw": "2",
+      "use_raw": "Old & Dil.",
+      "street": null,
+      "numbers": null,
+      "note": "Condition label. Interior traced again as A0170"
+    },
+    "ITM-PAI1918-S28-A0169": {
+      "storeys_raw": null,
+      "use_raw": "D.",
+      "street": "Dalhousie",
+      "numbers": "225 223",
+      "note": "Shared row with A0164"
+    },
+    "ITM-PAI1918-S28-A0170": {
+      "storeys_raw": null,
+      "use_raw": null,
+      "street": null,
+      "numbers": null,
+      "note": "Interior colour within A0167"
+    },
+    "ITM-PAI1918-S28-A0173": {
+      "storeys_raw": "2",
+      "use_raw": "Ten’s",
+      "street": "Dalhousie",
+      "numbers": "221 219 217",
+      "note": "Check full number group"
+    },
+    "ITM-PAI1918-S28-A0175": {
+      "storeys_raw": null,
+      "use_raw": null,
+      "street": null,
+      "numbers": null,
+      "note": "Small fragment beside storey mark, check A0179"
+    },
+    "ITM-PAI1918-S28-A0179": {
+      "storeys_raw": "2",
+      "use_raw": "Ten’s",
+      "street": "Dalhousie",
+      "numbers": "215 213 211 209 207",
+      "note": "Check number group"
+    },
+    "ITM-PAI1918-S28-A0181": {
+      "storeys_raw": "2",
+      "use_raw": "D.",
+      "street": "Ottawa",
+      "numbers": "81 79 77 75",
+      "note": "Multiple divisions"
+    },
+    "ITM-PAI1918-S28-A0182": {
+      "storeys_raw": "1½",
+      "use_raw": null,
+      "street": "Dalhousie",
+      "numbers": "205 203",
+      "note": "Abbreviation unclear"
+    },
+    "ITM-PAI1918-S28-A0184": {
+      "storeys_raw": null,
+      "use_raw": null,
+      "street": "Dalhousie",
+      "numbers": "193",
+      "note": "Check adjacent small yellow shape"
+    },
+    "ITM-PAI1918-S28-A0185": {
+      "storeys_raw": "2",
+      "use_raw": "Gro. / D.",
+      "street": "Ottawa",
+      "numbers": "87 85 83",
+      "note": "Corner group"
+    },
+    "ITM-PAI1918-S30-A0001": {
+      "storeys_raw": null,
+      "use_raw": "S.",
+      "street": "Ottawa",
+      "numbers": "186 188",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0002": {
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "182 184",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0003": {
+      "storeys_raw": null,
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "178 180",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0004": {
+      "storeys_raw": null,
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "174 176",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0005": {
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s / S.",
+      "street": "Ottawa",
+      "numbers": "166 168 170 172",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0007": {
+      "storeys_raw": null,
+      "use_raw": "Feed mill and grain warehouse",
+      "street": "Ottawa",
+      "numbers": "164b",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0024": {
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "street": "Young",
+      "numbers": "92 98 100",
+      "note": "Young was renumbered. The numbers beside these walls on the February 1940 plan suggest a match to the 1927 listings for the premises.",
+      "directory_numbers": [
+        "230",
+        "234",
+        "238",
+        "240"
+      ]
+    },
+    "ITM-PAI1918-S30-A0033": {
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "street": "Young",
+      "numbers": "72 74 76 78 80",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0040": {
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "street": "Young",
+      "numbers": "68 68½ 68B 68C 70 70B",
+      "note": "Young was renumbered. The numbers beside these walls on the February 1940 plan suggest a match to the 1927 listings for the premises.",
+      "directory_numbers": [
+        "212",
+        "214",
+        "218",
+        "220"
+      ]
+    },
+    "ITM-PAI1918-S30-A0055": {
+      "storeys_raw": "2",
+      "use_raw": "Garage 1st / D. 2d",
+      "street": "Young",
+      "numbers": "66",
+      "note": "Young was renumbered. The numbers beside these walls on the February 1940 plan suggest a match to the 1927 listings for the premises.",
+      "directory_numbers": [
+        "210"
+      ]
+    },
+    "ITM-PAI1918-S30-A0057": {
+      "storeys_raw": "2",
+      "use_raw": "Off.",
+      "street": "Young",
+      "numbers": "64",
+      "note": "Young was renumbered. The numbers beside these walls on the February 1940 plan suggest a match to the 1927 listings for the premises.",
+      "directory_numbers": [
+        "204"
+      ]
+    },
+    "ITM-PAI1918-S30-A0064": {
+      "storeys_raw": "2",
+      "use_raw": "Grain storage",
+      "street": "Young",
+      "numbers": "54 60",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0067": {
+      "storeys_raw": null,
+      "use_raw": "Ice house",
+      "street": "Young",
+      "numbers": "50 50a",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0087": {
+      "storeys_raw": "3",
+      "use_raw": "S.",
+      "street": "Ottawa",
+      "numbers": "164a 166",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0088": {
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "162a 164",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0089": {
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "160 160a 162",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0090": {
+      "storeys_raw": null,
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "158 158a 158b",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0091": {
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "150 152 154 156",
+      "note": "Printed range 156 to 150"
+    },
+    "ITM-PAI1918-S30-A0092": {
+      "storeys_raw": "2½",
+      "use_raw": "S.",
+      "street": "Ottawa",
+      "numbers": "146 148",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0102": {
+      "storeys_raw": "1=2",
+      "use_raw": "Bottle storehouse",
+      "street": "Young",
+      "numbers": "83",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0128": {
+      "storeys_raw": "2½",
+      "use_raw": "Police Station No. 7",
+      "street": "Young",
+      "numbers": "67 69",
+      "note": "The station number matches Lovell at 217 Young. The street number changed."
+    },
+    "ITM-PAI1918-S30-A0152": {
+      "storeys_raw": "2",
+      "use_raw": "D.",
+      "street": "Young",
+      "numbers": "59 61",
+      "note": "Young was renumbered. The numbers beside these walls on the February 1940 plan suggest a match to the 1927 listings for the premises.",
+      "directory_numbers": [
+        "195",
+        "197"
+      ]
+    },
+    "ITM-PAI1918-S30-A0159": {
+      "storeys_raw": "2",
+      "use_raw": "D.",
+      "street": "Young",
+      "numbers": "55 57 57a",
+      "note": "Young was renumbered. The numbers beside these walls on the February 1940 plan suggest a match to the 1927 listings for the premises.",
+      "directory_numbers": [
+        "193"
+      ]
+    },
+    "ITM-PAI1918-S30-A0224": {
+      "storeys_raw": null,
+      "use_raw": "Lubricating oils / waste paper warehouse",
+      "street": "Murray",
+      "numbers": "3–9",
+      "note": "The 1940 revision names Watson & Jack on the Murray wing. The directory link applies to that wing only.",
+      "directory_numbers": [
+        "103–109"
+      ]
+    },
+    "ITM-PAI1918-S30-A0243": {
+      "storeys_raw": null,
+      "use_raw": "Old rubber warehouse",
+      "street": null,
+      "numbers": null,
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0246": {
+      "storeys_raw": "4",
+      "use_raw": "Metal & wool waste",
+      "street": "Wellington",
+      "numbers": "223 225",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0247": {
+      "storeys_raw": "4",
+      "use_raw": "Skins & hides / Machinery supplies",
+      "street": "Wellington",
+      "numbers": "227 229",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0253": {
+      "storeys_raw": "3",
+      "use_raw": "S.",
+      "street": "Ottawa",
+      "numbers": "118 120",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0254": {
+      "storeys_raw": "3",
+      "use_raw": "Tenements",
+      "street": "Ottawa",
+      "numbers": "122 124",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0255": {
+      "storeys_raw": "3",
+      "use_raw": "Tenements",
+      "street": "Ottawa",
+      "numbers": "126 128",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0256": {
+      "storeys_raw": "3",
+      "use_raw": "Tenements",
+      "street": "Ottawa",
+      "numbers": "130 132",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0257": {
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "134 134a",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0258": {
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "street": "Ottawa",
+      "numbers": "138 138a 140",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0260": {
+      "storeys_raw": "2½",
+      "use_raw": "S. / D.",
+      "street": "Ottawa",
+      "numbers": "142 144",
+      "note": "Check nested colours"
+    },
+    "ITM-PAI1918-S30-A0309": {
+      "storeys_raw": null,
+      "use_raw": "Storage of steel and iron",
+      "street": null,
+      "numbers": null,
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0325": {
+      "storeys_raw": null,
+      "use_raw": "Bridge shop",
+      "street": null,
+      "numbers": null,
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0334": {
+      "storeys_raw": null,
+      "use_raw": "Gas holder No. 4",
+      "street": null,
+      "numbers": null,
+      "note": "Industrial structure"
+    },
+    "ITM-PAI1918-S30-A0352": {
+      "storeys_raw": "2½",
+      "use_raw": "Office 1st / Pattern storage over",
+      "street": "Ann",
+      "numbers": "114 116",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0355": {
+      "storeys_raw": null,
+      "use_raw": "Moulding shop",
+      "street": null,
+      "numbers": null,
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0073": {
+      "storeys_raw": null,
+      "use_raw": "Malt house",
+      "street": "Colborne",
+      "numbers": "196",
+      "note": "The listing identifies the brewery at this frontage. The malt house is one part of the works."
+    },
+    "ITM-PAI1918-S27-A0141": {
+      "storeys_raw": null,
+      "use_raw": "Pork packing and sausage making",
+      "street": null,
+      "numbers": null,
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0152": {
+      "storeys_raw": null,
+      "use_raw": "Feed chopping and hay storage",
+      "street": null,
+      "numbers": null,
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0074": {
+      "storeys_raw": null,
+      "use_raw": "Ste. Hélène Ch. (Roman Catholic)",
+      "street": "St. Maurice",
+      "numbers": "190",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0094": {
+      "storeys_raw": null,
+      "use_raw": "St. Edward’s Ch. (Anglican)",
+      "street": "Inspector",
+      "numbers": null,
+      "note": "Also listed on St Paul West beside Inspector in Lovell, 1927, POUZ, PDF p. 92. No civic number printed."
+    },
+    "ITM-PAI1918-S28-A0139": {
+      "storeys_raw": "3",
+      "use_raw": "Gro.",
+      "street": "Ottawa",
+      "numbers": "71 73",
+      "note": "Lovell lists 71 and 73 Ottawa beside the Nazareth intersection, PDF p. 127. The side of the intersection is uncertain."
+    },
+    "ITM-PAI1918-S28-A0037": {
+      "storeys_raw": "3",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "438 440 442",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0020": {
+      "storeys_raw": "3",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "436",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0015": {
+      "storeys_raw": "3",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "428 430",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0009": {
+      "storeys_raw": "3",
+      "use_raw": "Hay & feed / Dwgs over",
+      "street": "Notre Dame West",
+      "numbers": "422 424 426",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0114": {
+      "storeys_raw": "2½",
+      "use_raw": "S.",
+      "street": "Chaboillez Square",
+      "numbers": "10 10a 12 14 16",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0098": {
+      "storeys_raw": null,
+      "use_raw": "Sal. & Rest.",
+      "street": "Chaboillez Square",
+      "numbers": "2",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0104": {
+      "storeys_raw": "1",
+      "use_raw": "S.",
+      "street": "Chaboillez Square",
+      "numbers": "4",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0108": {
+      "storeys_raw": "2½",
+      "use_raw": "S.",
+      "street": "Chaboillez Square",
+      "numbers": "6 8",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0089": {
+      "storeys_raw": null,
+      "use_raw": "Sal.",
+      "street": "Notre Dame West",
+      "numbers": "490",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0103": {
+      "storeys_raw": null,
+      "use_raw": "S. / Ten’s over",
+      "street": "Notre Dame West",
+      "numbers": "496 498",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0109": {
+      "storeys_raw": null,
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "502",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0113": {
+      "storeys_raw": null,
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "506",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0115": {
+      "storeys_raw": "1½",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "508",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0124": {
+      "storeys_raw": null,
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "510",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0130": {
+      "storeys_raw": null,
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "514",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0134": {
+      "storeys_raw": "2½",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "516",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0142": {
+      "storeys_raw": null,
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "518",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0148": {
+      "storeys_raw": "3",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "522",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0149": {
+      "storeys_raw": "3",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "524 526",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0158": {
+      "storeys_raw": "2",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "528 530",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0160": {
+      "storeys_raw": null,
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "532 534",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0184": {
+      "storeys_raw": "3",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "536 538 540",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0199": {
+      "storeys_raw": "2",
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "542 544",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0212": {
+      "storeys_raw": null,
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "548",
+      "note": null
+    },
+    "ITM-PAI1918-S27-A0227": {
+      "storeys_raw": null,
+      "use_raw": "S.",
+      "street": "Notre Dame West",
+      "numbers": "550 552",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0081": {
+      "storeys_raw": null,
+      "use_raw": "D.",
+      "street": "William",
+      "numbers": "112",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0086": {
+      "storeys_raw": "2½",
+      "use_raw": "Gro.",
+      "street": "Nazareth",
+      "numbers": "201",
+      "note": "Also listed at 114 William on the same corner, Lovell 1927, POUZ, PDF p. 152."
+    },
+    "ITM-PAI1918-S28-A0090": {
+      "storeys_raw": "2",
+      "use_raw": "Ten’s",
+      "street": "Nazareth",
+      "numbers": "199 197",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0092": {
+      "storeys_raw": null,
+      "use_raw": "Ten’s",
+      "street": "Nazareth",
+      "numbers": "195",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0101": {
+      "storeys_raw": "1½",
+      "use_raw": "D.",
+      "street": "Nazareth",
+      "numbers": "185",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0102": {
+      "storeys_raw": "2",
+      "use_raw": "S.",
+      "street": "Nazareth",
+      "numbers": "179",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0106": {
+      "storeys_raw": "2½",
+      "use_raw": "D.",
+      "street": "Nazareth",
+      "numbers": "177 177a",
+      "note": null
+    },
+    "ITM-PAI1918-S28-A0112": {
+      "storeys_raw": null,
+      "use_raw": "D.",
+      "street": "Nazareth",
+      "numbers": "173 173a",
+      "note": null
+    },
+    "ITM-PAI1918-S30-A0211": {
+      "storeys_raw": "1",
+      "use_raw": "Off.",
+      "street": "Murray",
+      "numbers": "23",
+      "note": "Cunningham & Wells appears at 23 Murray in Lovell 1912, LEDZ, PDF p. 47. The 1940 revision marks 121 at the office. The 1927 listing refers to the premises.",
+      "directory_numbers": [
+        "121"
+      ]
+    },
+    "ITM-PAI1918-S30-A0209": {
+      "storeys_raw": "2½ & Bt.",
+      "use_raw": null,
+      "street": "Murray",
+      "numbers": "25",
+      "note": "Lovell 1912, LEDZ, PDF p. 47 lists Cunningham John at 25 next to Cunningham & Wells. The order recurs in 1927. Identity uncertain.",
+      "directory_numbers": [
+        "131"
+      ]
+    },
+    "ITM-PAI1918-S30-A0212": {
+      "storeys_raw": "1",
+      "use_raw": "Auto.",
+      "street": "Murray",
+      "numbers": "23a",
+      "note": "The 1940 revision marks 121A.",
+      "directory_numbers": []
+    },
+    "ITM-PAI1918-S30-A0213": {
+      "storeys_raw": null,
+      "use_raw": "Shop",
+      "street": "Murray",
+      "numbers": null,
+      "note": "Shares the outer walls of the office at 23 Murray.",
+      "directory_numbers": []
+    },
+    "ITM-PAI1918-S30-A0063": {
+      "storeys_raw": "2",
+      "use_raw": "Off. 1st",
+      "street": "Murray",
+      "numbers": "61",
+      "directory_numbers": [
+        "191"
+      ],
+      "note": "The 1940 plan gives later numbers for this frontage. The 1927 listings may refer to the same premises."
+    },
+    "ITM-PAI1918-S30-A0058": {
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "street": "Murray",
+      "numbers": "65 67",
+      "directory_numbers": [
+        "193",
+        "195"
+      ],
+      "note": "The 1940 plan gives later numbers for this frontage. The 1927 listings may refer to the same premises."
+    },
+    "ITM-PAI1918-S30-A0052": {
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "street": "Murray",
+      "numbers": "69 to 75",
+      "directory_numbers": [
+        "197",
+        "199",
+        "203"
+      ],
+      "note": "The 1940 plan gives later numbers for this frontage. The 1927 listings may refer to the same premises. Several entries follow 203. Their precise locations remain unknown."
+    },
+    "ITM-PAI1918-S30-A0038": {
+      "storeys_raw": "2½",
+      "use_raw": "D.",
+      "street": "Murray",
+      "numbers": "77 77a 79 81",
+      "directory_numbers": [
+        "205",
+        "207",
+        "209",
+        "211"
+      ],
+      "note": "The 1940 plan gives later numbers for this frontage. The 1927 listings may refer to the same premises."
+    }
+  },
+  "listings": [
+    {
+      "street": "Ottawa",
+      "number": "75",
+      "name": "Bray William",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "77",
+      "name": "Emard Fernand",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "79",
+      "name": "Carney Wm",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "81",
+      "name": "Carney James",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "83",
+      "name": "Donnelly E J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "87",
+      "name": "Collins Philip",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "145",
+      "name": "Scott Samuel",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "146",
+      "name": "Kaufman M",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "149",
+      "name": "Provost Louis",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "150",
+      "name": "Nolan Lawrence",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "151",
+      "name": "MacDevitt Hugh",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "152",
+      "name": "Elvert Mrs K wid T",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "153",
+      "name": "Prevost Ovila",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "154",
+      "name": "McGowan Geo",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "155",
+      "name": "Hutchison Geo",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "155",
+      "name": "Fee Thomas",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "156",
+      "name": "Simmons Wm",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "157",
+      "name": "St Ann’s Y M Society",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "157",
+      "name": "Shanahan Pat",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "158",
+      "name": "O’Brien P J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "158a",
+      "name": "Sherry J L",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "158b",
+      "name": "Finnell Jos",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "160",
+      "name": "Wilkinson P",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "160a",
+      "name": "Finnigan Jas",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "162",
+      "name": "Simpson Mrs L wid James",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "162a",
+      "name": "Mullins Thos",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "164",
+      "name": "McAran Patrick [surname uncertain]",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "164a",
+      "name": "Mott Frank",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "166",
+      "name": "Hurtubise Wm",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "168",
+      "name": "Moore Mrs M wid T",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "172",
+      "name": "Coursol Raoul",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "172",
+      "name": "Desparois N",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "174",
+      "name": "Hargrave Mrs M wid John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "176",
+      "name": "Phelan Mrs M wid Jos",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "177",
+      "name": "Evans J R",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "177a",
+      "name": "Donoghue Mrs C wid W",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "177b",
+      "name": "Simpson B",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "178",
+      "name": "Campbell Jas",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "179",
+      "name": "McShane John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "179a",
+      "name": "Rowan John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "179b",
+      "name": "Duel Peter",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "180",
+      "name": "Donohue Michael",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "181",
+      "name": "McEntee Thos",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "181",
+      "name": "Noonan Michael",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "182",
+      "name": "Ryan Mrs C wid Ed",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "183",
+      "name": "O’Connell Thomas",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Ottawa",
+      "number": "184",
+      "name": "Mullin Michael",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+    },
+    {
+      "street": "Nazareth",
+      "number": "174",
+      "name": "Brennan Jas",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "street": "Nazareth",
+      "number": "176",
+      "name": "Mitchell John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "street": "Nazareth",
+      "number": "178",
+      "name": "Connolly John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "street": "Young",
+      "number": "217",
+      "name": "Police Station No 7",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Ann",
+      "number": "116",
+      "name": "Mt Royal Fdy Co Ltd",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12"
+    },
+    {
+      "street": "Wellington",
+      "number": "223",
+      "name": "Factory Waste & Metal Co",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "146"
+    },
+    {
+      "street": "Wellington",
+      "number": "223",
+      "name": "Dominion Machinery & Supply Co",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "146"
+    },
+    {
+      "street": "Wellington",
+      "number": "229",
+      "name": "Thompson & Jackson",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "146"
+    },
+    {
+      "street": "Colborne",
+      "number": "196",
+      "name": "National Breweries Ltd",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117"
+    },
+    {
+      "street": "St. Maurice",
+      "number": "190",
+      "name": "Eglise Ste Helene",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "89"
+    },
+    {
+      "street": "Inspector",
+      "number": "",
+      "name": "St Edward’s Church",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "40"
+    },
+    {
+      "street": "Chaboillez Square",
+      "number": "10",
+      "name": "Bowen Reg’d",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "91"
+    },
+    {
+      "street": "Chaboillez Square",
+      "number": "14",
+      "name": "Pesner’s Limited",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "91"
+    },
+    {
+      "street": "Notre Dame West",
+      "number": "422",
+      "name": "Ruthman A J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "street": "Notre Dame West",
+      "number": "424",
+      "name": "Rosenbloom J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "street": "Notre Dame West",
+      "number": "426",
+      "name": "Pellerin R",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "street": "Notre Dame West",
+      "number": "428",
+      "name": "Universal Shoe Repairing Co",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "street": "Notre Dame West",
+      "number": "436",
+      "name": "Perras J F",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "street": "Notre Dame West",
+      "number": "438",
+      "name": "Adel D",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "street": "Notre Dame West",
+      "number": "440",
+      "name": "Roy Henri E",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "street": "Notre Dame West",
+      "number": "442",
+      "name": "Newport Cafe",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "street": "Chaboillez Square",
+      "number": "2",
+      "name": "Central Tavern",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "91"
+    },
+    {
+      "street": "Chaboillez Square",
+      "number": "4",
+      "name": "Martin A Ltd",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "91"
+    },
+    {
+      "street": "Chaboillez Square",
+      "number": "6",
+      "name": "Labadie Alfred C",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "91"
+    },
+    {
+      "number": "490",
+      "street": "Notre Dame West",
+      "name": "G T R Tavern",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "496",
+      "street": "Notre Dame West",
+      "name": "Fabe Frank",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "498",
+      "street": "Notre Dame West",
+      "name": "Patswell John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "498",
+      "street": "Notre Dame West",
+      "name": "Lapointe T",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "502",
+      "street": "Notre Dame West",
+      "name": "Black & White",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "506",
+      "street": "Notre Dame West",
+      "name": "Rosenbloom S",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "508",
+      "street": "Notre Dame West",
+      "name": "Silverman H",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "510",
+      "street": "Notre Dame West",
+      "name": "Kotofsky L",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "514",
+      "street": "Notre Dame West",
+      "name": "Canadian National Cafe",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "516",
+      "street": "Notre Dame West",
+      "name": "Cohen Louis",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "518",
+      "street": "Notre Dame West",
+      "name": "Gold M",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "522",
+      "street": "Notre Dame West",
+      "name": "Imperial Jobbing Ltd",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "524",
+      "street": "Notre Dame West",
+      "name": "Martin Mrs O wid O",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "528",
+      "street": "Notre Dame West",
+      "name": "Lefebvre Alex",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "530",
+      "street": "Notre Dame West",
+      "name": "St. Denis Miss M",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "532",
+      "street": "Notre Dame West",
+      "name": "Comtois Ernest",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "534",
+      "street": "Notre Dame West",
+      "name": "Guertin Aime Ltd",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "536",
+      "street": "Notre Dame West",
+      "name": "Mendels Louis",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "538",
+      "street": "Notre Dame West",
+      "name": "Mongeau Clovis",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "538",
+      "street": "Notre Dame West",
+      "name": "Terroux Alb",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "540",
+      "street": "Notre Dame West",
+      "name": "Wise H",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "544",
+      "street": "Notre Dame West",
+      "name": "Bassel H",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "548",
+      "street": "Notre Dame West",
+      "name": "Aird & Joyce Ltd",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "550",
+      "street": "Notre Dame West",
+      "name": "Foisy Ovide",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "552",
+      "street": "Notre Dame West",
+      "name": "Herman J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+    },
+    {
+      "number": "112",
+      "street": "William",
+      "name": "Horan Mrs B wid Peter",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "number": "201",
+      "street": "Nazareth",
+      "name": "Frank C",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "199",
+      "street": "Nazareth",
+      "name": "Hawkey Patrick",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "199",
+      "street": "Nazareth",
+      "name": "Dixon John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "197",
+      "street": "Nazareth",
+      "name": "O’Donnell Pat",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "195",
+      "street": "Nazareth",
+      "name": "Mullin Alex",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "195",
+      "street": "Nazareth",
+      "name": "Major Jos",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "185",
+      "street": "Nazareth",
+      "name": "Smith James",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "179",
+      "street": "Nazareth",
+      "name": "Martindale Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "177a",
+      "street": "Nazareth",
+      "name": "Pelletier A",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "173a",
+      "street": "Nazareth",
+      "name": "Smith John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "173",
+      "street": "Nazareth",
+      "name": "Wilkinson Mrs E wid G",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "108"
+    },
+    {
+      "number": "121",
+      "street": "Murray",
+      "name": "Cunningham & Wells Ltd",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "number": "131",
+      "street": "Murray",
+      "name": "Cunningham John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "number": "103–109",
+      "street": "Murray",
+      "name": "Watson Jack & Co Ltd",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Young",
+      "number": "230",
+      "name": "Hamill W J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "234",
+      "name": "Sauve Israel",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "238",
+      "name": "Cartwright Geo",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "240",
+      "name": "Edgar Sam",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "212",
+      "name": "Joron Alf",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "214",
+      "name": "Mooney John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "218",
+      "name": "Meehan John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "220",
+      "name": "Keenan Patrick",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "210",
+      "name": "Desrosiers H",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "204",
+      "name": "Desrosiers H & Sons",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "195",
+      "name": "Keenan Harry",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "197",
+      "name": "Hughes John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "197",
+      "name": "Johnston Francis",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "193",
+      "name": "Houde Alb",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Murray",
+      "number": "191",
+      "name": "Donnelly D Ltd",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "193",
+      "name": "Fortier Mrs C wid Jos",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "195",
+      "name": "Mullins L",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "197",
+      "name": "Leblanc Omer",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "199",
+      "name": "Kirouac Jules",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "203",
+      "name": "Martin Jos r",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "203",
+      "name": "Parker Albert r",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "203",
+      "name": "Falardeau Louis r",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "203",
+      "name": "Mines John r",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "203",
+      "name": "Sirois Louis r",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "203",
+      "name": "Verret Ovila r",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "205",
+      "name": "Fitzgerald A",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "207",
+      "name": "Leblanc Adelard",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "209",
+      "name": "Dufour Stanislas",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "211",
+      "name": "Meloche Leon",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    }
+  ],
+  "block201_1918": [
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0141",
+        "ITM-PAI1918-S28-A0143"
+      ],
+      "ring_px": [
+        [
+          2024,
+          4393
+        ],
+        [
+          2301,
+          4441
+        ],
+        [
+          2299,
+          4767
+        ],
+        [
+          2364,
+          4767
+        ],
+        [
+          2361,
+          5041
+        ],
+        [
+          2025,
+          5041
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0155",
+        "ITM-PAI1918-S28-A0156"
+      ],
+      "ring_px": [
+        [
+          2026,
+          5103
+        ],
+        [
+          2186,
+          5106
+        ],
+        [
+          2185,
+          5323
+        ],
+        [
+          2025,
+          5323
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0159",
+        "ITM-PAI1918-S28-A0162"
+      ],
+      "ring_px": [
+        [
+          2025,
+          5323
+        ],
+        [
+          2185,
+          5323
+        ],
+        [
+          2184,
+          5650
+        ],
+        [
+          2022,
+          5650
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0164",
+        "ITM-PAI1918-S28-A0169"
+      ],
+      "ring_px": [
+        [
+          2022,
+          5650
+        ],
+        [
+          2218,
+          5651
+        ],
+        [
+          2217,
+          5893
+        ],
+        [
+          2018,
+          5890
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0173"
+      ],
+      "ring_px": [
+        [
+          2040,
+          5891
+        ],
+        [
+          2202,
+          5893
+        ],
+        [
+          2199,
+          6137
+        ],
+        [
+          2038,
+          6137
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0175",
+        "ITM-PAI1918-S28-A0179"
+      ],
+      "ring_px": [
+        [
+          2038,
+          6137
+        ],
+        [
+          2199,
+          6137
+        ],
+        [
+          2195,
+          6450
+        ],
+        [
+          2032,
+          6450
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0182"
+      ],
+      "ring_px": [
+        [
+          2032,
+          6450
+        ],
+        [
+          2195,
+          6450
+        ],
+        [
+          2194,
+          6671
+        ],
+        [
+          2030,
+          6671
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0181"
+      ],
+      "ring_px": [
+        [
+          2241,
+          6852
+        ],
+        [
+          2566,
+          6854
+        ],
+        [
+          2566,
+          7003
+        ],
+        [
+          2241,
+          7006
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0185"
+      ],
+      "ring_px": [
+        [
+          1999,
+          6849
+        ],
+        [
+          2241,
+          6852
+        ],
+        [
+          2241,
+          7006
+        ],
+        [
+          2020,
+          7008
+        ],
+        [
+          1999,
+          6994
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0119"
+      ],
+      "ring_px": [
+        [
+          2946,
+          5628
+        ],
+        [
+          3137,
+          5626
+        ],
+        [
+          3135,
+          5751
+        ],
+        [
+          2948,
+          5753
+        ]
+      ]
+    },
+    {
+      "source_traces": [
+        "ITM-PAI1918-S28-A0121"
+      ],
+      "ring_px": [
+        [
+          2948,
+          5753
+        ],
+        [
+          3135,
+          5751
+        ],
+        [
+          3134,
+          5920
+        ],
+        [
+          2950,
+          5921
+        ]
+      ]
+    }
+  ]
+}
