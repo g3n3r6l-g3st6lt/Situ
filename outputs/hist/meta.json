@@ -1,5 +1,5 @@
 {
- "made": "2026-12-13",
+ "made": "2026-12-14",
  "segmap": {
   "segments": 283,
   "km": 22.3,
@@ -181,7 +181,7 @@
     "frame": 637,
     "stone or concrete": 57
    },
-   "with_storeys": 113,
+   "with_storeys": 157,
    "nested": 9,
    "pilot": {
     "outlines": 192,
@@ -208,12 +208,12 @@
    }
   },
   "c1927": {
-   "outlines": 156,
-   "m2": 16944,
+   "outlines": 171,
+   "m2": 19587,
    "construction": {
-    "brick": 117,
-    "frame": 35,
-    "stone or concrete": 4
+    "brick": 127,
+    "frame": 41,
+    "stone or concrete": 3
    },
    "pilot": {
     "outlines": 25,

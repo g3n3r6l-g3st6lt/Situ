@@ -1,5 +1,5 @@
 {
- "made": "2026-12-14T03:09:40+00:00",
+ "made": "2026-12-14T21:19:26+00:00",
  "tool": "tools/hist_import.py",
  "read": [
   {
@@ -133,6 +133,76 @@
    "copied_to": "outputs/hist/georef_assessment.csv"
   },
   {
+   "path": "historical_situ/register/junction_picks_1940.csv",
+   "sha256": "0fa919c6c22871b3581ebc29eda64b7c85a8028c61313408e33c7d040257ef18",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/reference_present/s1_junctions_2026.geojson",
+   "sha256": "33422431d95ff6bbe08c21b1e446077a2b219a787265d0903fa9b406f7801618",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/reference_present/geobase_junctions_ring.geojson",
+   "sha256": "c7da161a89322a472837d259c3a9949369f526cc362bdbf099237a71ae96d310",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0026.tif",
+   "sha256": "2e494753a8faae522e53a9622aea288631709b79d2f8356a6c372dda326774dd",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0027.tif",
+   "sha256": "f1d5171ea8f9813c80108b7a626a2a9246896fe9d6d1eec72905574d3049d2d8",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0028.tif",
+   "sha256": "16ae51f2035e62990d9ad94df3c7921c19e7a207f72fde55bcd5806a02627d61",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0029.tif",
+   "sha256": "bffebdcee4ab9c340ffbf4356ed52eead7b408331ef829d438a50965e61141ef",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0031.tif",
+   "sha256": "c2a0d60872e7ce2b407ddd2c22f01301e9fd6b604b490d2431f31c45d1405652",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0034.tif",
+   "sha256": "e3acab2afacf245032a6b75b6320031203f2a662d0f7d2a8a64c0b4a92981858",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0036.tif",
+   "sha256": "69bf30566c08286fcce338d1b2d56a480a272d2b85d2a5070848f7141efae5a9",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0037.tif",
+   "sha256": "7fa427a71dea8633f6d5ac3935342107149340338f68471aba8f5ad7c9b91e27",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0038.tif",
+   "sha256": "a572709c54cb67f797d2fbf1adb4980ef5c479998213ede2fb36a7c03c5e8562",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "historical_situ/sources/raw/BANQ_USB1940_V1/USB1940_V1_0039.tif",
+   "sha256": "97b19364c4c4b4b8b50866724f72f567a8bde5935b0ee4a583601468e6e248d8",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
+   "path": "tools/historical_boundary.py",
+   "sha256": "44eba03d8adfbcb242de0f06df23b64da4fc0c88f6ac32bcf35055f7bdedb1c0",
+   "copied_to": "outputs/hist/h4_boundary_review.json"
+  },
+  {
    "path": "historical_situ/register/lovell1927_verified.csv",
    "sha256": "b9d2dd4459afd48a937e26aff6df1413ff23284f6786c3c96469e71d8463919d",
    "copied_to": "1918 enrichment"
@@ -179,12 +249,12 @@
   },
   {
    "path": "outputs/hist/h4_machine_readings.json",
-   "sha256": "c47425ec20087b819b734f1c47ef5b74dca58966eec30ee7b8d5ea1a6fcc8b0f",
+   "sha256": "ee2b056468d51c85082c685e0cf5d08bff5b4784a3b317c34c6aa34f41b587b2",
    "copied_to": "1918 enrichment"
   },
   {
    "path": "outputs/hist/h4_wall_readings.json",
-   "sha256": "205300633088bac9bd9ee9bcf64547ed60330e95ceee18273e0aab83d98e06fa",
+   "sha256": "a41eea78e6a0766a1e39b42906743f1c397849c91018c99f26d084a81d58a142",
    "copied_to": "1918 enrichment"
   },
   {
@@ -214,7 +284,7 @@
   },
   {
    "path": "tools/historical_blocks.py",
-   "sha256": "8c5140f8155b0f2f94153e8faf111849d0d108ca5aef01ab759f95b3307c5651",
+   "sha256": "397f9a36182b94046e600a54856c6463050a577f53d06ac37a173a507e5da4c4",
    "copied_to": "1918 enrichment"
   },
   {

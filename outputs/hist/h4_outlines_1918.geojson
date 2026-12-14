@@ -28,7 +28,72 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-029",
+      "name": "Weiman Sam",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "334",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-218-218",
+        "number_1918": "218",
+        "window_1927": "330–338",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-216-216",
+        "number_1918": "216",
+        "window_1927": "328–336",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-028",
+      "name": "De Repentigny J B",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "328",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-216-216",
+        "number_1918": "216",
+        "window_1927": "328–336",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-WILL-007",
+      "name": "Kennedy Mfg Co",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152",
+      "street": "William",
+      "number": "170",
+      "links": [
+       {
+        "xw_id": "A18-WILL-170-170",
+        "number_1918": "170",
+        "window_1927": "170",
+        "rule_id": "N04",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon / William",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -186,7 +251,116 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-035",
+      "name": "Rodrigue Mrs I",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339a",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-219-219",
+        "number_1918": "219",
+        "window_1927": "339–347",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-036",
+      "name": "Martin George",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339b",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-219-219",
+        "number_1918": "219",
+        "window_1927": "339–347",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-037",
+      "name": "Parsons Thos",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339c",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-219-219",
+        "number_1918": "219",
+        "window_1927": "339–347",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-038",
+      "name": "Mallette J J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339d",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-219-219",
+        "number_1918": "219",
+        "window_1927": "339–347",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-039",
+      "name": "Gannon Patrick",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "343a",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-219-219",
+        "number_1918": "219",
+        "window_1927": "339–347",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-040",
+      "name": "Cooper Charles",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "343b",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-219-219",
+        "number_1918": "219",
+        "window_1927": "339–347",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -472,7 +646,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-026",
+      "name": "Bray Stan",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "234",
+      "links": [
+       {
+        "xw_id": "A18-ANN-234-234",
+        "number_1918": "234",
+        "window_1927": "234",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-WILL-004",
+      "name": "Farber M",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152",
+      "street": "William",
+      "number": "150",
+      "links": [
+       {
+        "xw_id": "A18-WILL-150-150",
+        "number_1918": "150",
+        "window_1927": "150",
+        "rule_id": "N04",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann / William",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -574,7 +789,116 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-035",
+      "name": "Rodrigue Mrs I",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339a",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-217-217",
+        "number_1918": "217",
+        "window_1927": "336–345",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-036",
+      "name": "Martin George",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339b",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-217-217",
+        "number_1918": "217",
+        "window_1927": "336–345",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-037",
+      "name": "Parsons Thos",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339c",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-217-217",
+        "number_1918": "217",
+        "window_1927": "336–345",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-038",
+      "name": "Mallette J J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339d",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-217-217",
+        "number_1918": "217",
+        "window_1927": "336–345",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-039",
+      "name": "Gannon Patrick",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "343a",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-217-217",
+        "number_1918": "217",
+        "window_1927": "336–345",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-040",
+      "name": "Cooper Charles",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "343b",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-217-217",
+        "number_1918": "217",
+        "window_1927": "336–345",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -928,7 +1252,82 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-022",
+      "name": "Windsor James",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "232a",
+      "links": [
+       {
+        "xw_id": "A18-ANN-232-232",
+        "number_1918": "232",
+        "window_1927": "232",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-023",
+      "name": "",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "232b",
+      "links": [
+       {
+        "xw_id": "A18-ANN-232-232",
+        "number_1918": "232",
+        "window_1927": "232",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-024",
+      "name": "Gilbert Sam",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "232c",
+      "links": [
+       {
+        "xw_id": "A18-ANN-232-232",
+        "number_1918": "232",
+        "window_1927": "232",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-025",
+      "name": "Whittingham John",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "232d",
+      "links": [
+       {
+        "xw_id": "A18-ANN-232-232",
+        "number_1918": "232",
+        "window_1927": "232",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -1442,7 +1841,201 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-030",
+      "name": "Borneasy H",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "335a",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-031",
+      "name": "Ford E G",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "335b",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-032",
+      "name": "Downey Miss",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "335c",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-033",
+      "name": "Miller Henry",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "335d",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-034",
+      "name": "Murphy Miss M",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "335d",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-035",
+      "name": "Rodrigue Mrs I",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339a",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-036",
+      "name": "Martin George",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339b",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-037",
+      "name": "Parsons Thos",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339c",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-038",
+      "name": "Mallette J J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "339d",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-039",
+      "name": "Gannon Patrick",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "343a",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-040",
+      "name": "Cooper Charles",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "343b",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-215-215",
+        "number_1918": "215",
+        "window_1927": "334–343",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -1678,7 +2271,116 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-016",
+      "name": "Dunn B",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "230a",
+      "links": [
+       {
+        "xw_id": "A18-ANN-230-230",
+        "number_1918": "230",
+        "window_1927": "230",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-017",
+      "name": "Fawnes Pat",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "230b",
+      "links": [
+       {
+        "xw_id": "A18-ANN-230-230",
+        "number_1918": "230",
+        "window_1927": "230",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-018",
+      "name": "Martin Jas",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "230c",
+      "links": [
+       {
+        "xw_id": "A18-ANN-230-230",
+        "number_1918": "230",
+        "window_1927": "230",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-019",
+      "name": "Miller Georges",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "230d",
+      "links": [
+       {
+        "xw_id": "A18-ANN-230-230",
+        "number_1918": "230",
+        "window_1927": "230",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-020",
+      "name": "Lacey Matthew",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "230e",
+      "links": [
+       {
+        "xw_id": "A18-ANN-230-230",
+        "number_1918": "230",
+        "window_1927": "230",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-021",
+      "name": "Moxham Harry",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "230f",
+      "links": [
+       {
+        "xw_id": "A18-ANN-230-230",
+        "number_1918": "230",
+        "window_1927": "230",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -1926,7 +2628,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-026",
+      "name": "Lord Omer r",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "326",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-206-206",
+        "number_1918": "206",
+        "window_1927": "318–326",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-027",
+      "name": "Guerin Mrs F r",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "326",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-206-206",
+        "number_1918": "206",
+        "window_1927": "318–326",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -2346,7 +3089,55 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-025",
+      "name": "Cumming Daniel",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "316",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-204-204",
+        "number_1918": "204",
+        "window_1927": "316–324",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-202-202",
+        "number_1918": "202",
+        "window_1927": "314–322",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-024",
+      "name": "Harrington John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "314",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-202-202",
+        "number_1918": "202",
+        "window_1927": "314–322",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -2658,7 +3449,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-068",
+      "name": "Phelan F H",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "145",
+      "links": [
+       {
+        "xw_id": "A18-COLB-145-145",
+        "number_1918": "145",
+        "window_1927": "145",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-075",
+      "name": "Gareau Cesaire",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "149",
+      "links": [
+       {
+        "xw_id": "A18-COLB-145-149",
+        "number_1918": "149",
+        "window_1927": "149",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -5422,7 +6254,31 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-054",
+      "name": "Proulx Alexandre",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "135",
+      "links": [
+       {
+        "xw_id": "A18-COLB-135-135",
+        "number_1918": "135",
+        "window_1927": "135",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -6246,7 +7102,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-014",
+      "name": "Watkin H",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "192",
+      "links": [
+       {
+        "xw_id": "A18-ANN-192-192",
+        "number_1918": "192",
+        "window_1927": "192",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-015",
+      "name": "Miles James",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "194",
+      "links": [
+       {
+        "xw_id": "A18-ANN-192-194",
+        "number_1918": "194",
+        "window_1927": "194",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -6530,7 +7427,79 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-019",
+      "name": "Lajoie Mrs E wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "296",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-184-184",
+        "number_1918": "184",
+        "window_1927": "296–304",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-020",
+      "name": "Beauchamp Mrs V",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "298",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-184-184",
+        "number_1918": "184",
+        "window_1927": "296–304",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-184-186",
+        "number_1918": "186",
+        "window_1927": "298–306",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-021",
+      "name": "Wilson Miss Marg",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "300",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-184-184",
+        "number_1918": "184",
+        "window_1927": "296–304",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-184-186",
+        "number_1918": "186",
+        "window_1927": "298–306",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -6636,7 +7605,31 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-050",
+      "name": "Cullen Ed",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "133",
+      "links": [
+       {
+        "xw_id": "A18-COLB-133-133",
+        "number_1918": "133",
+        "window_1927": "133",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -7104,7 +8097,31 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-013",
+      "name": "Martin M",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "190",
+      "links": [
+       {
+        "xw_id": "A18-ANN-190-190",
+        "number_1918": "190",
+        "window_1927": "190",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -7284,7 +8301,31 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-012",
+      "name": "McIntyre John",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "188",
+      "links": [
+       {
+        "xw_id": "A18-ANN-188-188",
+        "number_1918": "188",
+        "window_1927": "188",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -7590,7 +8631,62 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-044",
+      "name": "Martin Ern",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "131",
+      "links": [
+       {
+        "xw_id": "A18-COLB-131-131",
+        "number_1918": "131",
+        "window_1927": "131",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-131-131½",
+        "number_1918": "131½",
+        "window_1927": "131",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-045",
+      "name": "Ahearn Mrs wid Patrick",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "131a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-131-131",
+        "number_1918": "131",
+        "window_1927": "131",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-131-131½",
+        "number_1918": "131½",
+        "window_1927": "131",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -8320,7 +9416,103 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-012",
+      "name": "Prentovitch Mrs E",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "287",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-171-171",
+        "number_1918": "171",
+        "window_1927": "286–295",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-014",
+      "name": "Constans Alb",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "289",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-171-171",
+        "number_1918": "171",
+        "window_1927": "286–295",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-171-173",
+        "number_1918": "173",
+        "window_1927": "288–297",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-015",
+      "name": "Slown John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "291",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-171-171",
+        "number_1918": "171",
+        "window_1927": "286–295",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-171-173",
+        "number_1918": "173",
+        "window_1927": "288–297",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-017",
+      "name": "O'Reilly W",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "293",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-171-171",
+        "number_1918": "171",
+        "window_1927": "286–295",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-171-173",
+        "number_1918": "173",
+        "window_1927": "288–297",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -8418,7 +9610,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-010",
+      "name": "Lee Wm",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "184",
+      "links": [
+       {
+        "xw_id": "A18-ANN-184-184",
+        "number_1918": "184",
+        "window_1927": "184",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-011",
+      "name": "Newman W L",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "186",
+      "links": [
+       {
+        "xw_id": "A18-ANN-184-186",
+        "number_1918": "186",
+        "window_1927": "186",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -8468,7 +9701,279 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-007",
+      "name": "Griffintown Boys' Club",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "282",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-170-170",
+        "number_1918": "170",
+        "window_1927": "282–290",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-009",
+      "name": "Charbonneau A",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "284",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-170-170",
+        "number_1918": "170",
+        "window_1927": "282–290",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-172",
+        "number_1918": "172",
+        "window_1927": "284–292",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-011",
+      "name": "Norman Albert",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "286",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-170-170",
+        "number_1918": "170",
+        "window_1927": "282–290",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-172",
+        "number_1918": "172",
+        "window_1927": "284–292",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-174",
+        "number_1918": "174",
+        "window_1927": "286–294",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-013",
+      "name": "Auger Henri",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "288",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-170-170",
+        "number_1918": "170",
+        "window_1927": "282–290",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-172",
+        "number_1918": "172",
+        "window_1927": "284–292",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-174",
+        "number_1918": "174",
+        "window_1927": "286–294",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-176",
+        "number_1918": "176",
+        "window_1927": "288–296",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-016",
+      "name": "Swift Mrs L wid T",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "292",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-170-172",
+        "number_1918": "172",
+        "window_1927": "284–292",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-174",
+        "number_1918": "174",
+        "window_1927": "286–294",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-176",
+        "number_1918": "176",
+        "window_1927": "288–296",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-178",
+        "number_1918": "178",
+        "window_1927": "290–298",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-180",
+        "number_1918": "180",
+        "window_1927": "292–300",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-018",
+      "name": "Pagan Charles",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "294",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-170-174",
+        "number_1918": "174",
+        "window_1927": "286–294",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-176",
+        "number_1918": "176",
+        "window_1927": "288–296",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-178",
+        "number_1918": "178",
+        "window_1927": "290–298",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-180",
+        "number_1918": "180",
+        "window_1927": "292–300",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-019",
+      "name": "Lajoie Mrs E wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "296",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-170-176",
+        "number_1918": "176",
+        "window_1927": "288–296",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-178",
+        "number_1918": "178",
+        "window_1927": "290–298",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-180",
+        "number_1918": "180",
+        "window_1927": "292–300",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-020",
+      "name": "Beauchamp Mrs V",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "298",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-170-178",
+        "number_1918": "178",
+        "window_1927": "290–298",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-170-180",
+        "number_1918": "180",
+        "window_1927": "292–300",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-021",
+      "name": "Wilson Miss Marg",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "300",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-170-180",
+        "number_1918": "180",
+        "window_1927": "292–300",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -8612,7 +10117,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-036",
+      "name": "Kelly Wm",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "127",
+      "links": [
+       {
+        "xw_id": "A18-COLB-127-127",
+        "number_1918": "127",
+        "window_1927": "127",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-040",
+      "name": "Stacey Jas",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "129",
+      "links": [
+       {
+        "xw_id": "A18-COLB-127-129",
+        "number_1918": "129",
+        "window_1927": "129",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -9118,7 +10664,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-008",
+      "name": "Greig Peter",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "180",
+      "links": [
+       {
+        "xw_id": "A18-ANN-180-180",
+        "number_1918": "180",
+        "window_1927": "180",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-009",
+      "name": "Martin James",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "182",
+      "links": [
+       {
+        "xw_id": "A18-ANN-180-182",
+        "number_1918": "182",
+        "window_1927": "182",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -9554,7 +11141,144 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-008",
+      "name": "Brown Walter",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "283",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-167-167",
+        "number_1918": "167",
+        "window_1927": "282–291",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-010",
+      "name": "Sicotte Ernest",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "285",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-167-167",
+        "number_1918": "167",
+        "window_1927": "282–291",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-167-169",
+        "number_1918": "169",
+        "window_1927": "284–293",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-012",
+      "name": "Prentovitch Mrs E",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "287",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-167-167",
+        "number_1918": "167",
+        "window_1927": "282–291",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-167-169",
+        "number_1918": "169",
+        "window_1927": "284–293",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-014",
+      "name": "Constans Alb",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "289",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-167-167",
+        "number_1918": "167",
+        "window_1927": "282–291",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-167-169",
+        "number_1918": "169",
+        "window_1927": "284–293",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-015",
+      "name": "Slown John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "291",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-167-167",
+        "number_1918": "167",
+        "window_1927": "282–291",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-167-169",
+        "number_1918": "169",
+        "window_1927": "284–293",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-017",
+      "name": "O'Reilly W",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "293",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-167-169",
+        "number_1918": "169",
+        "window_1927": "284–293",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -9644,7 +11368,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-030",
+      "name": "Godin Romeo",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "123",
+      "links": [
+       {
+        "xw_id": "A18-COLB-123-123",
+        "number_1918": "123",
+        "window_1927": "123",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-032",
+      "name": "Brackin Ernest",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "125",
+      "links": [
+       {
+        "xw_id": "A18-COLB-123-125",
+        "number_1918": "125",
+        "window_1927": "125",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -10198,7 +11963,103 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-007",
+      "name": "Griffintown Boys' Club",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "282",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-168-168",
+        "number_1918": "168",
+        "window_1927": "280–288",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-166-166",
+        "number_1918": "166",
+        "window_1927": "278–286",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-009",
+      "name": "Charbonneau A",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "284",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-168-168",
+        "number_1918": "168",
+        "window_1927": "280–288",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-166-166",
+        "number_1918": "166",
+        "window_1927": "278–286",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-011",
+      "name": "Norman Albert",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "286",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-168-168",
+        "number_1918": "168",
+        "window_1927": "280–288",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-166-166",
+        "number_1918": "166",
+        "window_1927": "278–286",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-013",
+      "name": "Auger Henri",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "288",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-168-168",
+        "number_1918": "168",
+        "window_1927": "280–288",
+        "rule_id": "N07",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -10760,7 +12621,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-006",
+      "name": "Devine Jas",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "176",
+      "links": [
+       {
+        "xw_id": "A18-ANN-176-176",
+        "number_1918": "176",
+        "window_1927": "176",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-007",
+      "name": "Lynch Miss Margaret",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "178",
+      "links": [
+       {
+        "xw_id": "A18-ANN-176-178",
+        "number_1918": "178",
+        "window_1927": "178",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -10822,7 +12724,171 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-003",
+      "name": "Arbour Cartage Co",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "277",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-163-163",
+        "number_1918": "163",
+        "window_1927": "277–286",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-004",
+      "name": "Groulx I",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "279",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-163-163",
+        "number_1918": "163",
+        "window_1927": "277–286",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-005",
+      "name": "Brown Wm",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "279",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-163-163",
+        "number_1918": "163",
+        "window_1927": "277–286",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-006",
+      "name": "Maynard Fred",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "281",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-163-163",
+        "number_1918": "163",
+        "window_1927": "277–286",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-163-165",
+        "number_1918": "165",
+        "window_1927": "280–289",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-008",
+      "name": "Brown Walter",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "283",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-163-163",
+        "number_1918": "163",
+        "window_1927": "277–286",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-163-165",
+        "number_1918": "165",
+        "window_1927": "280–289",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-010",
+      "name": "Sicotte Ernest",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "285",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-163-163",
+        "number_1918": "163",
+        "window_1927": "277–286",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-163-165",
+        "number_1918": "165",
+        "window_1927": "280–289",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-012",
+      "name": "Prentovitch Mrs E",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "287",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-163-165",
+        "number_1918": "165",
+        "window_1927": "280–289",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-014",
+      "name": "Constans Alb",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "289",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-163-165",
+        "number_1918": "165",
+        "window_1927": "280–289",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -11130,7 +13196,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-026",
+      "name": "Filion Alph",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "119",
+      "links": [
+       {
+        "xw_id": "A18-COLB-119-119",
+        "number_1918": "119",
+        "window_1927": "119",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-028",
+      "name": "Stroller C",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "121",
+      "links": [
+       {
+        "xw_id": "A18-COLB-119-121",
+        "number_1918": "121",
+        "window_1927": "121",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -11480,7 +13587,127 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-003",
+      "name": "Arbour Cartage Co",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "277",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-159-159",
+        "number_1918": "159",
+        "window_1927": "273–282",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-159-161",
+        "number_1918": "161",
+        "window_1927": "275–284",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-004",
+      "name": "Groulx I",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "279",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-159-159",
+        "number_1918": "159",
+        "window_1927": "273–282",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-159-161",
+        "number_1918": "161",
+        "window_1927": "275–284",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-005",
+      "name": "Brown Wm",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "279",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-159-159",
+        "number_1918": "159",
+        "window_1927": "273–282",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-159-161",
+        "number_1918": "161",
+        "window_1927": "275–284",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-006",
+      "name": "Maynard Fred",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "281",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-159-159",
+        "number_1918": "159",
+        "window_1927": "273–282",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       },
+       {
+        "xw_id": "A18-SHAN-159-161",
+        "number_1918": "161",
+        "window_1927": "275–284",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-008",
+      "name": "Brown Walter",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "283",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-159-161",
+        "number_1918": "161",
+        "window_1927": "275–284",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -11780,7 +14007,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-004",
+      "name": "Lee Thomas",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "172",
+      "links": [
+       {
+        "xw_id": "A18-ANN-172-172",
+        "number_1918": "172",
+        "window_1927": "172",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-005",
+      "name": "Lee Wm",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "174",
+      "links": [
+       {
+        "xw_id": "A18-ANN-172-174",
+        "number_1918": "174",
+        "window_1927": "174",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -12166,7 +14434,86 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-020",
+      "name": "Vandelac Napoleon",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "117",
+      "links": [
+       {
+        "xw_id": "A18-COLB-117-117",
+        "number_1918": "117",
+        "window_1927": "117",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-117-117½",
+        "number_1918": "117½",
+        "window_1927": "117",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-021",
+      "name": "Langevin C",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "117a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-117-117",
+        "number_1918": "117",
+        "window_1927": "117",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-117-117½",
+        "number_1918": "117½",
+        "window_1927": "117",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-022",
+      "name": "Groulx Elz",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "117a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-117-117",
+        "number_1918": "117",
+        "window_1927": "117",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-117-117½",
+        "number_1918": "117½",
+        "window_1927": "117",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -12912,7 +15259,82 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-001",
+      "name": "Arbour Ls",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "271",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-157-157",
+        "number_1918": "157",
+        "window_1927": "271–280",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-003",
+      "name": "Arbour Cartage Co",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "277",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-157-157",
+        "number_1918": "157",
+        "window_1927": "271–280",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-004",
+      "name": "Groulx I",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "279",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-157-157",
+        "number_1918": "157",
+        "window_1927": "271–280",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-005",
+      "name": "Brown Wm",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "279",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-157-157",
+        "number_1918": "157",
+        "window_1927": "271–280",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -13080,7 +15502,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-001",
+      "name": "Bray Fred",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "168",
+      "links": [
+       {
+        "xw_id": "A18-ANN-168-168",
+        "number_1918": "168",
+        "window_1927": "168",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-ANN-002",
+      "name": "Cullen James J",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "170",
+      "links": [
+       {
+        "xw_id": "A18-ANN-168-170",
+        "number_1918": "170",
+        "window_1927": "170",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -13150,7 +15613,86 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-016",
+      "name": "Wagner Benj",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "115",
+      "links": [
+       {
+        "xw_id": "A18-COLB-115-115",
+        "number_1918": "115",
+        "window_1927": "115",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-115-115½",
+        "number_1918": "115½",
+        "window_1927": "115",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-017",
+      "name": "Brackin Mrs E wid W H",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "115a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-115-115",
+        "number_1918": "115",
+        "window_1927": "115",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-115-115½",
+        "number_1918": "115½",
+        "window_1927": "115",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-018",
+      "name": "Douel Alb",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "115a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-115-115",
+        "number_1918": "115",
+        "window_1927": "115",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-115-115½",
+        "number_1918": "115½",
+        "window_1927": "115",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -13472,7 +16014,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-001",
+      "name": "Arbour Ls",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "271",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-155-155",
+        "number_1918": "155",
+        "window_1927": "269–278",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-SHAN-003",
+      "name": "Arbour Cartage Co",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "277",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-155-155",
+        "number_1918": "155",
+        "window_1927": "269–278",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -14186,7 +16769,86 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-012",
+      "name": "Mathieu Gilbert",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "113",
+      "links": [
+       {
+        "xw_id": "A18-COLB-113-113",
+        "number_1918": "113",
+        "window_1927": "113",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-113-113½",
+        "number_1918": "113½",
+        "window_1927": "113",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-013",
+      "name": "Brackin Henry",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "113a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-113-113",
+        "number_1918": "113",
+        "window_1927": "113",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-113-113½",
+        "number_1918": "113½",
+        "window_1927": "113",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-014",
+      "name": "Mathieu Adelard",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "113a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-113-113",
+        "number_1918": "113",
+        "window_1927": "113",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-113-113½",
+        "number_1918": "113½",
+        "window_1927": "113",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -14702,7 +17364,86 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-008",
+      "name": "Croteau Alfred",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "111",
+      "links": [
+       {
+        "xw_id": "A18-COLB-111-111",
+        "number_1918": "111",
+        "window_1927": "111",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-111-111½",
+        "number_1918": "111½",
+        "window_1927": "111",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-009",
+      "name": "Adelin Joseph",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "111a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-111-111",
+        "number_1918": "111",
+        "window_1927": "111",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-111-111½",
+        "number_1918": "111½",
+        "window_1927": "111",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-010",
+      "name": "Guerin Wm",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "111a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-111-111",
+        "number_1918": "111",
+        "window_1927": "111",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-111-111½",
+        "number_1918": "111½",
+        "window_1927": "111",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -14792,7 +17533,86 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-004",
+      "name": "Martin J M",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "109",
+      "links": [
+       {
+        "xw_id": "A18-COLB-109-109",
+        "number_1918": "109",
+        "window_1927": "109",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-109-109A",
+        "number_1918": "109A",
+        "window_1927": "109",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-005",
+      "name": "Jolivet Ant",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "109a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-109-109",
+        "number_1918": "109",
+        "window_1927": "109",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-109-109A",
+        "number_1918": "109A",
+        "window_1927": "109",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-COLB-006",
+      "name": "Mullins Andrew",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "109a",
+      "links": [
+       {
+        "xw_id": "A18-COLB-109-109",
+        "number_1918": "109",
+        "window_1927": "109",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       },
+       {
+        "xw_id": "A18-COLB-109-109A",
+        "number_1918": "109A",
+        "window_1927": "109",
+        "rule_id": "N03",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -14890,7 +17710,31 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-SHAN-001",
+      "name": "Arbour Ls",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "108",
+      "street": "Shannon",
+      "number": "271",
+      "links": [
+       {
+        "xw_id": "A18-SHAN-153-153",
+        "number_1918": "153",
+        "window_1927": "267–275",
+        "rule_id": "N06",
+        "rule_status": "inferred"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Shannon",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -15130,7 +17974,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-OTTA-029",
+      "name": "Renaud H",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "143",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-143-143",
+        "number_1918": "143",
+        "window_1927": "143",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-030",
+      "name": "Minot Adrien",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "143",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-143-143",
+        "number_1918": "143",
+        "window_1927": "143",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ottawa",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -15730,7 +18615,62 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-OTTA-027",
+      "name": "Ottawa Shoe Hospital",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "141",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-141-141",
+        "number_1918": "141",
+        "window_1927": "141",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       },
+       {
+        "xw_id": "A18-OTTA-141-141½",
+        "number_1918": "141½",
+        "window_1927": "141",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-028",
+      "name": "Mascino Pasquale",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "141a",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-141-141",
+        "number_1918": "141",
+        "window_1927": "141",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       },
+       {
+        "xw_id": "A18-OTTA-141-141½",
+        "number_1918": "141½",
+        "window_1927": "141",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ottawa",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -15816,7 +18756,65 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-OTTA-020",
+      "name": "Bowes Mrs K wid J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "137",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-137-137½",
+        "number_1918": "137½",
+        "window_1927": "137",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-021",
+      "name": "Higgins James",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "137a",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-137-137½",
+        "number_1918": "137½",
+        "window_1927": "137",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-022",
+      "name": "Boyle Miss M",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "137a",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-137-137½",
+        "number_1918": "137½",
+        "window_1927": "137",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ottawa",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -15890,7 +18888,62 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-OTTA-025",
+      "name": "Beatty Mrs G wid Geo",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "139",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-139-139",
+        "number_1918": "139",
+        "window_1927": "139",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       },
+       {
+        "xw_id": "A18-OTTA-139-139½",
+        "number_1918": "139½",
+        "window_1927": "139",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-026",
+      "name": "Harbour Jos",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "139a",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-139-139",
+        "number_1918": "139",
+        "window_1927": "139",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       },
+       {
+        "xw_id": "A18-OTTA-139-139½",
+        "number_1918": "139½",
+        "window_1927": "139",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ottawa",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -15980,7 +19033,65 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-OTTA-020",
+      "name": "Bowes Mrs K wid J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "137",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-137-2-137",
+        "number_1918": "137",
+        "window_1927": "137",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-021",
+      "name": "Higgins James",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "137a",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-137-2-137",
+        "number_1918": "137",
+        "window_1927": "137",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-022",
+      "name": "Boyle Miss M",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "137a",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-137-2-137",
+        "number_1918": "137",
+        "window_1927": "137",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ottawa",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -16074,7 +19185,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-WILL-002",
+      "name": "Canada Lead Works",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152",
+      "street": "William",
+      "number": "142",
+      "links": [
+       {
+        "xw_id": "A18-WILL-142-142",
+        "number_1918": "142",
+        "window_1927": "142",
+        "rule_id": "N04",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-WILL-003",
+      "name": "Robertson Jas Co Ltd The",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152",
+      "street": "William",
+      "number": "142",
+      "links": [
+       {
+        "xw_id": "A18-WILL-142-142",
+        "number_1918": "142",
+        "window_1927": "142",
+        "rule_id": "N04",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "William",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -21512,7 +24664,31 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-ANN-003",
+      "name": "William Lunn School",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "12",
+      "street": "Ann",
+      "number": "171",
+      "links": [
+       {
+        "xw_id": "A18-ANN-171-171",
+        "number_1918": "171",
+        "window_1927": "171",
+        "rule_id": "N01",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ann",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -22726,7 +25902,116 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-DALH-018",
+      "name": "Flynn Peter",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "214",
+      "links": [
+       {
+        "xw_id": "A18-DALH-214-214",
+        "number_1918": "214",
+        "window_1927": "214",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-019",
+      "name": "Ward Mrs E wid B",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "216",
+      "links": [
+       {
+        "xw_id": "A18-DALH-214-216",
+        "number_1918": "216",
+        "window_1927": "216",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-015",
+      "name": "Sibley G",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "210",
+      "links": [
+       {
+        "xw_id": "A18-DALH-210-210",
+        "number_1918": "210",
+        "window_1927": "210",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-017",
+      "name": "Doherty John",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "212",
+      "links": [
+       {
+        "xw_id": "A18-DALH-210-212",
+        "number_1918": "212",
+        "window_1927": "212",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-009",
+      "name": "Roden Benj",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "206",
+      "links": [
+       {
+        "xw_id": "A18-DALH-206-206",
+        "number_1918": "206",
+        "window_1927": "206",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-012",
+      "name": "Irvine Wm",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "208",
+      "links": [
+       {
+        "xw_id": "A18-DALH-206-208",
+        "number_1918": "208",
+        "window_1927": "208",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Dalhousie",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -23506,7 +26791,116 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-DALH-006",
+      "name": "Conway Mrs M wid P",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "202",
+      "links": [
+       {
+        "xw_id": "A18-DALH-202-202",
+        "number_1918": "202",
+        "window_1927": "202",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-007",
+      "name": "McKenna Sydney",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "204",
+      "links": [
+       {
+        "xw_id": "A18-DALH-202-204",
+        "number_1918": "204",
+        "window_1927": "204",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-004",
+      "name": "Thompson Mrs E wid Wm",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "198",
+      "links": [
+       {
+        "xw_id": "A18-DALH-198-198",
+        "number_1918": "198",
+        "window_1927": "198",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-005",
+      "name": "French Edward",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "200",
+      "links": [
+       {
+        "xw_id": "A18-DALH-198-200",
+        "number_1918": "200",
+        "window_1927": "200",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-002",
+      "name": "Kelly Jas",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "194",
+      "links": [
+       {
+        "xw_id": "A18-DALH-194-194",
+        "number_1918": "194",
+        "window_1927": "194",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-DALH-003",
+      "name": "McMenemy Patrick",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "196",
+      "links": [
+       {
+        "xw_id": "A18-DALH-194-196",
+        "number_1918": "196",
+        "window_1927": "196",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Dalhousie",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -24208,7 +27602,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-OTTA-008",
+      "name": "Sullivan J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "101",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-101-101",
+        "number_1918": "101",
+        "window_1927": "101",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-009",
+      "name": "Fequet Pierre",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "103",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-101-103",
+        "number_1918": "103",
+        "window_1927": "103",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ottawa",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -24358,7 +27793,82 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-OTTA-002",
+      "name": "Caulfield James",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "93",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-93-93",
+        "number_1918": "93",
+        "window_1927": "93",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-003",
+      "name": "Sauve Hector",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "95",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-93-95",
+        "number_1918": "95",
+        "window_1927": "95",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-004",
+      "name": "Smith Peter",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "97",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-93-97",
+        "number_1918": "97",
+        "window_1927": "97",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-005",
+      "name": "Workman John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "99",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-93-99",
+        "number_1918": "99",
+        "window_1927": "99",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Ottawa",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -24562,7 +28072,48 @@
     "valid_from": "1918-05",
     "valid_to": "1918-05",
     "carried_to_c1927": "no (needs a decision)",
-    "scope": "pilot"
+    "scope": "pilot",
+    "lovell1927": [
+     {
+      "vl_id": "VL27-DALH-001",
+      "name": "Adams Mrs M wid Jos",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "131",
+      "street": "Dalhousie",
+      "number": "192",
+      "links": [
+       {
+        "xw_id": "A18-DALH-192-192",
+        "number_1918": "192",
+        "window_1927": "192",
+        "rule_id": "N02",
+        "rule_status": "documented by corner tests"
+       }
+      ]
+     },
+     {
+      "vl_id": "VL27-OTTA-001",
+      "name": "Volume David",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127",
+      "street": "Ottawa",
+      "number": "91",
+      "links": [
+       {
+        "xw_id": "A18-OTTA-91-91",
+        "number_1918": "91",
+        "window_1927": "91",
+        "rule_id": "N05",
+        "rule_status": "documented by corner tests (Ann corner open)"
+       }
+      ]
+     }
+    ],
+    "plan_reading": {
+     "street": "Dalhousie / Ottawa",
+     "numbers": null,
+     "note": "D021 compares the 1918 numbers with possible 1927 street numbers. Overlapping ranges can point to the same listing."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -28588,8 +32139,9 @@
     "transform": "helmert",
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
-    "scope": "area"
+    "carried_to_c1927": "HB27-S27-A0028",
+    "scope": "area",
+    "wall_reading": "The bottle storage building retains the same sloping rear edge and flanking walls."
    },
    "geometry": {
     "type": "Polygon",
@@ -40134,9 +43686,9 @@
     "colour": "stone_or_concrete",
     "construction": "stone or concrete",
     "area_m2": 318.5,
-    "readings": null,
+    "readings": "machine reading, pending review",
     "storeys_raw": null,
-    "use_raw": null,
+    "use_raw": "Granaries",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -40144,9 +43696,16 @@
     "transform": "helmert",
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "HB27-S27-A0100",
+    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
     "scope": "area",
-    "wall_reading": "The narrow outer section retains its long edge and end walls. Its internal use changed."
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": "195",
+     "directory_numbers": [],
+     "use_raw": "Granaries",
+     "storeys_raw": null,
+     "note": "The 1940 stock cellars extend beyond the 1918 granary walls. The shared frontage alone cannot establish the 1927 outline. Lovell lists National Breweries at 196 across the street (PDF p. 117)."
+    }
    },
    "geometry": {
     "type": "Polygon",
@@ -41142,7 +44701,7 @@
     "transform": "helmert",
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
+    "carried_to_c1927": "HB27-S27-A0109",
     "scope": "area",
     "plan_reading": {
      "storeys_raw": null,
@@ -41159,7 +44718,8 @@
       "item_id": "ITM-LOVELL1927-FIFPOP",
       "pdf_page": "116"
      }
-    ]
+    ],
+    "wall_reading": "Both drawings show the same paired shop front, central division and rear line."
    },
    "geometry": {
     "type": "Polygon",
@@ -41206,9 +44766,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 132.3,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "1 & bast.",
+    "use_raw": "Storage",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -41218,6 +44778,13 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0110",
     "scope": "area",
+    "plan_reading": {
+     "storeys_raw": "1 & bast.",
+     "use_raw": "Storage",
+     "numbers": null,
+     "street": null,
+     "note": "No secure street number for this structure."
+    },
     "wall_reading": "The oblique rear line and long side walls remain aligned."
    },
    "geometry": {
@@ -41775,7 +45342,7 @@
     "transform": "helmert",
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
+    "carried_to_c1927": "HB27-S27-A0113",
     "scope": "area",
     "plan_reading": {
      "storeys_raw": null,
@@ -41792,7 +45359,8 @@
       "item_id": "ITM-LOVELL1927-FIFPOP",
       "pdf_page": "116"
      }
-    ]
+    ],
+    "wall_reading": "Both drawings show the same paired shop front, central division and rear line."
    },
    "geometry": {
     "type": "Polygon",
@@ -44768,9 +48336,9 @@
     "colour": "frame",
     "construction": "frame",
     "area_m2": 18.4,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "1",
+    "use_raw": "OH",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -44780,6 +48348,13 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0137",
     "scope": "area",
+    "plan_reading": {
+     "storeys_raw": "1",
+     "use_raw": "OH",
+     "numbers": null,
+     "street": null,
+     "note": "No secure street number for this structure."
+    },
     "wall_reading": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
    },
    "geometry": {
@@ -48636,9 +52211,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 172.6,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Storage 1st / Ten’s 2d",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -48648,6 +52223,13 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0170",
     "scope": "area",
+    "plan_reading": {
+     "storeys_raw": "2",
+     "use_raw": "Storage 1st / Ten’s 2d",
+     "numbers": null,
+     "street": null,
+     "note": "No secure street number for this structure."
+    },
     "wall_reading": "The long warehouse walls and both ends recur. The later label is not evidence of the 1927 occupant."
    },
    "geometry": {
@@ -49437,9 +53019,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 38.6,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "D.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -49449,6 +53031,25 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0182",
     "scope": "area",
+    "plan_reading": {
+     "street": "William",
+     "numbers": "202",
+     "storeys_raw": "2",
+     "use_raw": "D.",
+     "note": "The directory retains the numbers printed on the 1918 plan.",
+     "directory_numbers": [
+      "202"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "202",
+      "name": "Geyer A",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -51865,9 +55466,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 58.6,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -51877,6 +55478,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0207",
     "scope": "area",
+    "plan_reading": {
+     "street": "William",
+     "numbers": "206 208",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The directory retains the numbers printed on the 1918 plan.",
+     "directory_numbers": [
+      "206",
+      "208"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "206",
+      "name": "Dwyer Jas",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "208",
+      "name": "Julian Miss C",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -52594,9 +56222,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 45.9,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Apartments",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -52606,6 +56234,23 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0215",
     "scope": "area",
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": "140 140a",
+     "storeys_raw": "2",
+     "use_raw": "Apartments",
+     "note": "The 1927 directory retains the earlier numbering on this frontage."
+    },
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-061",
+      "name": "Cadieux Hilaire",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "140a"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -52853,9 +56498,9 @@
     "colour": "frame",
     "construction": "frame",
     "area_m2": 32.5,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "1",
+    "use_raw": "OH",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -52865,6 +56510,13 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0218",
     "scope": "area",
+    "plan_reading": {
+     "storeys_raw": "1",
+     "use_raw": "OH",
+     "numbers": null,
+     "street": null,
+     "note": "No secure street number for this structure."
+    },
     "wall_reading": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
    },
    "geometry": {
@@ -53076,9 +56728,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 54.2,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -53088,6 +56740,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0221",
     "scope": "area",
+    "plan_reading": {
+     "street": "William",
+     "numbers": "210 212",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The directory retains the numbers printed on the 1918 plan.",
+     "directory_numbers": [
+      "210",
+      "212"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "210",
+      "name": "Rogers Miss J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "212",
+      "name": "Hanley John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -53507,9 +57186,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 87.5,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Apartments",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -53517,8 +57196,50 @@
     "transform": "helmert",
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
-    "scope": "area"
+    "carried_to_c1927": "HB27-S27-A0226",
+    "scope": "area",
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": "136b 138 138a 138b",
+     "storeys_raw": "2",
+     "use_raw": "Apartments",
+     "note": "The 1927 directory retains the earlier numbers at this court."
+    },
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-057",
+      "name": "Virtue J C",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "136b"
+     },
+     {
+      "vl_id": "VL27-COLB-058",
+      "name": "Recette Miss Jeannette",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "138"
+     },
+     {
+      "vl_id": "VL27-COLB-059",
+      "name": "Kirton P L",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "138a"
+     },
+     {
+      "vl_id": "VL27-COLB-060",
+      "name": "Murray Wm",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "138b"
+     }
+    ],
+    "wall_reading": "The width and ends of the two adjoining bays agree on both plans."
    },
    "geometry": {
     "type": "Polygon",
@@ -54072,9 +57793,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 93.4,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Grain bins 1000 bus. cap.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -54084,6 +57805,13 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0233",
     "scope": "area",
+    "plan_reading": {
+     "storeys_raw": "2",
+     "use_raw": "Grain bins 1000 bus. cap.",
+     "numbers": null,
+     "street": null,
+     "note": "No secure street number for this structure."
+    },
     "wall_reading": "The long warehouse walls and both ends recur. The later label is not evidence of the 1927 occupant."
    },
    "geometry": {
@@ -54565,9 +58293,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 52.1,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "S.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -54577,6 +58305,25 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0239",
     "scope": "area",
+    "plan_reading": {
+     "street": "William",
+     "numbers": "214",
+     "storeys_raw": "2½",
+     "use_raw": "S.",
+     "note": "The directory retains the numbers printed on the 1918 plan.",
+     "directory_numbers": [
+      "214"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "214",
+      "name": "Murphy P",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -54616,9 +58363,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 94.6,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Apartments",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -54626,8 +58373,50 @@
     "transform": "helmert",
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
-    "scope": "area"
+    "carried_to_c1927": "HB27-S27-A0240",
+    "scope": "area",
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": "134a 134b 136 136a",
+     "storeys_raw": "2",
+     "use_raw": "Apartments",
+     "note": "The 1927 directory retains the earlier numbers at this court."
+    },
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-052",
+      "name": "Mann William",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "134a"
+     },
+     {
+      "vl_id": "VL27-COLB-053",
+      "name": "Flint F",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "134b"
+     },
+     {
+      "vl_id": "VL27-COLB-055",
+      "name": "Lartigue A J",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "136"
+     },
+     {
+      "vl_id": "VL27-COLB-056",
+      "name": "Higginson R M",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "136a"
+     }
+    ],
+    "wall_reading": "The width and ends of the two adjoining bays agree on both plans."
    },
    "geometry": {
     "type": "Polygon",
@@ -54866,9 +58655,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 38.8,
-    "readings": null,
+    "readings": "machine reading, pending review",
     "storeys_raw": null,
-    "use_raw": null,
+    "use_raw": "D.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -54878,6 +58667,25 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0244",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "155",
+     "storeys_raw": null,
+     "use_raw": "D.",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "345"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "345",
+      "name": "Murphy Patrick",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -55851,9 +59659,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 74.4,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Apartments",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -55863,6 +59671,55 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0254",
     "scope": "area",
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": "132 132a 132b 134",
+     "storeys_raw": "2",
+     "use_raw": "Apartments",
+     "note": "The 1927 directory retains the earlier numbering on this frontage."
+    },
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-046",
+      "name": "Hibbard Albert",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "132"
+     },
+     {
+      "vl_id": "VL27-COLB-047",
+      "name": "Newman C",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "132"
+     },
+     {
+      "vl_id": "VL27-COLB-048",
+      "name": "Lepard L H",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "132a"
+     },
+     {
+      "vl_id": "VL27-COLB-049",
+      "name": "Smith Mrs E wid W",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "132b"
+     },
+     {
+      "vl_id": "VL27-COLB-051",
+      "name": "Lorge John L",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "134"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -55964,9 +59821,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 74.0,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Hay & feed whse.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -55976,6 +59833,13 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0256",
     "scope": "area",
+    "plan_reading": {
+     "storeys_raw": "2",
+     "use_raw": "Hay & feed whse.",
+     "numbers": null,
+     "street": null,
+     "note": "No secure street number for this structure."
+    },
     "wall_reading": "The long warehouse walls and both ends recur. The later label is not evidence of the 1927 occupant."
    },
    "geometry": {
@@ -57134,9 +60998,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 48.1,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -57146,6 +61010,40 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0269",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "213 215",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate. The trace covers part of the bay.",
+     "directory_numbers": [
+      "417",
+      "419"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "417",
+      "name": "Dandurand Alf",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "419",
+      "name": "Oligny Raoul",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "419",
+      "name": "Auger Joseph",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -57789,9 +61687,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 34.2,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "D.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -57801,6 +61699,40 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0276",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "149",
+     "storeys_raw": "2",
+     "use_raw": "D.",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "321",
+      "323"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "321",
+      "name": "Zinc Frank r",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "323",
+      "name": "Slobosky M",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "323",
+      "name": "Lalumiere A r",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -58244,9 +62176,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 50.2,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Apartments",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -58256,6 +62188,23 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0281",
     "scope": "area",
+    "plan_reading": {
+     "street": "Colborne",
+     "numbers": "128b",
+     "storeys_raw": "2",
+     "use_raw": "Apartments",
+     "note": "The 1927 directory retains the earlier numbering on this frontage."
+    },
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-039",
+      "name": "",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "128b"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -58381,9 +62330,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 56.2,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -58393,6 +62342,40 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0283",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "209 211",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "413",
+      "415"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "413",
+      "name": "Charlebois Raoul",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "415",
+      "name": "Gagne Mrs A wid W",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "415",
+      "name": "Lemay Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -58554,9 +62537,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 62.3,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -58566,6 +62549,40 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0285",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "205 207",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "409",
+      "411"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "409",
+      "name": "Kinsella Edw",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "411",
+      "name": "Jolicoeur J B",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "411",
+      "name": "Martin Mrs L wid Pierre",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -58907,9 +62924,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 57.2,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "S.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -58919,6 +62936,25 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0289",
     "scope": "area",
+    "plan_reading": {
+     "street": "William",
+     "numbers": "218",
+     "storeys_raw": "2",
+     "use_raw": "S.",
+     "note": "The directory retains the numbers printed on the 1918 plan.",
+     "directory_numbers": [
+      "218"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "218",
+      "name": "Gibson J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "wall_reading": "The street wall, rear line and division between adjoining units recur despite the change in street numbers."
    },
    "geometry": {
@@ -58962,9 +62998,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 262.6,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Hay whse.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -58974,6 +63010,13 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0291",
     "scope": "area",
+    "plan_reading": {
+     "storeys_raw": "2",
+     "use_raw": "Hay whse.",
+     "numbers": null,
+     "street": null,
+     "note": "No secure street number for this structure."
+    },
     "wall_reading": "Two adjoining bays retain their shared wall and offset at the left corner."
    },
    "geometry": {
@@ -59307,9 +63350,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 48.0,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "D.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -59319,6 +63362,25 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0293",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "145",
+     "storeys_raw": "2",
+     "use_raw": "D.",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "319"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "319",
+      "name": "McLuskie Mrs E wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "Both side walls terminate at the same frontage and rear boundary on the revision."
    },
    "geometry": {
@@ -59382,9 +63444,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 50.6,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -59394,6 +63456,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0294",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "201 203",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "405",
+      "407"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "405",
+      "name": "Cantin Edouard",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "407",
+      "name": "Kane M",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -60370,9 +64459,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 60.8,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -60382,6 +64471,40 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0305",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "137 139",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "307",
+      "309"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "307",
+      "name": "Golden Wm",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "309",
+      "name": "Broden John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "309",
+      "name": "Clorn James",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -60899,9 +65022,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 50.2,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -60911,6 +65034,40 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0312",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "189 191",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "393",
+      "395"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "393",
+      "name": "Blain Felix",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "393",
+      "name": "Hotie Miss E",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "395",
+      "name": "Barry Patrick",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -61134,9 +65291,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 53.4,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -61146,6 +65303,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0315",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "185 187",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "389",
+      "391"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "389",
+      "name": "Roy Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "391",
+      "name": "Scullion Felix",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -61439,9 +65623,9 @@
     "colour": "frame",
     "construction": "frame",
     "area_m2": 47.7,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "OH",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -61451,6 +65635,13 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0319",
     "scope": "area",
+    "plan_reading": {
+     "storeys_raw": "2",
+     "use_raw": "OH",
+     "numbers": null,
+     "street": null,
+     "note": "No secure street number for this structure."
+    },
     "wall_reading": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
    },
    "geometry": {
@@ -62829,9 +67020,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 49.1,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -62841,6 +67032,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0336",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "173 175",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "377",
+      "379"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "377",
+      "name": "Myrand Louis",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "379",
+      "name": "Gagnon Art",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -63050,9 +67268,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 140.2,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -63062,6 +67280,57 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0338",
     "scope": "area",
+    "plan_reading": {
+     "street": "William",
+     "numbers": "222 222a 224 224a 224b",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The directory retains the numbers printed on the 1918 plan.",
+     "directory_numbers": [
+      "222",
+      "222a",
+      "224",
+      "224a",
+      "224b"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "222",
+      "name": "Phelan J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "222a",
+      "name": "Belisle P",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "224",
+      "name": "Phelan Ed",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "224a",
+      "name": "Dubois Louis",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "224b",
+      "name": "Cook Herbert",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "wall_reading": "Paired tenement bays retain the dividing wall and street line."
    },
    "geometry": {
@@ -64428,9 +68697,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 64.6,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -64440,6 +68709,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0351",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "156 158",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "310",
+      "312"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "310",
+      "name": "Green Michael",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "312",
+      "name": "McKeown James",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -64495,9 +68791,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 193.0,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Machine shop / Printing",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -64507,6 +68803,32 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0352",
     "scope": "area",
+    "plan_reading": {
+     "street": "William",
+     "numbers": "243",
+     "storeys_raw": "2",
+     "use_raw": "Machine shop / Printing",
+     "note": "The directory retains the numbers printed on the 1918 plan.",
+     "directory_numbers": [
+      "243"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "243",
+      "name": "Frontenac Ink Works Ltd",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "243",
+      "name": "Kiely Martin",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "wall_reading": "The long warehouse walls and both ends recur. The later label is not evidence of the 1927 occupant."
    },
    "geometry": {
@@ -65206,9 +69528,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 67.1,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -65218,6 +69540,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0357",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "152 154",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "306",
+      "308"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "306",
+      "name": "Downes Mrs S wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "308",
+      "name": "McCaffrey John G",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -65273,9 +69622,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 65.9,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -65285,6 +69634,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0358",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "148 150",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "300",
+      "302"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "300",
+      "name": "Colligan M",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "302",
+      "name": "Hartford Mrs I wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -66038,9 +70414,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 66.4,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -66050,6 +70426,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0366",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "142 144 146",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "296",
+      "298"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "296",
+      "name": "Kinsella Peter",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "298",
+      "name": "Tibbey Mrs wid H G",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -66089,9 +70492,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 60.0,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2",
+    "use_raw": "Ovens",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -66101,6 +70504,13 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0367",
     "scope": "area",
+    "plan_reading": {
+     "storeys_raw": "2",
+     "use_raw": "Ovens",
+     "numbers": null,
+     "street": null,
+     "note": "No secure street number for this structure."
+    },
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -66468,9 +70878,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 68.2,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -66480,6 +70890,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0370",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "138 140",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "292",
+      "294"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "292",
+      "name": "Ryan Jos",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "294",
+      "name": "Horan Mrs R wid H",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -66917,9 +71354,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 68.4,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -66929,6 +71366,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0376",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "134 136",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "288",
+      "290"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "288",
+      "name": "Monteith John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "290",
+      "name": "Slider Wm",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -67122,9 +71586,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 132.3,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -67134,6 +71598,56 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0378",
     "scope": "area",
+    "plan_reading": {
+     "street": "William",
+     "numbers": "230 232 234 236",
+     "storeys_raw": "3",
+     "use_raw": "Ten’s",
+     "note": "The directory retains the numbers printed on the 1918 plan.",
+     "directory_numbers": [
+      "230",
+      "232",
+      "234",
+      "236"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "230",
+      "name": "Kay John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "232",
+      "name": "O’Donnell Mrs Annie wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "234",
+      "name": "Barre Omer",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "234",
+      "name": "Groves John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "236",
+      "name": "Bissonnette Jos",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "wall_reading": "Paired tenement bays retain the dividing wall and street line."
    },
    "geometry": {
@@ -68501,9 +73015,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 56.8,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -68513,6 +73027,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0391",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "126A 128",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "276",
+      "280"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "276",
+      "name": "Poirier Mrs E wid I",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "280",
+      "name": "Parent Francois",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -69082,9 +73623,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 66.7,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "2½",
+    "use_raw": "Ten’s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -69094,6 +73635,33 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0397",
     "scope": "area",
+    "plan_reading": {
+     "street": "Young",
+     "numbers": "122 124",
+     "storeys_raw": "2½",
+     "use_raw": "Ten’s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "266",
+      "268"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "266",
+      "name": "Lynch Pat",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "268",
+      "name": "McCrea Geo",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "wall_reading": "The front and rear lines align with the same pair of party walls. Small gaps at lettering remain approximate."
    },
    "geometry": {
@@ -69641,9 +74209,9 @@
     "colour": "frame",
     "construction": "frame",
     "area_m2": 12.1,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "1",
+    "use_raw": "Off.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -69653,6 +74221,25 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0404",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "147",
+     "storeys_raw": "1",
+     "use_raw": "Off.",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate. The listing covers the woodcutting premises. The office has no separate listing.",
+     "directory_numbers": [
+      "329"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "329",
+      "name": "Tougas & Tougas Ltee",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
    },
    "geometry": {
@@ -71776,9 +76363,9 @@
     "colour": "frame",
     "construction": "frame",
     "area_m2": 65.2,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "1½",
+    "use_raw": "D.",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -71788,6 +76375,25 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0434",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "123",
+     "storeys_raw": "1½",
+     "use_raw": "D.",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "281"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "281",
+      "name": "Leboeuf Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "Both plans show the same detached or yard-side rectangle with matching ends and side walls."
    },
    "geometry": {
@@ -72155,9 +76761,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 106.9,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Tenâ€™s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -72167,6 +76773,41 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0438",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "113 113a 115",
+     "storeys_raw": "3",
+     "use_raw": "Tenâ€™s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "265",
+      "267",
+      "269"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "265",
+      "name": "Mahoney D",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "267",
+      "name": "Condan Mrs Mary wid John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "269",
+      "name": "Lynch J J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "The outer walls and courtyard recess recur."
    },
    "geometry": {
@@ -72278,9 +76919,9 @@
     "colour": "brick",
     "construction": "brick",
     "area_m2": 94.4,
-    "readings": null,
-    "storeys_raw": null,
-    "use_raw": null,
+    "readings": "machine reading, pending review",
+    "storeys_raw": "3",
+    "use_raw": "Tenâ€™s",
     "occupant": null,
     "check": null,
     "nested_in": null,
@@ -72290,6 +76931,41 @@
     "valid_to": "1918-05",
     "carried_to_c1927": "HB27-S27-A0439",
     "scope": "area",
+    "plan_reading": {
+     "street": "Murray",
+     "numbers": "109 111 111a",
+     "storeys_raw": "3",
+     "use_raw": "Tenâ€™s",
+     "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+     "directory_numbers": [
+      "259",
+      "261",
+      "263"
+     ]
+    },
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "259",
+      "name": "Quinn John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "261",
+      "name": "Cannon Richard",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "263",
+      "name": "Wickham James",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "wall_reading": "The outer walls and courtyard recess recur."
    },
    "geometry": {
@@ -85273,7 +89949,7 @@
     "transform": "helmert",
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
+    "carried_to_c1927": "HB27-S28-A0098",
     "scope": "area",
     "plan_reading": {
      "storeys_raw": null,
@@ -85290,7 +89966,8 @@
       "item_id": "ITM-LOVELL1927-AFIE",
       "pdf_page": "91"
      }
-    ]
+    ],
+    "wall_reading": "The side wall between the two frontages, back lines and narrow rear extension agree on the two plans."
    },
    "geometry": {
     "type": "Polygon",
@@ -86286,7 +90963,7 @@
     "transform": "helmert",
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
+    "carried_to_c1927": "HB27-S28-A0104",
     "scope": "area",
     "plan_reading": {
      "storeys_raw": "1",
@@ -86303,7 +90980,8 @@
       "item_id": "ITM-LOVELL1927-AFIE",
       "pdf_page": "91"
      }
-    ]
+    ],
+    "wall_reading": "The side wall between the two frontages, back lines and narrow rear extension agree on the two plans."
    },
    "geometry": {
     "type": "Polygon",
@@ -100191,7 +104869,8 @@
     "area_m2": 52.8,
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)"
+    "carried_to_c1927": "HB27-S30-A0015",
+    "wall_reading": "The yard structure spans the same gap between its neighbours."
    },
    "geometry": {
     "type": "Polygon",
@@ -103658,7 +108337,8 @@
     "area_m2": 577.7,
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)"
+    "carried_to_c1927": "HB27-S30-A0054",
+    "wall_reading": "The outer sides of the hay shed remain in place. The revision labels flour and grain."
    },
    "geometry": {
     "type": "Polygon",
@@ -107449,7 +112129,7 @@
     "area_m2": 98.5,
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
+    "carried_to_c1927": "HB27-S30-A0091",
     "storeys_raw": "2½",
     "use_raw": "Ten’s",
     "plan_reading": {
@@ -107489,7 +112169,8 @@
       "item_id": "ITM-LOVELL1927-FIFPOP",
       "pdf_page": "127"
      }
-    ]
+    ],
+    "wall_reading": "The front and rear lines and the two end walls recur. Internal divisions are approximate."
    },
    "geometry": {
     "type": "Polygon",
@@ -108444,7 +113125,7 @@
     "area_m2": 57.0,
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
+    "carried_to_c1927": "HB27-S30-A0102",
     "storeys_raw": "1=2",
     "use_raw": "Bottle storehouse",
     "plan_reading": {
@@ -108454,7 +113135,8 @@
      "numbers": "83",
      "note": null
     },
-    "readings": "machine reading, pending review"
+    "readings": "machine reading, pending review",
+    "wall_reading": "The front and rear lines and the two end walls recur. Internal divisions are approximate."
    },
    "geometry": {
     "type": "Polygon",
@@ -122317,7 +126999,7 @@
     "area_m2": 357.4,
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)",
+    "carried_to_c1927": "HB27-S30-A0243",
     "storeys_raw": null,
     "use_raw": "Old rubber warehouse",
     "plan_reading": {
@@ -122327,7 +127009,8 @@
      "numbers": null,
      "note": null
     },
-    "readings": "machine reading, pending review"
+    "readings": "machine reading, pending review",
+    "wall_reading": "The stepped warehouse wall and the recess along the long side recur."
    },
    "geometry": {
     "type": "Polygon",
@@ -128698,7 +133381,8 @@
     "area_m2": 40.9,
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)"
+    "carried_to_c1927": "HB27-S30-A0304",
+    "wall_reading": "The square footprint remains beside the garage. The revision labels an office."
    },
    "geometry": {
     "type": "Polygon",
@@ -137595,7 +142279,8 @@
     "area_m2": 70.0,
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)"
+    "carried_to_c1927": "HB27-S30-A0360",
+    "wall_reading": "The two adjoining bays retain the same stepped division and exterior walls."
    },
    "geometry": {
     "type": "Polygon",
@@ -137691,7 +142376,8 @@
     "area_m2": 79.4,
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)"
+    "carried_to_c1927": "HB27-S30-A0361",
+    "wall_reading": "The two adjoining bays retain the same stepped division and exterior walls."
    },
    "geometry": {
     "type": "Polygon",
@@ -139859,7 +144545,8 @@
     "area_m2": 673.9,
     "valid_from": "1918-05",
     "valid_to": "1918-05",
-    "carried_to_c1927": "not evaluated (outside the pilot blocks)"
+    "carried_to_c1927": "HB27-S30-A0384",
+    "wall_reading": "The long machine shop retains the same two side walls and recessed corners."
    },
    "geometry": {
     "type": "Polygon",

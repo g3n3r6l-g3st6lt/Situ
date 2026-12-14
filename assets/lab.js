@@ -142,7 +142,7 @@
   ];
   const state = {
     era: "now",                      // "now", "1912" or "compare" (1912 above, today below, moving together)
-    hmeasure: "nach", hradius: "800", hbld: "1912", hdirectory: "directory1927", hstreets: "segments", hlabels: "none",
+    hmeasure: "nach", hradius: "800", hbld: "1912", hdirectory: "directory1927", hcontext: "atlas", hstreets: "segments", hlabels: "none",
     tab: "s1",
     s1try: "details", s1mode: "walk", reachStart: null, reachStep: 0, routeA: null, routeB: null, routeSlack: 2,
     s2net: "ped", s2measure: "NACH", s2radius: 2, s2view: "one",
@@ -250,10 +250,10 @@
     e.addEventListener("pointermove", ev => pmap.tip(ev, `${esc(b.occupant || b.use_raw || id)}<br><span>${yr === "c1927" ? "carried to c1927" : yr} · ${esc(b.construction || "construction unknown")}${b.storeys_raw || b.storeys ? " · " + esc(b.storeys_raw || b.storeys) + " storeys" : ""}</span>`));
     e.addEventListener("pointerleave", () => pmap.untip());
     e.addEventListener("click", () => { if (!pmap.wasDrag()) select({ kind: "hbld", id }); });
-    if (yr === "c1927") {
+    if (yr === "c1927" || yr === "1912") {
       e.setAttribute("role", "button");
-      e.setAttribute("aria-label", "Inferred outline " + id + " · " + b.block_id);
-      e.setAttribute("tabindex", "0");
+      e.setAttribute("aria-label", yr === "1912" ? "1912 atlas " + id : "Inferred outline " + id + " · " + b.block_id);
+      e.setAttribute("tabindex", yr === "1912" ? "-1" : "0");
       e.addEventListener("keydown", ev => {
         if (ev.key === "Enter" || ev.key === " ") {
           ev.preventDefault();
@@ -417,7 +417,9 @@
     h1Layer.style.display = on1 && !otherPeriod ? "" : "none";
     $(".lab-pmap .lab-maptag").textContent = otherPeriod ? archiveLabels[archive] : state.tab === "s4" ? state.hbld : "1912";
     hbLayer.style.display = onb ? "" : "none";
-    if (onb) Object.values(hbRec).forEach(b => hbEl[b.id].setAttribute("class", b.year !== year ? "lab-hbld off" :
+    const context = year === "c1927" && state.hcontext === "atlas";
+    if (onb) Object.values(hbRec).forEach(b => hbEl[b.id].setAttribute("class", context && b.year === "1912" ?
+      "lab-hbld atlas-context" + (state.pick?.kind === "hbld" && state.pick.id === b.id ? " picked" : "") : b.year !== year ? "lab-hbld off" :
       "lab-hbld " + (state.tab !== "s4" ? "ov" : HB_COL[b.construction] || "unknown") + (b.nested_in ? " nested" : "") + (state.pick && state.pick.kind === "hbld" && state.pick.id === b.id ? " picked" : "")));
     h2Layer.style.display = on2 ? "" : "none";
     $(".lab-pmap").hidden = !past(); $(".lab-map").hidden = state.era === "1912";
@@ -1195,7 +1197,8 @@
       html += '<h3 class="lab-s">Possible matches in Lovell’s 1927 directory</h3><ul>';
       for (const entry of b.lovell1927) {
         html += `<li>${esc(entry.number)} ${esc(entry.street)} · ${esc(entry.name || "No name printed")}
-          <br><span class="sub">${esc(entry.item_id)} · PDF p. ${esc(entry.pdf_page)}${entry.vl_id ? " · " + esc(entry.vl_id) : ""}</span></li>`;
+          <br><span class="sub">${esc(entry.item_id)} · PDF p. ${esc(entry.pdf_page)}${entry.vl_id ? " · " + esc(entry.vl_id) : ""}</span>
+          ${(entry.links || []).map(link => `<br><span class="sub">1918 № ${esc(link.number_1918)} → 1927 ${esc(link.window_1927)} · ${esc(link.rule_id)} · ${esc(link.rule_status)}</span>`).join("")}</li>`;
       }
       html += '</ul><p class="sub">Machine transcriptions. A listing gives an address. The plans provide the wall evidence.</p>';
     }
@@ -1213,6 +1216,19 @@
       ${b.block_id === "Block 198" ? "<p>Lovell’s 1927 directory names Haymarket Square on St Paul West (POUZ, PDF p. 92). The listing identifies the square only.</p>" : ""}
       ${b.block_id === "Block 214" ? "<p>The southwest part of this block extends beyond the alignment controls.</p>" : ""}
       <p><a href="h4-buildings.html">How the outlines were inferred</a></p>`;
+  }
+  function atlasEvidence(b) {
+    const r = b.boundary_review;
+    if (!r) return "";
+    const candidates = r.overlaps["1918"].map(id => hbRec[id]).filter(o => o?.lovell1927?.length);
+    return `<h3 class="lab-s">Across the study area · 1912 atlas</h3>
+      <p>${esc(b.item_id)} · The grey outline dates to 1912. Its shape in 1927 remains open.</p>
+      <p>${r.overlaps["1918"].length} overlapping 1918 traces · ${r.overlaps.c1927.length} inferred c1927 outlines. Small shifts between plans can place adjacent buildings over one another.</p>
+      ${r.overlaps.c1927.map(id => `<p class="sub">${esc(id)} · ${esc(hbRec[id].basis)}</p>`).join("")}
+      ${candidates.length ? '<h3 class="lab-s">Directory evidence on overlapping 1918 traces</h3>' + candidates.map(o => '<p>' + esc(o.id) + '</p>' + directoryHTML(o)).join("") : ""}
+      <h3 class="lab-s">February 1940 · machine comparison</h3>
+      ${r.comparisons.length ? r.comparisons.map(c => `<p>Sheet ${c.sheet} · ${(100*c.cover).toFixed(1)}% colour inside the projected outline. Alignment error ${c.loo_m} m (leave-one-out RMS).${c.sheet === 30 ? " This measures the 1918 fit only. The additional error from aligning the 1940 scan is unknown." : ""}</p>`).join("") +
+      '<p class="sub">The scan can include margins or later construction. Colour alone cannot establish whether the walls survived.</p>' : '<p>No usable scan comparison here. The 1927 footprint remains unknown.</p>'}`;
   }
   function hbldHTML(b) {
     if (b.decision === "D045") return historicalWallHTML(b);
@@ -1244,7 +1260,8 @@
       h += `<p>February 1940 machine comparison (D045): <b>${esc(s.reading)}</b>. Colour covers ${(100*s.cover).toFixed(1)}% of the 1918 outline. New colour covers ${(100*s.grow).toFixed(1)}% of the adjacent ground tested. ${b.carry?.decision === "D045" ? "The wall comparison is recorded above." : "Building continuity requires a boundary check on the plans."}</p>`;
     }
     if (b.screen_pending) h += '<p>The outline was repaired. Its February 1940 comparison awaits recalculation.</p>';
-    if (b.year === "1912") h += `<p class="sub">Carried to c1927: ${esc(b.carried_to_c1927 || "no")}. The 1912 outlines are compared with 1918, not carried directly.</p>`;
+    if (b.year === "1912") h += atlasEvidence(b) + `<p class="sub">Carried to c1927: ${esc(b.carried_to_c1927 || "no")}. The 1912 outlines are compared with 1918, not carried directly.</p>`;
+    if (b.year === "c1927" && hbRec[b.footprint_1918]?.lovell1927) h += directoryHTML(hbRec[b.footprint_1918]);
     if (b.year === "c1927") h += `<p>Storeys: ${b.storeys ? `<b>${esc(b.storeys)}</b> <span class="sub">from 1918</span>` : `<span class="warn">unknown</span>`}</p>
       <p>Why it is carried: ${esc(b.basis)} <span class="sub">(${esc(b.strength)})</span></p>${b.addresses_1927 ? `<p class="sub">1927 directory: ${esc(b.addresses_1927)}</p>` : ""}
       ${b.use_1927 ? `<p>Recorded 1927 use or identity: ${esc(b.use_1927)}</p>` : ""}
@@ -1505,11 +1522,13 @@
       const B = M.buildings, b = B[state.hbld];
       h += seg2("hbld", [["1912", "1912 atlas"], ["1918", "May 1918 plan"], ["c1927", "carried to c1927"]]) +
         (state.hbld === "c1927" ? seg2("hdirectory", [["directory1927", "With directory"], ["none", "Outlines only"]]) +
-          `<p class="sub">${b.outlines} inferred outlines on ${b.block_count} blocks · ${b.m2.toLocaleString("en")} m². ${state.hdirectory === "directory1927" ? "Gold points locate " + H.archive.directory1927.length + " possible matches to Lovell’s directory on the 1918 plan." : "Select an outline to read the wall evidence."}</p>`
+          seg2("hcontext", [["atlas","1912 context"],["off","Hide 1912"]]) +
+          (state.hcontext === "atlas" ? `<p class="sub">Grey shows the ${B["1912"].outlines.toLocaleString("en")} outlines from 1912 across the boundary. Select one to inspect later evidence. Colour shows inferred c1927 walls.</p>` : "") +
+          `<p class="sub">${b.outlines} inferred outlines on ${b.block_count} blocks · ${b.m2.toLocaleString("en")} m². ${state.hdirectory === "directory1927" ? "Gold points locate " + H.archive.directory1927.length + " locations on the 1918 plan with possible Lovell matches." : "Select an outline to read the wall evidence."}</p>`
           : `<p class="sub">${b.outlines.toLocaleString("en")} outlines, ${b.m2.toLocaleString("en")} m², ${state.hbld === "1912" ? "across the study area, plate by plate (D042)" : "on sheets 27, 28 and 30 (D043). Sheet 30 covers blocks 212 to 217 south of Ottawa"}. In the ${B.blocks.length} pilot blocks (${B.blocks.map(esc).join("; ")}) the two years are also compared${state.hbld === "1918" ? ", and storeys, uses and numbers read" : ""}.</p>`) +
         (state.hbld === "1912" ? `<p class="sub">Construction from the fill colour: pink brick or stone, yellow frame. This atlas does not tell brick from stone.</p>`
          : state.hbld === "1918" ? `<p class="sub">Storey readings are available for ${B["1918"].with_storeys} outlines. ${B["1918"].nested} outlines sit inside a larger one (additions, yard sheds).</p>`
-         : `<p class="sub">The pilot compares ${b.carried} outlines with the 1949 plans (D039). The other ${b.outlines - b.carried} follow walls drawn in 1918 and again in February 1940 (D045, machine readings). Blank areas remain unresolved.</p>`) +
+         : `<p class="sub">The pilot compares ${b.carried} outlines with the 1949 plans (D039). The other ${b.outlines - b.carried} follow walls drawn in 1918 and again in February 1940 (D045, machine readings). Coverage remains partial.</p>`) +
         (state.era === "compare" ? `<p class="sub">Below: today's buildings (S4), in grey.</p>` : "");
     } else if (t === "s2") h += seg2("hmeasure", [["nach", "choice"], ["nain", "integration"]]) + seg2("hradius", [["400", "400 m"], ["800", "800 m"]]) +
       `<p class="sub">${M.reported.segments} segments inside the study area and its halo carry values (${M.reported.km} km). The ring beyond the halo is analysed so they have a city around them, and is not reported.${state.era === "compare" ? " To set like beside like, Compare colours only the streets inside the study area, in both eras, each ranked among its own; the rest is drawn faint as context. Each era was analysed with its own city around it, so a rank compares a street's place in its own network." : ""}</p>`;
@@ -1988,7 +2007,7 @@
     const group = b.closest(".lab-seg");
     if (group) {
       state[group.dataset.key] = b.dataset.v;
-      if (["hstreets","hlabels","hbld","hdirectory"].includes(group.dataset.key)) state.pick = null;
+      if (["hstreets","hlabels","hbld","hdirectory","hcontext"].includes(group.dataset.key)) state.pick = null;
       if (group.dataset.key === "s2net" && state.s2radius > RADII[state.s2net].length - 1) state.s2radius = RADII[state.s2net].length - 1;
       if (group.dataset.key === "s1mode") state.reachStep = 0;
       if (group.dataset.key === "s8tool") stopWalk();

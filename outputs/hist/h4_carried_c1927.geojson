@@ -5696,237 +5696,6 @@
     "coordinates": [
      [
       [
-       299938.71383038256,
-       5039482.912149907
-      ],
-      [
-       299951.1688702829,
-       5039475.530849532
-      ],
-      [
-       299953.0420028147,
-       5039474.5436728895
-      ],
-      [
-       299953.352541244,
-       5039475.022143163
-      ],
-      [
-       299956.3702965575,
-       5039473.548479341
-      ],
-      [
-       299956.4085763202,
-       5039473.178052468
-      ],
-      [
-       299956.14372405026,
-       5039472.675504716
-      ],
-      [
-       299964.35982633,
-       5039467.995209087
-      ],
-      [
-       299964.5018224056,
-       5039468.153876245
-      ],
-      [
-       299965.66558506864,
-       5039467.48217563
-      ],
-      [
-       299967.6498135493,
-       5039471.690239884
-      ],
-      [
-       299967.2843242748,
-       5039471.882859717
-      ],
-      [
-       299967.2676531923,
-       5039472.183522951
-      ],
-      [
-       299966.9021639178,
-       5039472.376142783
-      ],
-      [
-       299966.78424532124,
-       5039472.263161784
-      ],
-      [
-       299966.6811395178,
-       5039472.842879572
-      ],
-      [
-       299967.52138248703,
-       5039474.32644535
-      ],
-      [
-       299967.9399643174,
-       5039474.4560974315
-      ],
-      [
-       299967.84118560224,
-       5039474.157902996
-      ],
-      [
-       299968.20667487674,
-       5039473.965283164
-      ],
-      [
-       299968.76478398393,
-       5039474.138152606
-      ],
-      [
-       299970.11806041055,
-       5039476.927477122
-      ],
-      [
-       299969.4784541802,
-       5039477.26456183
-      ],
-      [
-       299969.57723289536,
-       5039477.562756265
-      ],
-      [
-       299964.8450122082,
-       5039479.881600654
-      ],
-      [
-       299964.8956359653,
-       5039480.08842277
-      ],
-      [
-       299961.72168229247,
-       5039481.819532465
-      ],
-      [
-       299961.4833763005,
-       5039481.47812067
-      ],
-      [
-       299959.9300468838,
-       5039482.296754959
-      ],
-      [
-       299959.66766341275,
-       5039481.909657004
-      ],
-      [
-       299959.65592992795,
-       5039482.441219834
-      ],
-      [
-       299959.0163236976,
-       5039482.778304541
-      ],
-      [
-       299959.1657261698,
-       5039483.283321092
-      ],
-      [
-       299958.29522034404,
-       5039483.625343397
-      ],
-      [
-       299957.95874614635,
-       5039484.094548984
-      ],
-      [
-       299949.600647791,
-       5039488.6161774555
-      ],
-      [
-       299949.21601863514,
-       5039488.994010724
-      ],
-      [
-       299946.58536127635,
-       5039490.205291075
-      ],
-      [
-       299945.4697535715,
-       5039490.96836401
-      ],
-      [
-       299945.09192030266,
-       5039490.583734853
-      ],
-      [
-       299945.03203185974,
-       5039491.023925364
-      ],
-      [
-       299944.3924256293,
-       5039491.361010071
-      ],
-      [
-       299944.3998320259,
-       5039491.707359464
-      ],
-      [
-       299943.80591195484,
-       5039492.020366693
-      ],
-      [
-       299943.5725435606,
-       5039491.909854492
-      ],
-      [
-       299941.1117030959,
-       5039487.018966647
-      ],
-      [
-       299939.62630578905,
-       5039484.5327741625
-      ],
-      [
-       299941.29261620453,
-       5039483.5962212775
-      ],
-      [
-       299939.5324646716,
-       5039484.465479324
-      ],
-      [
-       299938.71383038256,
-       5039482.912149907
-      ]
-     ]
-    ]
-   },
-   "properties": {
-    "building_id": "HB27-S27-A0100",
-    "footprint_1918": "ITM-PAI1918-S27-A0100",
-    "source_traces": [
-     "ITM-PAI1918-S27-A0100"
-    ],
-    "block_id": "Block 190",
-    "scope": "area",
-    "decision": "D045",
-    "item_id": "ITM-USB1940-S27",
-    "area_m2": 318.5,
-    "construction": "stone or concrete",
-    "basis": "The narrow outer section retains its long edge and end walls. Its internal use changed.",
-    "strength": "machine wall reading, pending review",
-    "storeys": null,
-    "use_1927": null,
-    "addresses_1927": null,
-    "lovell1927": [],
-    "valid_from": "1926",
-    "valid_to": "1928"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
        299974.263295704,
        5039352.096036459
       ],
@@ -6074,7 +5843,43 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "222",
+      "name": "Phelan J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "222a",
+      "name": "Belisle P",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "224",
+      "name": "Phelan Ed",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "224a",
+      "name": "Dubois Louis",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "224b",
+      "name": "Cook Herbert",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -6153,7 +5958,43 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "230",
+      "name": "Kay John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "232",
+      "name": "O’Donnell Mrs Annie wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "234",
+      "name": "Barre Omer",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "234",
+      "name": "Groves John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "236",
+      "name": "Bissonnette Jos",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -6276,7 +6117,29 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "265",
+      "name": "Mahoney D",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "267",
+      "name": "Condan Mrs Mary wid John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "269",
+      "name": "Lynch J J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -6367,7 +6230,29 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "259",
+      "name": "Quinn John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "261",
+      "name": "Cannon Richard",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "263",
+      "name": "Wickham James",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11038,7 +10923,15 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "218",
+      "name": "Gibson J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11140,7 +11033,15 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "281",
+      "name": "Leboeuf Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11191,7 +11092,15 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "329",
+      "name": "Tougas & Tougas Ltee",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11494,7 +11403,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "310",
+      "name": "Green Michael",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "312",
+      "name": "McKeown James",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11561,7 +11485,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "306",
+      "name": "Downes Mrs S wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "308",
+      "name": "McCaffrey John G",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11644,7 +11583,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "300",
+      "name": "Colligan M",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "302",
+      "name": "Hartford Mrs I wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11766,7 +11720,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "292",
+      "name": "Ryan Jos",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "294",
+      "name": "Horan Mrs R wid H",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11817,7 +11786,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "296",
+      "name": "Kinsella Peter",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "298",
+      "name": "Tibbey Mrs wid H G",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11880,7 +11864,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "266",
+      "name": "Lynch Pat",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "268",
+      "name": "McCrea Geo",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -11955,7 +11954,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "276",
+      "name": "Poirier Mrs E wid I",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "280",
+      "name": "Parent Francois",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12054,7 +12068,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "288",
+      "name": "Monteith John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "290",
+      "name": "Slider Wm",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12196,7 +12225,29 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "409",
+      "name": "Kinsella Edw",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "411",
+      "name": "Jolicoeur J B",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "411",
+      "name": "Martin Mrs L wid Pierre",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12247,7 +12298,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "389",
+      "name": "Roy Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "391",
+      "name": "Scullion Felix",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12326,7 +12392,29 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "413",
+      "name": "Charlebois Raoul",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "415",
+      "name": "Gagne Mrs A wid W",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "415",
+      "name": "Lemay Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12389,7 +12477,29 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "417",
+      "name": "Dandurand Alf",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "419",
+      "name": "Oligny Raoul",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "419",
+      "name": "Auger Joseph",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12464,7 +12574,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "405",
+      "name": "Cantin Edouard",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "407",
+      "name": "Kane M",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12543,7 +12668,29 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "393",
+      "name": "Blain Felix",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "393",
+      "name": "Hotie Miss E",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "395",
+      "name": "Barry Patrick",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12622,7 +12769,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Murray",
+      "number": "377",
+      "name": "Myrand Louis",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     },
+     {
+      "street": "Murray",
+      "number": "379",
+      "name": "Gagnon Art",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12713,7 +12875,29 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "307",
+      "name": "Golden Wm",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "309",
+      "name": "Broden John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "309",
+      "name": "Clorn James",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12764,7 +12948,16 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-061",
+      "name": "Cadieux Hilaire",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "140a"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12839,7 +13032,15 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "319",
+      "name": "McLuskie Mrs E wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12890,7 +13091,48 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-046",
+      "name": "Hibbard Albert",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "132"
+     },
+     {
+      "vl_id": "VL27-COLB-047",
+      "name": "Newman C",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "132"
+     },
+     {
+      "vl_id": "VL27-COLB-048",
+      "name": "Lepard L H",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "132a"
+     },
+     {
+      "vl_id": "VL27-COLB-049",
+      "name": "Smith Mrs E wid W",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "132b"
+     },
+     {
+      "vl_id": "VL27-COLB-051",
+      "name": "Lorge John L",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "134"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12941,7 +13183,15 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "214",
+      "name": "Murphy P",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -12992,7 +13242,16 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-039",
+      "name": "",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "128b"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -13043,7 +13302,15 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "345",
+      "name": "Murphy Patrick",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -13094,7 +13361,29 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "Young",
+      "number": "321",
+      "name": "Zinc Frank r",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "323",
+      "name": "Slobosky M",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     },
+     {
+      "street": "Young",
+      "number": "323",
+      "name": "Lalumiere A r",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -13161,7 +13450,15 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "202",
+      "name": "Geyer A",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -13240,7 +13537,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "206",
+      "name": "Dwyer Jas",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "208",
+      "name": "Julian Miss C",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -13291,7 +13603,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "210",
+      "name": "Rogers Miss J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "212",
+      "name": "Hanley John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -13711,7 +14038,22 @@
     "storeys": null,
     "use_1927": null,
     "addresses_1927": null,
-    "lovell1927": [],
+    "lovell1927": [
+     {
+      "street": "William",
+      "number": "243",
+      "name": "Frontenac Ink Works Ltd",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     },
+     {
+      "street": "William",
+      "number": "243",
+      "name": "Kiely Martin",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+     }
+    ],
     "valid_from": "1926",
     "valid_to": "1928"
    }
@@ -18295,6 +18637,1901 @@
       "pdf_page": "107"
      }
     ],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       299879.2547960437,
+       5039471.108739102
+      ],
+      [
+       299878.08240596496,
+       5039469.2164666895
+      ],
+      [
+       299878.0219070125,
+       5039468.547845382
+      ],
+      [
+       299876.7241919406,
+       5039466.196242577
+      ],
+      [
+       299890.3145899367,
+       5039458.975467649
+      ],
+      [
+       299892.8933489979,
+       5039463.979336494
+      ],
+      [
+       299879.2547960437,
+       5039471.108739102
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S27-A0109",
+    "footprint_1918": "ITM-PAI1918-S27-A0109",
+    "source_traces": [
+     "ITM-PAI1918-S27-A0109"
+    ],
+    "block_id": "Block 189",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S27",
+    "area_m2": 86.0,
+    "construction": "frame",
+    "basis": "Both drawings show the same paired shop front, central division and rear line.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [
+     {
+      "number": "502",
+      "street": "Notre Dame West",
+      "name": "Black & White",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+     }
+    ],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       299874.6942773007,
+       5039462.012255802
+      ],
+      [
+       299875.5623143276,
+       5039461.554783699
+      ],
+      [
+       299875.6487490485,
+       5039461.275729146
+      ],
+      [
+       299875.23696310516,
+       5039460.38361464
+      ],
+      [
+       299878.0744425803,
+       5039459.121710531
+      ],
+      [
+       299884.08093813044,
+       5039455.897797133
+      ],
+      [
+       299887.6277874743,
+       5039454.320416997
+      ],
+      [
+       299888.7470849971,
+       5039455.890417497
+      ],
+      [
+       299890.1676562633,
+       5039458.585900896
+      ],
+      [
+       299876.555649587,
+       5039465.8764394615
+      ],
+      [
+       299874.6942773007,
+       5039462.012255802
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S27-A0113",
+    "footprint_1918": "ITM-PAI1918-S27-A0113",
+    "source_traces": [
+     "ITM-PAI1918-S27-A0113"
+    ],
+    "block_id": "Block 189",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S27",
+    "area_m2": 78.8,
+    "construction": "frame",
+    "basis": "Both drawings show the same paired shop front, central division and rear line.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [
+     {
+      "number": "506",
+      "street": "Notre Dame West",
+      "name": "Rosenbloom S",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "116"
+     }
+    ],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300041.9987974716,
+       5039381.48676031
+      ],
+      [
+       300050.9051297387,
+       5039376.6762020895
+      ],
+      [
+       300055.041518544,
+       5039384.303321896
+      ],
+      [
+       300046.0895001176,
+       5039389.137957595
+      ],
+      [
+       300043.7780621252,
+       5039384.752086301
+      ],
+      [
+       300043.98241544265,
+       5039384.586012746
+      ],
+      [
+       300043.26009107,
+       5039383.215427967
+      ],
+      [
+       300042.8655867187,
+       5039383.131462045
+      ],
+      [
+       300041.9987974716,
+       5039381.48676031
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S27-A0226",
+    "footprint_1918": "ITM-PAI1918-S27-A0226",
+    "source_traces": [
+     "ITM-PAI1918-S27-A0226"
+    ],
+    "block_id": "Block 192",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S27",
+    "area_m2": 87.5,
+    "construction": "brick",
+    "basis": "The width and ends of the two adjoining bays agree on both plans.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-057",
+      "name": "Virtue J C",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "136b"
+     },
+     {
+      "vl_id": "VL27-COLB-058",
+      "name": "Recette Miss Jeannette",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "138"
+     },
+     {
+      "vl_id": "VL27-COLB-059",
+      "name": "Kirton P L",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "138a"
+     },
+     {
+      "vl_id": "VL27-COLB-060",
+      "name": "Murray Wm",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "138b"
+     }
+    ],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300051.2706190132,
+       5039376.483582257
+      ],
+      [
+       300060.9295385095,
+       5039371.218020733
+      ],
+      [
+       300065.0443186346,
+       5039378.914904178
+      ],
+      [
+       300064.5874570415,
+       5039379.155678969
+      ],
+      [
+       300063.57867171866,
+       5039377.352310075
+      ],
+      [
+       300063.3286322419,
+       5039377.542461109
+      ],
+      [
+       300064.1954214891,
+       5039379.187162845
+      ],
+      [
+       300063.78424605523,
+       5039379.403860156
+      ],
+      [
+       300062.893379329,
+       5039377.713472262
+      ],
+      [
+       300062.61679357424,
+       5039377.742487339
+      ],
+      [
+       300063.6280476959,
+       5039379.66130603
+      ],
+      [
+       300055.3156354999,
+       5039384.1588570215
+      ],
+      [
+       300051.2706190132,
+       5039376.483582257
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S27-A0240",
+    "footprint_1918": "ITM-PAI1918-S27-A0240",
+    "source_traces": [
+     "ITM-PAI1918-S27-A0240"
+    ],
+    "block_id": "Block 192",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S27",
+    "area_m2": 94.6,
+    "construction": "brick",
+    "basis": "The width and ends of the two adjoining bays agree on both plans.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [
+     {
+      "vl_id": "VL27-COLB-052",
+      "name": "Mann William",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "134a"
+     },
+     {
+      "vl_id": "VL27-COLB-053",
+      "name": "Flint F",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "134b"
+     },
+     {
+      "vl_id": "VL27-COLB-055",
+      "name": "Lartigue A J",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "136"
+     },
+     {
+      "vl_id": "VL27-COLB-056",
+      "name": "Higginson R M",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "117",
+      "street": "Colborne",
+      "number": "136a"
+     }
+    ],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       299984.68219885265,
+       5039547.650128445
+      ],
+      [
+       299999.4005485479,
+       5039540.243529571
+      ],
+      [
+       300007.0170488457,
+       5039556.135517125
+      ],
+      [
+       300006.60587341187,
+       5039556.352214437
+      ],
+      [
+       300006.32435005944,
+       5039556.150329919
+      ],
+      [
+       300006.2619928176,
+       5039556.475070631
+      ],
+      [
+       300004.8673305592,
+       5039557.151708844
+      ],
+      [
+       300005.63780989,
+       5039558.613665942
+      ],
+      [
+       300006.224934074,
+       5039559.063121139
+      ],
+      [
+       300006.48978634394,
+       5039559.565668891
+      ],
+      [
+       300000.02950850903,
+       5039564.254618697
+      ],
+      [
+       299998.13476729696,
+       5039565.311558978
+      ],
+      [
+       299996.8852071833,
+       5039563.051328491
+      ],
+      [
+       299998.04339497833,
+       5039565.359713936
+      ],
+      [
+       299998.0026464168,
+       5039565.614691011
+      ],
+      [
+       299997.45441250503,
+       5039565.90362076
+      ],
+      [
+       299984.68219885265,
+       5039547.650128445
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S27-A0028",
+    "footprint_1918": "ITM-PAI1918-S27-A0028",
+    "source_traces": [
+     "ITM-PAI1918-S27-A0028"
+    ],
+    "block_id": "Block 190",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S27",
+    "area_m2": 305.4,
+    "construction": "frame",
+    "basis": "The bottle storage building retains the same sloping rear edge and flanking walls.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       299962.623328461,
+       5039655.575505428
+      ],
+      [
+       299965.5946745267,
+       5039653.488737076
+      ],
+      [
+       299966.1515999169,
+       5039654.5518282065
+      ],
+      [
+       299966.4531421854,
+       5039654.452764676
+      ],
+      [
+       299966.2087937701,
+       5039653.873894286
+      ],
+      [
+       299966.3672580955,
+       5039653.614159488
+      ],
+      [
+       299968.26454053074,
+       5039652.738036299
+      ],
+      [
+       299968.09724844026,
+       5039652.531143679
+      ],
+      [
+       299967.5623924629,
+       5039652.634621093
+      ],
+      [
+       299967.45891504944,
+       5039652.099765115
+      ],
+      [
+       299972.2284800196,
+       5039648.835331306
+      ],
+      [
+       299973.91243563115,
+       5039651.48754178
+      ],
+      [
+       299974.3130414305,
+       5039651.690020517
+      ],
+      [
+       299972.5498225529,
+       5039648.54917542
+      ],
+      [
+       299975.8909394467,
+       5039646.268693889
+      ],
+      [
+       299977.0510115806,
+       5039648.370662003
+      ],
+      [
+       299977.381181879,
+       5039648.551133534
+      ],
+      [
+       299977.75095270714,
+       5039648.357420355
+      ],
+      [
+       299978.9660739597,
+       5039650.901801739
+      ],
+      [
+       299978.528074572,
+       5039651.190164567
+      ],
+      [
+       299979.3997838784,
+       5039652.854133293
+      ],
+      [
+       299976.586902138,
+       5039654.681166848
+      ],
+      [
+       299975.2881659436,
+       5039652.651841176
+      ],
+      [
+       299975.0548522347,
+       5039652.656255058
+      ],
+      [
+       299976.31178095826,
+       5039654.943108587
+      ],
+      [
+       299975.2971181223,
+       5039655.592476684
+      ],
+      [
+       299974.4011946685,
+       5039653.882286604
+      ],
+      [
+       299973.17730785755,
+       5039652.108281847
+      ],
+      [
+       299972.5367675254,
+       5039651.5602464285
+      ],
+      [
+       299974.73363411496,
+       5039655.416419035
+      ],
+      [
+       299975.05939053086,
+       5039655.363576857
+      ],
+      [
+       299975.25310371007,
+       5039655.733347686
+      ],
+      [
+       299966.2906372181,
+       5039661.901210035
+      ],
+      [
+       299965.00287352334,
+       5039659.21816459
+      ],
+      [
+       299962.623328461,
+       5039655.575505428
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S28-A0098",
+    "footprint_1918": "ITM-PAI1918-S28-A0098",
+    "source_traces": [
+     "ITM-PAI1918-S28-A0098"
+    ],
+    "block_id": "Block 195",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S28",
+    "area_m2": 113.8,
+    "construction": "brick",
+    "basis": "The side wall between the two frontages, back lines and narrow rear extension agree on the two plans.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [
+     {
+      "street": "Chaboillez Square",
+      "number": "2",
+      "name": "Central Tavern",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "91"
+     }
+    ],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       299956.4842185549,
+       5039649.366582089
+      ],
+      [
+       299960.884012697,
+       5039646.295861458
+      ],
+      [
+       299961.5377946767,
+       5039647.543838003
+      ],
+      [
+       299961.7931155917,
+       5039647.46898862
+      ],
+      [
+       299961.2515765838,
+       5039645.985491425
+      ],
+      [
+       299971.2066987056,
+       5039639.238696478
+      ],
+      [
+       299971.82516962476,
+       5039638.620163353
+      ],
+      [
+       299976.7598197441,
+       5039635.445965309
+      ],
+      [
+       299979.9318108467,
+       5039640.263958573
+      ],
+      [
+       299979.26270469144,
+       5039640.673392138
+      ],
+      [
+       299979.26711857406,
+       5039640.906705847
+      ],
+      [
+       299980.16953843815,
+       5039640.4928584
+      ],
+      [
+       299981.2041259525,
+       5039642.130406038
+      ],
+      [
+       299979.47192866646,
+       5039643.096764992
+      ],
+      [
+       299979.6458415808,
+       5039643.653628176
+      ],
+      [
+       299979.1836280457,
+       5039643.89576965
+      ],
+      [
+       299979.0405501026,
+       5039643.735098383
+      ],
+      [
+       299977.5614667902,
+       5039644.5099511
+      ],
+      [
+       299972.769894614,
+       5039647.844820411
+      ],
+      [
+       299972.50574593386,
+       5039647.453042377
+      ],
+      [
+       299971.8564400434,
+       5039647.6753835855
+      ],
+      [
+       299970.12865663995,
+       5039648.875056249
+      ],
+      [
+       299970.54906270414,
+       5039648.890442631
+      ],
+      [
+       299970.74277588335,
+       5039649.26021346
+      ],
+      [
+       299963.02828593616,
+       5039654.77429383
+      ],
+      [
+       299962.0290094825,
+       5039655.003255863
+      ],
+      [
+       299960.968125293,
+       5039655.6768381065
+      ],
+      [
+       299960.65334137675,
+       5039655.075960511
+      ],
+      [
+       299961.1595693241,
+       5039654.692948035
+      ],
+      [
+       299961.2894056195,
+       5039654.153678176
+      ],
+      [
+       299958.9494610868,
+       5039650.136834303
+      ],
+      [
+       299958.50042699266,
+       5039649.841912858
+      ],
+      [
+       299957.82470001356,
+       5039649.901375859
+      ],
+      [
+       299957.08736529865,
+       5039650.405459072
+      ],
+      [
+       299956.4842185549,
+       5039649.366582089
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S28-A0104",
+    "footprint_1918": "ITM-PAI1918-S28-A0104",
+    "source_traces": [
+     "ITM-PAI1918-S28-A0104"
+    ],
+    "block_id": "Block 195",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S28",
+    "area_m2": 187.2,
+    "construction": "brick",
+    "basis": "The side wall between the two frontages, back lines and narrow rear extension agree on the two plans.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [
+     {
+      "street": "Chaboillez Square",
+      "number": "4",
+      "name": "Martin A Ltd",
+      "item_id": "ITM-LOVELL1927-AFIE",
+      "pdf_page": "91"
+     }
+    ],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300150.96025431325,
+       5039317.64117304
+      ],
+      [
+       300152.3245683916,
+       5039320.062474643
+      ],
+      [
+       300154.21316688973,
+       5039319.100348545
+      ],
+      [
+       300152.39783763525,
+       5039320.198356466
+      ],
+      [
+       300158.0572355371,
+       5039330.476232613
+      ],
+      [
+       300163.8038310096,
+       5039327.195234572
+      ],
+      [
+       300157.0529251879,
+       5039314.3486295
+      ],
+      [
+       300150.96025431325,
+       5039317.64117304
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S30-A0091",
+    "footprint_1918": "ITM-PAI1918-S30-A0091",
+    "source_traces": [
+     "ITM-PAI1918-S30-A0091"
+    ],
+    "block_id": "Block 213",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S30",
+    "area_m2": 98.5,
+    "construction": "brick",
+    "basis": "The front and rear lines and the two end walls recur. Internal divisions are approximate.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [
+     {
+      "street": "Ottawa",
+      "number": "150",
+      "name": "Nolan Lawrence",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+     },
+     {
+      "street": "Ottawa",
+      "number": "152",
+      "name": "Elvert Mrs K wid T",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+     },
+     {
+      "street": "Ottawa",
+      "number": "154",
+      "name": "McGowan Geo",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+     },
+     {
+      "street": "Ottawa",
+      "number": "156",
+      "name": "Simmons Wm",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "127"
+     }
+    ],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300163.7199148905,
+       5039292.84703394
+      ],
+      [
+       300167.54257957975,
+       5039290.898210525
+      ],
+      [
+       300166.7433748385,
+       5039289.633828672
+      ],
+      [
+       300166.0603023606,
+       5039287.60477854
+      ],
+      [
+       300165.7596946515,
+       5039287.591752819
+      ],
+      [
+       300165.18029764114,
+       5039286.735016436
+      ],
+      [
+       300165.2922776392,
+       5039286.616008834
+      ],
+      [
+       300164.803816015,
+       5039285.710130011
+      ],
+      [
+       300164.39875904244,
+       5039285.285610319
+      ],
+      [
+       300164.18648204615,
+       5039284.347463275
+      ],
+      [
+       300163.6525527289,
+       5039283.466155672
+      ],
+      [
+       300163.2997203881,
+       5039283.247382966
+      ],
+      [
+       300162.0086755533,
+       5039280.961963187
+      ],
+      [
+       300162.1206555514,
+       5039280.842955585
+      ],
+      [
+       300161.8764247393,
+       5039280.390016172
+      ],
+      [
+       300157.7178200558,
+       5039282.695862395
+      ],
+      [
+       300157.66144315875,
+       5039283.135776086
+      ],
+      [
+       300159.92265430326,
+       5039287.002635307
+      ],
+      [
+       300160.54674521077,
+       5039288.595620247
+      ],
+      [
+       300160.80188522674,
+       5039288.6332171885
+      ],
+      [
+       300162.48369936086,
+       5039291.643340027
+      ],
+      [
+       300162.9872224542,
+       5039291.488215704
+      ],
+      [
+       300163.7199148905,
+       5039292.84703394
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S30-A0102",
+    "footprint_1918": "ITM-PAI1918-S30-A0102",
+    "source_traces": [
+     "ITM-PAI1918-S30-A0102"
+    ],
+    "block_id": "Block 213",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S30",
+    "area_m2": 57.0,
+    "construction": "frame",
+    "basis": "The front and rear lines and the two end walls recur. Internal divisions are approximate.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300343.5198245066,
+       5039247.564055036
+      ],
+      [
+       300348.7940769056,
+       5039244.713793463
+      ],
+      [
+       300348.3300383626,
+       5039243.853208581
+      ],
+      [
+       300348.1447891209,
+       5039243.83633436
+      ],
+      [
+       300347.5781321919,
+       5039244.201054167
+      ],
+      [
+       300347.58488913055,
+       5039244.431372372
+      ],
+      [
+       300346.2208583377,
+       5039245.168508986
+      ],
+      [
+       300345.68615522445,
+       5039245.048021162
+      ],
+      [
+       300345.2314782935,
+       5039245.293733366
+      ],
+      [
+       300345.3847737194,
+       5039245.795815219
+      ],
+      [
+       300345.0950752142,
+       5039245.367447028
+      ],
+      [
+       300343.7765121145,
+       5039246.08001242
+      ],
+      [
+       300343.60892901535,
+       5039245.878113935
+      ],
+      [
+       300344.9729598082,
+       5039245.140977322
+      ],
+      [
+       300344.18466427084,
+       5039243.461252999
+      ],
+      [
+       300344.3909581244,
+       5039243.408262058
+      ],
+      [
+       300345.29461212916,
+       5039245.084137881
+      ],
+      [
+       300348.18349987536,
+       5039243.581444934
+      ],
+      [
+       300347.32193509437,
+       5039241.765838787
+      ],
+      [
+       300347.83221512643,
+       5039241.841032671
+      ],
+      [
+       300348.7449474576,
+       5039241.464767365
+      ],
+      [
+       300348.595030501,
+       5039241.077844615
+      ],
+      [
+       300350.32280283864,
+       5039240.144138237
+      ],
+      [
+       300350.4693413259,
+       5039240.415901884
+      ],
+      [
+       300350.19653516734,
+       5039240.563329208
+      ],
+      [
+       300350.84504915605,
+       5039242.201608089
+      ],
+      [
+       300351.3241491682,
+       5039242.001189826
+      ],
+      [
+       300351.88588003605,
+       5039243.042950473
+      ],
+      [
+       300355.11408624577,
+       5039241.298393821
+      ],
+      [
+       300350.3185745127,
+       5039230.553664485
+      ],
+      [
+       300349.699692952,
+       5039230.712637307
+      ],
+      [
+       300349.5456237301,
+       5039230.9713752335
+      ],
+      [
+       300349.6744960748,
+       5039231.428163145
+      ],
+      [
+       300348.8417899259,
+       5039232.17062848
+      ],
+      [
+       300345.6288524102,
+       5039225.776485775
+      ],
+      [
+       300345.9403693232,
+       5039225.3741690265
+      ],
+      [
+       300345.9302339152,
+       5039225.028691717
+      ],
+      [
+       300346.31502007187,
+       5039224.762256793
+      ],
+      [
+       300346.26279544015,
+       5039224.556509808
+      ],
+      [
+       300347.3295969932,
+       5039223.921506575
+      ],
+      [
+       300342.95265611005,
+       5039214.061933342
+      ],
+      [
+       300338.56671296107,
+       5039216.490635668
+      ],
+      [
+       300338.74105299887,
+       5039216.922852359
+      ],
+      [
+       300337.4014452872,
+       5039217.7052829135
+      ],
+      [
+       300336.55522526096,
+       5039217.987111838
+      ],
+      [
+       300336.3632190806,
+       5039217.739919411
+      ],
+      [
+       300331.49817591946,
+       5039220.369039999
+      ],
+      [
+       300333.9363317751,
+       5039225.544094792
+      ],
+      [
+       300336.59014309634,
+       5039231.772455731
+      ],
+      [
+       300336.84190464305,
+       5039231.694893571
+      ],
+      [
+       300337.494570897,
+       5039232.687511777
+      ],
+      [
+       300337.5745970793,
+       5039233.0537118055
+      ],
+      [
+       300337.28074630885,
+       5039233.271004289
+      ],
+      [
+       300343.5198245066,
+       5039247.564055036
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S30-A0243",
+    "footprint_1918": "ITM-PAI1918-S30-A0243",
+    "source_traces": [
+     "ITM-PAI1918-S30-A0243"
+    ],
+    "block_id": "Block 215",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S30",
+    "area_m2": 357.4,
+    "construction": "brick",
+    "basis": "The stepped warehouse wall and the recess along the long side recur.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300269.59481402027,
+       5039357.763320029
+      ],
+      [
+       300273.12602538755,
+       5039363.985464191
+      ],
+      [
+       300278.1240931587,
+       5039361.167470839
+      ],
+      [
+       300274.5474140983,
+       5039354.969897897
+      ],
+      [
+       300269.59481402027,
+       5039357.763320029
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S30-A0304",
+    "footprint_1918": "ITM-PAI1918-S30-A0304",
+    "source_traces": [
+     "ITM-PAI1918-S30-A0304"
+    ],
+    "block_id": "Block 216",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S30",
+    "area_m2": 40.9,
+    "construction": "brick",
+    "basis": "The square footprint remains beside the garage. The revision labels an office.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300314.33112089935,
+       5039402.72540256
+      ],
+      [
+       300319.2578263649,
+       5039411.644460472
+      ],
+      [
+       300321.58005718206,
+       5039410.506487331
+      ],
+      [
+       300319.8948645786,
+       5039407.381205391
+      ],
+      [
+       300318.98551071674,
+       5039407.8726298
+      ],
+      [
+       300318.9509522276,
+       5039407.481858551
+      ],
+      [
+       300320.72419225826,
+       5039406.523580953
+      ],
+      [
+       300320.80421844055,
+       5039406.8897809815
+      ],
+      [
+       300320.1676707372,
+       5039407.233778068
+      ],
+      [
+       300320.4363246305,
+       5039407.732011421
+      ],
+      [
+       300325.616263174,
+       5039404.815733187
+      ],
+      [
+       300325.4208785243,
+       5039404.453381658
+      ],
+      [
+       300325.00829081715,
+       5039404.559363538
+      ],
+      [
+       300323.9858998757,
+       5039402.772177112
+      ],
+      [
+       300322.4682903714,
+       5039399.848793657
+      ],
+      [
+       300322.807608835,
+       5039399.606929951
+      ],
+      [
+       300322.09933947993,
+       5039398.293405658
+      ],
+      [
+       300314.33112089935,
+       5039402.72540256
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S30-A0360",
+    "footprint_1918": "ITM-PAI1918-S30-A0360",
+    "source_traces": [
+     "ITM-PAI1918-S30-A0360"
+    ],
+    "block_id": "Block 217",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S30",
+    "area_m2": 70.0,
+    "construction": "brick",
+    "basis": "The two adjoining bays retain the same stepped division and exterior walls.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300320.58286311774,
+       5039408.003775068
+      ],
+      [
+       300324.92679310363,
+       5039415.950937495
+      ],
+      [
+       300332.6563009298,
+       5039411.773830018
+      ],
+      [
+       300328.26352478145,
+       5039403.736079709
+      ],
+      [
+       300323.31092470343,
+       5039406.529501841
+      ],
+      [
+       300324.43438643904,
+       5039408.613023135
+      ],
+      [
+       300324.3712526034,
+       5039408.82261862
+      ],
+      [
+       300323.1290539311,
+       5039406.627786723
+      ],
+      [
+       300320.58286311774,
+       5039408.003775068
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S30-A0361",
+    "footprint_1918": "ITM-PAI1918-S30-A0361",
+    "source_traces": [
+     "ITM-PAI1918-S30-A0361"
+    ],
+    "block_id": "Block 217",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S30",
+    "area_m2": 79.4,
+    "construction": "brick",
+    "basis": "The two adjoining bays retain the same stepped division and exterior walls.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300332.6737388903,
+       5039380.88040247
+      ],
+      [
+       300340.62890642585,
+       5039395.415909087
+      ],
+      [
+       300341.7689772225,
+       5039394.916787678
+      ],
+      [
+       300341.82120185427,
+       5039395.122534663
+      ],
+      [
+       300340.7754449131,
+       5039395.687672734
+      ],
+      [
+       300345.7964642342,
+       5039404.672747307
+      ],
+      [
+       300369.34872925724,
+       5039391.944855114
+      ],
+      [
+       300356.4676300522,
+       5039367.729470807
+      ],
+      [
+       300355.10359925934,
+       5039368.466607421
+      ],
+      [
+       300355.02955621976,
+       5039369.091545375
+      ],
+      [
+       300354.86873005924,
+       5039369.119965095
+      ],
+      [
+       300354.67334540957,
+       5039368.757613566
+      ],
+      [
+       300353.44571769604,
+       5039369.421036518
+      ],
+      [
+       300353.57796851004,
+       5039369.992983532
+      ],
+      [
+       300352.87828697107,
+       5039370.546576104
+      ],
+      [
+       300353.9780994214,
+       5039371.823983679
+      ],
+      [
+       300354.061504073,
+       5039372.30534281
+      ],
+      [
+       300353.84092254617,
+       5039372.658517118
+      ],
+      [
+       300353.40729022713,
+       5039372.834364161
+      ],
+      [
+       300353.87132877007,
+       5039373.694949043
+      ],
+      [
+       300354.1929810911,
+       5039373.638109603
+      ],
+      [
+       300354.2906734159,
+       5039373.819285368
+      ],
+      [
+       300353.97577803355,
+       5039374.106443013
+      ],
+      [
+       300353.24984253594,
+       5039372.977942984
+      ],
+      [
+       300349.13670554553,
+       5039375.259217986
+      ],
+      [
+       300347.9857255449,
+       5039376.1736818645
+      ],
+      [
+       300347.4964901248,
+       5039376.028622819
+      ],
+      [
+       300346.6570270372,
+       5039376.540769949
+      ],
+      [
+       300346.73705321946,
+       5039376.9069699785
+      ],
+      [
+       300345.73338550207,
+       5039377.332377725
+      ],
+      [
+       300345.46733628213,
+       5039377.710123254
+      ],
+      [
+       300345.57854248426,
+       5039378.3519354295
+      ],
+      [
+       300345.2358455514,
+       5039378.478640031
+      ],
+      [
+       300344.9671916581,
+       5039377.980406678
+      ],
+      [
+       300344.6455393371,
+       5039378.037246119
+      ],
+      [
+       300339.325819245,
+       5039380.912078911
+      ],
+      [
+       300337.67469462036,
+       5039382.096826215
+      ],
+      [
+       300337.2730161171,
+       5039381.787465626
+      ],
+      [
+       300336.17059899337,
+       5039379.63407917
+      ],
+      [
+       300335.5517174326,
+       5039379.793051993
+      ],
+      [
+       300335.2199297036,
+       5039379.504414124
+      ],
+      [
+       300332.6737388903,
+       5039380.88040247
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S30-A0384",
+    "footprint_1918": "ITM-PAI1918-S30-A0384",
+    "source_traces": [
+     "ITM-PAI1918-S30-A0384"
+    ],
+    "block_id": "Block 217",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S30",
+    "area_m2": 673.9,
+    "construction": "brick",
+    "basis": "The long machine shop retains the same two side walls and recessed corners.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300133.5303818428,
+       5039235.987743767
+      ],
+      [
+       300138.1884334151,
+       5039244.408568325
+      ],
+      [
+       300139.44048420986,
+       5039243.790439315
+      ],
+      [
+       300139.7200473071,
+       5039243.873330197
+      ],
+      [
+       300142.3605519759,
+       5039242.563358515
+      ],
+      [
+       300142.1828334688,
+       5039242.01598272
+      ],
+      [
+       300142.8648488652,
+       5039241.647414413
+      ],
+      [
+       300138.2590219247,
+       5039233.43233684
+      ],
+      [
+       300133.5303818428,
+       5039235.987743767
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S30-A0015",
+    "footprint_1918": "ITM-PAI1918-S30-A0015",
+    "source_traces": [
+     "ITM-PAI1918-S30-A0015"
+    ],
+    "block_id": "Block 212",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S30",
+    "area_m2": 52.8,
+    "construction": "frame",
+    "basis": "The yard structure spans the same gap between its neighbours.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [],
+    "valid_from": "1926",
+    "valid_to": "1928"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       300181.4409496296,
+       5039222.262793867
+      ],
+      [
+       300182.83644372784,
+       5039224.959707617
+      ],
+      [
+       300183.2700760469,
+       5039224.783860574
+      ],
+      [
+       300183.6852684274,
+       5039225.553857574
+      ],
+      [
+       300183.9614530553,
+       5039225.521589354
+      ],
+      [
+       300183.75853767106,
+       5039225.689739398
+      ],
+      [
+       300184.6377685946,
+       5039227.32032128
+      ],
+      [
+       300184.25298243796,
+       5039227.586756205
+      ],
+      [
+       300190.03449574584,
+       5039238.091102058
+      ],
+      [
+       300191.08363115636,
+       5039237.64112309
+      ],
+      [
+       300191.1148111762,
+       5039237.9167352365
+      ],
+      [
+       300190.20545731427,
+       5039238.408159646
+      ],
+      [
+       300190.9137266693,
+       5039239.72168394
+      ],
+      [
+       300201.70723607537,
+       5039233.713280429
+      ],
+      [
+       300203.5537453497,
+       5039232.890884655
+      ],
+      [
+       300203.9317745677,
+       5039232.3941315245
+      ],
+      [
+       300204.46232541563,
+       5039233.160280025
+      ],
+      [
+       300215.2137455979,
+       5039227.291606836
+      ],
+      [
+       300215.50083942973,
+       5039226.843996147
+      ],
+      [
+       300215.3475440038,
+       5039226.341914293
+      ],
+      [
+       300216.16596247954,
+       5039225.899632325
+      ],
+      [
+       300206.5113146674,
+       5039208.539027135
+      ],
+      [
+       300181.4409496296,
+       5039222.262793867
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "building_id": "HB27-S30-A0054",
+    "footprint_1918": "ITM-PAI1918-S30-A0054",
+    "source_traces": [
+     "ITM-PAI1918-S30-A0054"
+    ],
+    "block_id": "Block 212",
+    "scope": "area",
+    "decision": "D045",
+    "item_id": "ITM-USB1940-S30",
+    "area_m2": 577.7,
+    "construction": "frame",
+    "basis": "The outer sides of the hay shed remain in place. The revision labels flour and grain.",
+    "strength": "machine wall reading, pending review",
+    "storeys": null,
+    "use_1927": null,
+    "addresses_1927": null,
+    "lovell1927": [],
     "valid_from": "1926",
     "valid_to": "1928"
    }

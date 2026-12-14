@@ -915,6 +915,452 @@
         "211"
       ],
       "note": "The 1940 plan gives later numbers for this frontage. The 1927 listings may refer to the same premises."
+    },
+    "ITM-PAI1918-S27-A0351": {
+      "street": "Young",
+      "numbers": "156 158",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "310",
+        "312"
+      ]
+    },
+    "ITM-PAI1918-S27-A0357": {
+      "street": "Young",
+      "numbers": "152 154",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "306",
+        "308"
+      ]
+    },
+    "ITM-PAI1918-S27-A0358": {
+      "street": "Young",
+      "numbers": "148 150",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "300",
+        "302"
+      ]
+    },
+    "ITM-PAI1918-S27-A0366": {
+      "street": "Young",
+      "numbers": "142 144 146",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "296",
+        "298"
+      ]
+    },
+    "ITM-PAI1918-S27-A0370": {
+      "street": "Young",
+      "numbers": "138 140",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "292",
+        "294"
+      ]
+    },
+    "ITM-PAI1918-S27-A0376": {
+      "street": "Young",
+      "numbers": "134 136",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "288",
+        "290"
+      ]
+    },
+    "ITM-PAI1918-S27-A0391": {
+      "street": "Young",
+      "numbers": "126A 128",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "276",
+        "280"
+      ]
+    },
+    "ITM-PAI1918-S27-A0397": {
+      "street": "Young",
+      "numbers": "122 124",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "266",
+        "268"
+      ]
+    },
+    "ITM-PAI1918-S27-A0244": {
+      "street": "Young",
+      "numbers": "155",
+      "storeys_raw": null,
+      "use_raw": "D.",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "345"
+      ]
+    },
+    "ITM-PAI1918-S27-A0276": {
+      "street": "Young",
+      "numbers": "149",
+      "storeys_raw": "2",
+      "use_raw": "D.",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "321",
+        "323"
+      ]
+    },
+    "ITM-PAI1918-S27-A0293": {
+      "street": "Young",
+      "numbers": "145",
+      "storeys_raw": "2",
+      "use_raw": "D.",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "319"
+      ]
+    },
+    "ITM-PAI1918-S27-A0305": {
+      "street": "Young",
+      "numbers": "137 139",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "307",
+        "309"
+      ]
+    },
+    "ITM-PAI1918-S27-A0182": {
+      "street": "William",
+      "numbers": "202",
+      "storeys_raw": "2",
+      "use_raw": "D.",
+      "note": "The directory retains the numbers printed on the 1918 plan.",
+      "directory_numbers": [
+        "202"
+      ]
+    },
+    "ITM-PAI1918-S27-A0207": {
+      "street": "William",
+      "numbers": "206 208",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The directory retains the numbers printed on the 1918 plan.",
+      "directory_numbers": [
+        "206",
+        "208"
+      ]
+    },
+    "ITM-PAI1918-S27-A0221": {
+      "street": "William",
+      "numbers": "210 212",
+      "storeys_raw": "2½",
+      "use_raw": "Ten’s",
+      "note": "The directory retains the numbers printed on the 1918 plan.",
+      "directory_numbers": [
+        "210",
+        "212"
+      ]
+    },
+    "ITM-PAI1918-S27-A0239": {
+      "street": "William",
+      "numbers": "214",
+      "storeys_raw": "2½",
+      "use_raw": "S.",
+      "note": "The directory retains the numbers printed on the 1918 plan.",
+      "directory_numbers": [
+        "214"
+      ]
+    },
+    "ITM-PAI1918-S27-A0289": {
+      "street": "William",
+      "numbers": "218",
+      "storeys_raw": "2",
+      "use_raw": "S.",
+      "note": "The directory retains the numbers printed on the 1918 plan.",
+      "directory_numbers": [
+        "218"
+      ]
+    },
+    "ITM-PAI1918-S27-A0338": {
+      "street": "William",
+      "numbers": "222 222a 224 224a 224b",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The directory retains the numbers printed on the 1918 plan.",
+      "directory_numbers": [
+        "222",
+        "222a",
+        "224",
+        "224a",
+        "224b"
+      ]
+    },
+    "ITM-PAI1918-S27-A0378": {
+      "street": "William",
+      "numbers": "230 232 234 236",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The directory retains the numbers printed on the 1918 plan.",
+      "directory_numbers": [
+        "230",
+        "232",
+        "234",
+        "236"
+      ]
+    },
+    "ITM-PAI1918-S27-A0352": {
+      "street": "William",
+      "numbers": "243",
+      "storeys_raw": "2",
+      "use_raw": "Machine shop / Printing",
+      "note": "The directory retains the numbers printed on the 1918 plan.",
+      "directory_numbers": [
+        "243"
+      ]
+    },
+    "ITM-PAI1918-S27-A0269": {
+      "street": "Murray",
+      "numbers": "213 215",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate. The trace covers part of the bay.",
+      "directory_numbers": [
+        "417",
+        "419"
+      ]
+    },
+    "ITM-PAI1918-S27-A0283": {
+      "street": "Murray",
+      "numbers": "209 211",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "413",
+        "415"
+      ]
+    },
+    "ITM-PAI1918-S27-A0285": {
+      "street": "Murray",
+      "numbers": "205 207",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "409",
+        "411"
+      ]
+    },
+    "ITM-PAI1918-S27-A0294": {
+      "street": "Murray",
+      "numbers": "201 203",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "405",
+        "407"
+      ]
+    },
+    "ITM-PAI1918-S27-A0312": {
+      "street": "Murray",
+      "numbers": "189 191",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "393",
+        "395"
+      ]
+    },
+    "ITM-PAI1918-S27-A0315": {
+      "street": "Murray",
+      "numbers": "185 187",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "389",
+        "391"
+      ]
+    },
+    "ITM-PAI1918-S27-A0336": {
+      "street": "Murray",
+      "numbers": "173 175",
+      "storeys_raw": "3",
+      "use_raw": "Ten’s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "377",
+        "379"
+      ]
+    },
+    "ITM-PAI1918-S27-A0215": {
+      "street": "Colborne",
+      "numbers": "140 140a",
+      "storeys_raw": "2",
+      "use_raw": "Apartments",
+      "note": "The 1927 directory retains the earlier numbering on this frontage."
+    },
+    "ITM-PAI1918-S27-A0254": {
+      "street": "Colborne",
+      "numbers": "132 132a 132b 134",
+      "storeys_raw": "2",
+      "use_raw": "Apartments",
+      "note": "The 1927 directory retains the earlier numbering on this frontage."
+    },
+    "ITM-PAI1918-S27-A0281": {
+      "street": "Colborne",
+      "numbers": "128b",
+      "storeys_raw": "2",
+      "use_raw": "Apartments",
+      "note": "The 1927 directory retains the earlier numbering on this frontage."
+    },
+    "ITM-PAI1918-S27-A0438": {
+      "street": "Murray",
+      "numbers": "113 113a 115",
+      "storeys_raw": "3",
+      "use_raw": "Tenâ€™s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "265",
+        "267",
+        "269"
+      ]
+    },
+    "ITM-PAI1918-S27-A0439": {
+      "street": "Murray",
+      "numbers": "109 111 111a",
+      "storeys_raw": "3",
+      "use_raw": "Tenâ€™s",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "259",
+        "261",
+        "263"
+      ]
+    },
+    "ITM-PAI1918-S27-A0434": {
+      "street": "Murray",
+      "numbers": "123",
+      "storeys_raw": "1½",
+      "use_raw": "D.",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate.",
+      "directory_numbers": [
+        "281"
+      ]
+    },
+    "ITM-PAI1918-S27-A0404": {
+      "street": "Murray",
+      "numbers": "147",
+      "storeys_raw": "1",
+      "use_raw": "Off.",
+      "note": "The February 1940 plan gives later numbers along this frontage. The 1927 directory match is approximate. The listing covers the woodcutting premises. The office has no separate listing.",
+      "directory_numbers": [
+        "329"
+      ]
+    },
+    "ITM-PAI1918-S27-A0100": {
+      "street": "Colborne",
+      "numbers": "195",
+      "directory_numbers": [],
+      "use_raw": "Granaries",
+      "storeys_raw": null,
+      "note": "The 1940 stock cellars extend beyond the 1918 granary walls. The shared frontage alone cannot establish the 1927 outline. Lovell lists National Breweries at 196 across the street (PDF p. 117)."
+    },
+    "ITM-PAI1918-S27-A0226": {
+      "street": "Colborne",
+      "numbers": "136b 138 138a 138b",
+      "storeys_raw": "2",
+      "use_raw": "Apartments",
+      "note": "The 1927 directory retains the earlier numbers at this court."
+    },
+    "ITM-PAI1918-S27-A0240": {
+      "street": "Colborne",
+      "numbers": "134a 134b 136 136a",
+      "storeys_raw": "2",
+      "use_raw": "Apartments",
+      "note": "The 1927 directory retains the earlier numbers at this court."
+    },
+    "ITM-PAI1918-S27-A0170": {
+      "storeys_raw": "2",
+      "use_raw": "Storage 1st / Ten’s 2d",
+      "numbers": null,
+      "street": null,
+      "note": "No secure street number for this structure."
+    },
+    "ITM-PAI1918-S27-A0233": {
+      "storeys_raw": "2",
+      "use_raw": "Grain bins 1000 bus. cap.",
+      "numbers": null,
+      "street": null,
+      "note": "No secure street number for this structure."
+    },
+    "ITM-PAI1918-S27-A0256": {
+      "storeys_raw": "2",
+      "use_raw": "Hay & feed whse.",
+      "numbers": null,
+      "street": null,
+      "note": "No secure street number for this structure."
+    },
+    "ITM-PAI1918-S27-A0291": {
+      "storeys_raw": "2",
+      "use_raw": "Hay whse.",
+      "numbers": null,
+      "street": null,
+      "note": "No secure street number for this structure."
+    },
+    "ITM-PAI1918-S27-A0110": {
+      "storeys_raw": "1 & bast.",
+      "use_raw": "Storage",
+      "numbers": null,
+      "street": null,
+      "note": "No secure street number for this structure."
+    },
+    "ITM-PAI1918-S27-A0137": {
+      "storeys_raw": "1",
+      "use_raw": "OH",
+      "numbers": null,
+      "street": null,
+      "note": "No secure street number for this structure."
+    },
+    "ITM-PAI1918-S27-A0218": {
+      "storeys_raw": "1",
+      "use_raw": "OH",
+      "numbers": null,
+      "street": null,
+      "note": "No secure street number for this structure."
+    },
+    "ITM-PAI1918-S27-A0319": {
+      "storeys_raw": "2",
+      "use_raw": "OH",
+      "numbers": null,
+      "street": null,
+      "note": "No secure street number for this structure."
+    },
+    "ITM-PAI1918-S27-A0367": {
+      "storeys_raw": "2",
+      "use_raw": "Ovens",
+      "numbers": null,
+      "street": null,
+      "note": "No secure street number for this structure."
     }
   },
   "listings": [
@@ -1897,6 +2343,489 @@
       "name": "Meloche Leon",
       "item_id": "ITM-LOVELL1927-FIFPOP",
       "pdf_page": "107"
+    },
+    {
+      "street": "Young",
+      "number": "310",
+      "name": "Green Michael",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "312",
+      "name": "McKeown James",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "306",
+      "name": "Downes Mrs S wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "308",
+      "name": "McCaffrey John G",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "300",
+      "name": "Colligan M",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "302",
+      "name": "Hartford Mrs I wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "296",
+      "name": "Kinsella Peter",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "298",
+      "name": "Tibbey Mrs wid H G",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "292",
+      "name": "Ryan Jos",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "294",
+      "name": "Horan Mrs R wid H",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "288",
+      "name": "Monteith John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "290",
+      "name": "Slider Wm",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "276",
+      "name": "Poirier Mrs E wid I",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "280",
+      "name": "Parent Francois",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "266",
+      "name": "Lynch Pat",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "268",
+      "name": "McCrea Geo",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "345",
+      "name": "Murphy Patrick",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "321",
+      "name": "Zinc Frank r",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "323",
+      "name": "Slobosky M",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "323",
+      "name": "Lalumiere A r",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "319",
+      "name": "McLuskie Mrs E wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "307",
+      "name": "Golden Wm",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "Young",
+      "number": "309",
+      "name": "Broden John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
+    },
+    {
+      "street": "William",
+      "number": "202",
+      "name": "Geyer A",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "206",
+      "name": "Dwyer Jas",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "208",
+      "name": "Julian Miss C",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "210",
+      "name": "Rogers Miss J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "212",
+      "name": "Hanley John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "214",
+      "name": "Murphy P",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "218",
+      "name": "Gibson J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "222",
+      "name": "Phelan J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "222a",
+      "name": "Belisle P",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "224",
+      "name": "Phelan Ed",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "224a",
+      "name": "Dubois Louis",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "224b",
+      "name": "Cook Herbert",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "230",
+      "name": "Kay John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "232",
+      "name": "O’Donnell Mrs Annie wid J",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "234",
+      "name": "Barre Omer",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "234",
+      "name": "Groves John",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "236",
+      "name": "Bissonnette Jos",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "243",
+      "name": "Frontenac Ink Works Ltd",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "William",
+      "number": "243",
+      "name": "Kiely Martin",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "152"
+    },
+    {
+      "street": "Murray",
+      "number": "417",
+      "name": "Dandurand Alf",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "419",
+      "name": "Oligny Raoul",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "419",
+      "name": "Auger Joseph",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "413",
+      "name": "Charlebois Raoul",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "415",
+      "name": "Gagne Mrs A wid W",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "415",
+      "name": "Lemay Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "409",
+      "name": "Kinsella Edw",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "411",
+      "name": "Jolicoeur J B",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "411",
+      "name": "Martin Mrs L wid Pierre",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "405",
+      "name": "Cantin Edouard",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "407",
+      "name": "Kane M",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "393",
+      "name": "Blain Felix",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "393",
+      "name": "Hotie Miss E",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "395",
+      "name": "Barry Patrick",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "389",
+      "name": "Roy Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "391",
+      "name": "Scullion Felix",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "377",
+      "name": "Myrand Louis",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "379",
+      "name": "Gagnon Art",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "265",
+      "name": "Mahoney D",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "267",
+      "name": "Condan Mrs Mary wid John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "269",
+      "name": "Lynch J J",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "259",
+      "name": "Quinn John",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "261",
+      "name": "Cannon Richard",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "263",
+      "name": "Wickham James",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "281",
+      "name": "Leboeuf Arthur",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Murray",
+      "number": "329",
+      "name": "Tougas & Tougas Ltee",
+      "item_id": "ITM-LOVELL1927-FIFPOP",
+      "pdf_page": "107"
+    },
+    {
+      "street": "Young",
+      "number": "309",
+      "name": "Clorn James",
+      "item_id": "ITM-LOVELL1927-POUZ",
+      "pdf_page": "160"
     }
   ],
   "block201_1918": [
@@ -2170,5 +3099,10 @@
         ]
       ]
     }
-  ]
+  ],
+  "superseded_walls": {
+    "ITM-PAI1918-S27-A0100": {
+      "note": "The narrow outer section retains its long edge and end walls. Its internal use changed."
+    }
+  }
 }
