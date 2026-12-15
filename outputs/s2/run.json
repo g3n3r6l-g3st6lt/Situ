@@ -1,10 +1,10 @@
 {
  "system": "s2",
- "made": "2026-11-03T22:03:24Z",
+ "made": "2026-12-15T00:45:42Z",
  "note": "made by tools/make_manifest.py; hashes are SHA-256; paths are relative to the Prototype folder",
  "code": {
-  "git_commit": "796009540bf5d239ba60aa66375402979cb571f2",
-  "differs_from_commit": true,
+  "git_commit": "1371f68b351f35cc8aa57c093af448a1ef1d4c05",
+  "differs_from_commit": false,
   "files": [
    {
     "path": "Situ/common/__init__.py",
@@ -32,7 +32,7 @@
    },
    {
     "path": "Situ/config.py",
-    "sha256": "773a83a48f5c64bf7736d63430266a7418d52fc02f19001aa72aa3b71e70479d"
+    "sha256": "96e2e2d2de8d342a6f3e74fecbd53c07896b5a31e8aae7fd7d4bdf85901b3caf"
    },
    {
     "path": "Situ/s1_streets/__init__.py",
@@ -120,7 +120,7 @@
  "upstream": [
   {
    "system": "s1",
-   "run_json_sha256": "039b70c5cf548dbd147cf1747b24acdf52da2607aae43cde893c2ab42b38dae0"
+   "run_json_sha256": "2f3b29990d3abbae7b72b360b61c5bb4211a3cf9131ed279ba0c896e7bd103a9"
   }
  ],
  "settings": {
@@ -247,13 +247,13 @@
   },
   {
    "path": "Situ/outputs/s2/scores.csv",
-   "bytes": 80064,
-   "sha256": "d5cfe049da5e8a01b1c7ffef4b996d9bc131b25e33607fadfd65299ffeec5188"
+   "bytes": 80043,
+   "sha256": "ee2ff69343b23cd898a746e8da3bdb1d3adcb1d606455d56c43123cbe6b0bb60"
   },
   {
    "path": "Situ/outputs/s2/scores.geojson",
-   "bytes": 271044,
-   "sha256": "1e1c901eca0c783ab23d1630a712e6c2b4672f6a561aa1065f3db2fb7c46e9bd"
+   "bytes": 271019,
+   "sha256": "65b0aece643b65330bdaff554c568af3bc83114c969be73ad6c1f6128ff94070"
   },
   {
    "path": "Situ/outputs/s2/stress_report.txt",
@@ -267,8 +267,8 @@
   },
   {
    "path": "Situ/outputs/s2/test_report.txt",
-   "bytes": 2105,
-   "sha256": "80c5e33b782d5cef80675c975b47c00439de89697cc6be0eeff4f9d5236fae92"
+   "bytes": 2146,
+   "sha256": "63cee846ab3eb249f6cb227fef57ea3904e0bb71388a291f2bf845108a3311de"
   },
   {
    "path": "Situ/outputs/s2/trace.csv",
@@ -277,13 +277,13 @@
   },
   {
    "path": "Situ/outputs/s2/web_data.js",
-   "bytes": 171886,
-   "sha256": "e054e64418ddd8dc9ddcbbf0cd64227a13a2d5cbdde905c9094d173463eae475"
+   "bytes": 171866,
+   "sha256": "adcfee1e3bbba2c2252a74c915dd66061671ab941fcfa067e621a1da07882329"
   }
  ],
  "tests": {
   "report": "Situ/outputs/s2/test_report.txt",
-  "made": "2026-10-21T20:56:01Z",
+  "made": "2026-12-15T00:45:42Z",
   "checks": 7,
   "pass": 6,
   "fail": 0,

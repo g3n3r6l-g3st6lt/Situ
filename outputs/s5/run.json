@@ -1,10 +1,10 @@
 {
  "system": "s5",
- "made": "2026-11-23T13:15:59Z",
+ "made": "2026-12-15T00:46:55Z",
  "note": "made by tools/make_manifest.py; hashes are SHA-256; paths are relative to the Prototype folder",
  "code": {
-  "git_commit": "63b314c75c82966a09054fdb98138835ea382623",
-  "differs_from_commit": true,
+  "git_commit": "1371f68b351f35cc8aa57c093af448a1ef1d4c05",
+  "differs_from_commit": false,
   "files": [
    {
     "path": "Situ/common/__init__.py",
@@ -318,11 +318,11 @@
  "upstream": [
   {
    "system": "s1",
-   "run_json_sha256": "039b70c5cf548dbd147cf1747b24acdf52da2607aae43cde893c2ab42b38dae0"
+   "run_json_sha256": "2f3b29990d3abbae7b72b360b61c5bb4211a3cf9131ed279ba0c896e7bd103a9"
   },
   {
    "system": "s4",
-   "run_json_sha256": "83ceb2c11e55a0f880b69f08011b6ecb227b197bc7703f4f864e6eefe15ee031"
+   "run_json_sha256": "0100f3639aab7a5659a60fc0d74bd29b0be4c1e7fa5bf0c41d15c30dc98e8252"
   }
  ],
  "settings": {
@@ -411,7 +411,7 @@
   {
    "path": "Situ/outputs/s5/meta.json",
    "bytes": 4754,
-   "sha256": "3dd5764e272b98a8e4757ce7a9e6339264b7643f329a22cc1fe21273972bde56"
+   "sha256": "614dbc3a4cea918b36e0a2c48f82524bd2347781b58faf027059006b71a11f01"
   },
   {
    "path": "Situ/outputs/s5/open_by_hour.csv",
@@ -471,7 +471,7 @@
   {
    "path": "Situ/outputs/s5/web_data.js",
    "bytes": 204334,
-   "sha256": "49f4b9831852d015860dd91369f2a7bc6aa9ce0946d81bfc0099509077c11436"
+   "sha256": "94c2db90843585b091bd6d289325c893631eec671415e4b612c86cba4d7f5cca"
   },
   {
    "path": "Situ/outputs/s5/weekday.csv",
@@ -491,7 +491,7 @@
  ],
  "tests": {
   "report": "Situ/outputs/s5/test_report.txt",
-  "made": "2026-11-23T13:15:58Z",
+  "made": "2026-12-15T00:46:54Z",
   "checks": 15,
   "pass": 13,
   "fail": 0,

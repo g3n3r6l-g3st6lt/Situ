@@ -1,10 +1,10 @@
 {
  "system": "s3",
- "made": "2026-11-23T13:13:51Z",
+ "made": "2026-12-15T00:46:35Z",
  "note": "made by tools/make_manifest.py; hashes are SHA-256; paths are relative to the Prototype folder",
  "code": {
-  "git_commit": "63b314c75c82966a09054fdb98138835ea382623",
-  "differs_from_commit": true,
+  "git_commit": "1371f68b351f35cc8aa57c093af448a1ef1d4c05",
+  "differs_from_commit": false,
   "files": [
    {
     "path": "Situ/common/__init__.py",
@@ -144,11 +144,11 @@
  "upstream": [
   {
    "system": "s1",
-   "run_json_sha256": "039b70c5cf548dbd147cf1747b24acdf52da2607aae43cde893c2ab42b38dae0"
+   "run_json_sha256": "2f3b29990d3abbae7b72b360b61c5bb4211a3cf9131ed279ba0c896e7bd103a9"
   },
   {
    "system": "s2",
-   "run_json_sha256": "9151347704800c08bc481409eabbe58d204457da7e51b91d4eef69cc6af4e90b"
+   "run_json_sha256": "f3dc92fc4fbf47c886126cb42f711e93489c4e8e4276d873b7bfab5c0344db06"
   }
  ],
  "settings": {
@@ -680,8 +680,8 @@
   },
   {
    "path": "Situ/outputs/s3/web_data.js",
-   "bytes": 395422,
-   "sha256": "f75cb9afeca488c4003f3d79db1ea57e607e71e2376e455ff128dcbad9eafbea"
+   "bytes": 395423,
+   "sha256": "7f98e14e5347b27b0e53f3575fba048e26f52d1f7eaab218dd59c7e277942d66"
   }
  ],
  "tests": {

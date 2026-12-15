@@ -1,10 +1,10 @@
 {
  "system": "s9",
- "made": "2026-11-23T13:16:26Z",
+ "made": "2026-12-15T00:47:34Z",
  "note": "made by tools/make_manifest.py; hashes are SHA-256; paths are relative to the Prototype folder",
  "code": {
-  "git_commit": "63b314c75c82966a09054fdb98138835ea382623",
-  "differs_from_commit": true,
+  "git_commit": "1371f68b351f35cc8aa57c093af448a1ef1d4c05",
+  "differs_from_commit": false,
   "files": [
    {
     "path": "Situ/common/__init__.py",
@@ -264,27 +264,27 @@
  "upstream": [
   {
    "system": "s1",
-   "run_json_sha256": "039b70c5cf548dbd147cf1747b24acdf52da2607aae43cde893c2ab42b38dae0"
+   "run_json_sha256": "2f3b29990d3abbae7b72b360b61c5bb4211a3cf9131ed279ba0c896e7bd103a9"
   },
   {
    "system": "s2",
-   "run_json_sha256": "9151347704800c08bc481409eabbe58d204457da7e51b91d4eef69cc6af4e90b"
+   "run_json_sha256": "f3dc92fc4fbf47c886126cb42f711e93489c4e8e4276d873b7bfab5c0344db06"
   },
   {
    "system": "s4",
-   "run_json_sha256": "83ceb2c11e55a0f880b69f08011b6ecb227b197bc7703f4f864e6eefe15ee031"
+   "run_json_sha256": "0100f3639aab7a5659a60fc0d74bd29b0be4c1e7fa5bf0c41d15c30dc98e8252"
   },
   {
    "system": "s5",
-   "run_json_sha256": "1738b8bcf449141bc5b2f1682a5e3b26d42fcccc5ed6893fa30455ad1793612c"
+   "run_json_sha256": "8c2541d0e8e666f587c7fa7e4f098d786b8617bf2e333511fd7553ce805403d6"
   },
   {
    "system": "s7",
-   "run_json_sha256": "f74f92a34dead4a9f20163f5d80b594349f8b38f1fa1cc7c11e77406c4335974"
+   "run_json_sha256": "26fedf1f0b10a14a144547cd33e352badc1b843dd0e5d1e24922f2c833c38fc9"
   },
   {
    "system": "s8",
-   "run_json_sha256": "f00c77a5df43dd9355bf7a33e056d4f08b32ad185d5b55f81934076804d0bfca"
+   "run_json_sha256": "c2da8d7cf1685c4f50899873f24f02f5536abc5b7c7ed5eb4b64d5e82d5bd117"
   }
  ],
  "settings": {
@@ -370,8 +370,8 @@
   },
   {
    "path": "Situ/outputs/s9/compare_s2.csv",
-   "bytes": 21402,
-   "sha256": "451f5be15eb3265d65793641e25763bb021a8d271cb675c99cc3429c574d9aaf"
+   "bytes": 21398,
+   "sha256": "e2d2d130bf0fb294b1f8b32c9a7cc9885e0c47de04a8e62d457522284e9d330c"
   },
   {
    "path": "Situ/outputs/s9/expected.csv",
@@ -396,7 +396,7 @@
   {
    "path": "Situ/outputs/s9/meta.json",
    "bytes": 1878,
-   "sha256": "2aaf53538e3c9e4122c9de3827600d60a012b208b07188a5d1540e2997150549"
+   "sha256": "b27a3fdd47282b2b787cbfff934fe829ea267b4fc473552f194d91825db2a7ed"
   },
   {
    "path": "Situ/outputs/s9/routes.csv",
@@ -441,12 +441,12 @@
   {
    "path": "Situ/outputs/s9/web_data.js",
    "bytes": 69170,
-   "sha256": "0db2fd44ac30bff6cb751cad1fdb7924e879cc1aff5124b5c88315ab50c0b2a5"
+   "sha256": "668e276c4ee7ba893a90846e2a29d1e059187e8024b13d177f7e667fd33af5b7"
   }
  ],
  "tests": {
   "report": "Situ/outputs/s9/test_report.txt",
-  "made": "2026-11-23T13:16:25Z",
+  "made": "2026-12-15T00:47:32Z",
   "checks": 10,
   "pass": 9,
   "fail": 0,

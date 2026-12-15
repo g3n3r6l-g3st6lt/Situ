@@ -1,10 +1,10 @@
 {
  "system": "s1",
- "made": "2026-11-03T22:03:23Z",
+ "made": "2026-12-15T00:45:40Z",
  "note": "made by tools/make_manifest.py; hashes are SHA-256; paths are relative to the Prototype folder",
  "code": {
-  "git_commit": "796009540bf5d239ba60aa66375402979cb571f2",
-  "differs_from_commit": true,
+  "git_commit": "1371f68b351f35cc8aa57c093af448a1ef1d4c05",
+  "differs_from_commit": false,
   "files": [
    {
     "path": "Situ/common/__init__.py",
@@ -28,7 +28,7 @@
    },
    {
     "path": "Situ/config.py",
-    "sha256": "773a83a48f5c64bf7736d63430266a7418d52fc02f19001aa72aa3b71e70479d"
+    "sha256": "96e2e2d2de8d342a6f3e74fecbd53c07896b5a31e8aae7fd7d4bdf85901b3caf"
    },
    {
     "path": "Situ/s1_streets/__init__.py",
@@ -195,31 +195,6 @@
    "sha256": "b0aeb8a085865c5b578eecdf570b8c853bc91c280e885e9a5a016063ddb26b8d"
   },
   {
-   "path": "Situ/outputs/s1/checks/evidence/C01.jpg",
-   "bytes": 470754,
-   "sha256": "9afabb9956325b1dd0dba3798eea83e2aa5a25c74617e03d87b3e2e9010de0cf"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C02.jpg",
-   "bytes": 506771,
-   "sha256": "f1501b16d3aa5b4c74411fdd974ec3283a5e126213b8b41c2d52ce83215a0e22"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C03.jpg",
-   "bytes": 201102,
-   "sha256": "d4c7f3bdefbd4976ccf69c6f2379a9c3f04a4f03d5af20d3fd3f72e307e0de5f"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C04.jpg",
-   "bytes": 597478,
-   "sha256": "fe34f3f51322748996c9bc6e9155ed72e5c57bdf09fb39352ed876644b91aefe"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C05.jpg",
-   "bytes": 331886,
-   "sha256": "f12dc9a81010a0f3f725b4c25e112f87ce1e323f419e519581a8a2042576f444"
-  },
-  {
    "path": "Situ/outputs/s1/checks/evidence/C06/2016-08-06_278786740586758.jpg",
    "bytes": 499653,
    "sha256": "5ae66cb0ea998a4cdfd736f2e86d2c5d199cad14eb1584941c11b4543983aae6"
@@ -238,66 +213,6 @@
    "path": "Situ/outputs/s1/checks/evidence/C06_mapillary_2016.jpg",
    "bytes": 237749,
    "sha256": "114ccda6c27c743ce4678ae8af8e573984cc1973a86dbd5fcb1a812b7dfba3d4"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C07.jpg",
-   "bytes": 425042,
-   "sha256": "c759a6792eb564e919b9509c6a9b7ef9832e6f65aada36b4aa44b5a9077e5c92"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C08.jpg",
-   "bytes": 583212,
-   "sha256": "f1b421c18d26626e66f2321c0b461208a358e40df524337f3bb49b67829a3b73"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C09.jpg",
-   "bytes": 430118,
-   "sha256": "f8f57b67b9503a2d2023c3ba57531b333fd3298c39edff2a4214dd09d1c40b28"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C10.jpg",
-   "bytes": 411600,
-   "sha256": "89bcb96b1a21e17e756b676d42113af312fdcd36d2f1e0d04f9bf1cfa661baf6"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C11.jpg",
-   "bytes": 121417,
-   "sha256": "50ba248e286de54a01e4a4e0473eaccd43765aa0c63db2d81c2919b35544718e"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C12.jpg",
-   "bytes": 228971,
-   "sha256": "dd326c208a74d9edf4402d3792509bc5393f2463a2cb32d2d87c4e846447a3b0"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C13.jpg",
-   "bytes": 219567,
-   "sha256": "c93ab15e6b22f023a3bebfec2d6fd31a5bbaa21116440d3b8e2ab8981ef36f2a"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C14.jpg",
-   "bytes": 118701,
-   "sha256": "fe8a4e1357cbf696a5a44a261320b8c00e6ed5b282992b2891c3ecce21c3d6b9"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C15.jpg",
-   "bytes": 73840,
-   "sha256": "067a7ea675b327fb83fab372eddb4b4aeb5953af9c2cd65932f38c019ebc9ca9"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C16.jpg",
-   "bytes": 222182,
-   "sha256": "8f0ceccd29803e02f22aa31950b0d4dd78183eec70a5bb4d3a8672e26b4f3b43"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C17.jpg",
-   "bytes": 231662,
-   "sha256": "4a76a88e99ed9fe8556e3761e4f68b052d2b5750bdc6f1316480922fe3eebc5b"
-  },
-  {
-   "path": "Situ/outputs/s1/checks/evidence/C18.jpg",
-   "bytes": 469460,
-   "sha256": "1040115ff6efeaf3d45a713ef2cea36e75ecd57c01a3c0f009387c8d81cb6d2c"
   },
   {
    "path": "Situ/outputs/s1/checks/evidence/mapillary/C04_mapillary_sheet.jpg",
@@ -376,8 +291,8 @@
   },
   {
    "path": "Situ/outputs/s1/junctions.geojson",
-   "bytes": 55486,
-   "sha256": "33422431d95ff6bbe08c21b1e446077a2b219a787265d0903fa9b406f7801618"
+   "bytes": 55484,
+   "sha256": "bf7338430ddc5670d1fedd0729f1c0f299111ac249cfd0fa50ef70c98b52809b"
   },
   {
    "path": "Situ/outputs/s1/routes_data.js",
@@ -406,23 +321,23 @@
   },
   {
    "path": "Situ/outputs/s1/segments.geojson",
-   "bytes": 180870,
-   "sha256": "d616d4625cf4ae37185de01804093852f05eda779d669da4b97101e447c56a9d"
+   "bytes": 180866,
+   "sha256": "574ebb3d55573a0e0376018cce63f33ffd69b86de94542b94e3fb7624799e2bd"
   },
   {
    "path": "Situ/outputs/s1/test_report.txt",
-   "bytes": 845,
-   "sha256": "99b036f309178614f7ede7a5aee7ececab71caa4568e7bee89550f83737fd88b"
+   "bytes": 872,
+   "sha256": "f2533d199965129398723948f2b99a99e08fb1426d12e05c94f62760ea699c87"
   },
   {
    "path": "Situ/outputs/s1/web_data.js",
-   "bytes": 573500,
-   "sha256": "dbfb2ae869e70d6840de7255df3396cbc731db920a6fb4681929261a98650b81"
+   "bytes": 573501,
+   "sha256": "9cd31a4e5aef3a001bf079cca5924cedcf949c91388c5264fb17f05a8c7da329"
   }
  ],
  "tests": {
   "report": "Situ/outputs/s1/test_report.txt",
-  "made": "2026-10-16T20:19:19Z",
+  "made": "2026-12-15T00:45:39Z",
   "checks": 7,
   "pass": 6,
   "fail": 0,

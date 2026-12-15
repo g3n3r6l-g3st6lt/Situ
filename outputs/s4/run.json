@@ -1,10 +1,10 @@
 {
  "system": "s4",
- "made": "2026-11-23T13:15:45Z",
+ "made": "2026-12-15T00:45:48Z",
  "note": "made by tools/make_manifest.py; hashes are SHA-256; paths are relative to the Prototype folder",
  "code": {
-  "git_commit": "63b314c75c82966a09054fdb98138835ea382623",
-  "differs_from_commit": true,
+  "git_commit": "1371f68b351f35cc8aa57c093af448a1ef1d4c05",
+  "differs_from_commit": false,
   "files": [
    {
     "path": "Situ/common/__init__.py",
@@ -272,7 +272,7 @@
  "upstream": [
   {
    "system": "s1",
-   "run_json_sha256": "039b70c5cf548dbd147cf1747b24acdf52da2607aae43cde893c2ab42b38dae0"
+   "run_json_sha256": "2f3b29990d3abbae7b72b360b61c5bb4211a3cf9131ed279ba0c896e7bd103a9"
   }
  ],
  "settings": {
@@ -469,7 +469,7 @@
   {
    "path": "Situ/outputs/s4/web_data.js",
    "bytes": 498531,
-   "sha256": "7071d54058fbd9685c7ff33872762cfd431357d3ca02aef000305b33720cb4cb"
+   "sha256": "46afa94d3995d3cbd47d5577e72fc9acc98953f65a56d81cb49236df2025e1c2"
   },
   {
    "path": "Situ/outputs/s4/zones_2023.geojson",
@@ -479,7 +479,7 @@
  ],
  "tests": {
   "report": "Situ/outputs/s4/test_report.txt",
-  "made": "2026-11-23T13:15:41Z",
+  "made": "2026-12-15T00:45:45Z",
   "checks": 15,
   "pass": 14,
   "fail": 0,

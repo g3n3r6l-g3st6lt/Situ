@@ -1,10 +1,10 @@
 {
  "system": "g1",
- "made": "2026-11-23T13:16:14Z",
+ "made": "2026-12-15T00:47:18Z",
  "note": "made by tools/make_manifest.py; hashes are SHA-256; paths are relative to the Prototype folder",
  "code": {
-  "git_commit": "63b314c75c82966a09054fdb98138835ea382623",
-  "differs_from_commit": true,
+  "git_commit": "1371f68b351f35cc8aa57c093af448a1ef1d4c05",
+  "differs_from_commit": false,
   "files": [
    {
     "path": "Situ/common/__init__.py",
@@ -152,15 +152,15 @@
  "upstream": [
   {
    "system": "s1",
-   "run_json_sha256": "039b70c5cf548dbd147cf1747b24acdf52da2607aae43cde893c2ab42b38dae0"
+   "run_json_sha256": "2f3b29990d3abbae7b72b360b61c5bb4211a3cf9131ed279ba0c896e7bd103a9"
   },
   {
    "system": "s4",
-   "run_json_sha256": "83ceb2c11e55a0f880b69f08011b6ecb227b197bc7703f4f864e6eefe15ee031"
+   "run_json_sha256": "0100f3639aab7a5659a60fc0d74bd29b0be4c1e7fa5bf0c41d15c30dc98e8252"
   },
   {
    "system": "s6",
-   "run_json_sha256": "2f45ce22472c49f557d6292bf0b3041d003c8f4954def791531ac5dee3999413"
+   "run_json_sha256": "8a026c0e92899fe42286e95746cdde33a1d47f033b4ebcc58b5fcff861b4b44a"
   }
  ],
  "settings": {
@@ -191,22 +191,22 @@
    [
     "green",
     "leisure",
-    "{'garden', 'park', 'dog_park'}"
+    "{'park', 'dog_park', 'garden'}"
    ],
    [
     "green",
     "landuse",
-    "{'meadow', 'grass', 'allotments', 'flowerbed', 'village_green', 'recreation_ground'}"
+    "{'meadow', 'recreation_ground', 'village_green', 'grass', 'allotments', 'flowerbed'}"
    ],
    [
     "green",
     "natural",
-    "{'scrub', 'wood', 'grass'}"
+    "{'scrub', 'grass', 'wood'}"
    ],
    [
     "play",
     "leisure",
-    "{'fitness_station', 'track', 'pitch', 'playground'}"
+    "{'pitch', 'fitness_station', 'playground', 'track'}"
    ],
    [
     "plaza",
@@ -422,7 +422,7 @@
   {
    "path": "Situ/outputs/g1/frame.json",
    "bytes": 1796,
-   "sha256": "8d9b6bf1a6e28b96477ae08fd62dd5648670862e5e765a5bac1d583d38f7274e"
+   "sha256": "a1d2c49f2c0a97ee90021c16a3f8b684c1061810a3903ac7a4dd348195a5681f"
   },
   {
    "path": "Situ/outputs/g1/g1_sheet_roofs.png",
@@ -438,6 +438,11 @@
    "path": "Situ/outputs/g1/g1_sheet_world.png",
    "bytes": 204052,
    "sha256": "4eb19d4ec9e65b94fb3f05baef93130906dc9fb0f5941f8c055bb75aab45293e"
+  },
+  {
+   "path": "Situ/outputs/g1/greybox.glb",
+   "bytes": 3381772,
+   "sha256": "42b06f64c1cca44788bf081c320c3c2177c93aefd537daf367919360fd95c844"
   },
   {
    "path": "Situ/outputs/g1/ground.geojson",
@@ -480,14 +485,39 @@
    "sha256": "e115b94519fc15a68fde1a53a817a4b7621218f6fd9da52c6e8265df4eac5b5c"
   },
   {
+   "path": "Situ/outputs/g1/ue_collision_report.json",
+   "bytes": 85677,
+   "sha256": "533cb1d95b9195eb70ea1d0ab3b97b78d603eb033238793ff14798d74c56e190"
+  },
+  {
+   "path": "Situ/outputs/g1/ue_level_check.json",
+   "bytes": 62757,
+   "sha256": "b49d83461b82613650273d9fa7d5dd4ae83a9350dc2a15405cd675055b5db1c9"
+  },
+  {
+   "path": "Situ/outputs/g1/ue_probe_points.json",
+   "bytes": 2223490,
+   "sha256": "8000beff14fa811f4bc46024e616b2a18dca550697314a044acfb6c13750bab7"
+  },
+  {
+   "path": "Situ/outputs/g1/ue_probe_result.json",
+   "bytes": 64578,
+   "sha256": "b065495804f61c5270f8852be95ec25ff602a714c0513f7fef78bdd6688b124d"
+  },
+  {
+   "path": "Situ/outputs/g1/ue_wall_points.json",
+   "bytes": 112544,
+   "sha256": "fac3c0fe13ac9a1132a37f4f84817ba26c6bb2289d767e81ea81b6f6a747b938"
+  },
+  {
    "path": "Situ/outputs/g1/web_data.js",
    "bytes": 125250,
-   "sha256": "e24b2f15bf219e5d368af2e2cf65a6622d7876a1e1ffae07a0fd04b823e489c9"
+   "sha256": "2bda69e99bf514117402f75bdbb00b7cdaf5bbcbcd9a43ffe630504941c88962"
   }
  ],
  "tests": {
   "report": "Situ/outputs/g1/test_report.txt",
-  "made": "2026-11-23T13:16:13Z",
+  "made": "2026-12-15T00:47:17Z",
   "checks": 12,
   "pass": 11,
   "fail": 0,
